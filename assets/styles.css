@@ -171,3 +171,11 @@ h1.h2{font-size:clamp(26px,4vw,34px);line-height:1.15;font-weight:600}
 .acceso p{margin:0;font-size:14px;color:var(--gris)}
 nav.menu a[aria-current="page"]{color:var(--azul);font-weight:700;box-shadow:inset 0 -2px 0 var(--oro)}
 footer .mapa{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 22px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:13px}
+.banda{position:relative;overflow:hidden;color:#fff;border-bottom:4px solid var(--oro);background-color:var(--azul);background-image:linear-gradient(90deg,rgba(22,54,42,.97) 0%,rgba(22,54,42,.9) 45%,rgba(22,54,42,.45) 100%),url(banner.jpg);background-size:cover;background-position:right 40%}
+.banda .contenedor{padding-top:56px;padding-bottom:52px;display:flex;flex-direction:column;gap:12px}
+.banda .antetitulo{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--oro)}
+.banda h1{font-size:clamp(28px,4.2vw,44px);line-height:1.12;font-weight:600;max-width:900px}
+.banda .migas,.banda .migas a{color:#fff;opacity:.85;font-size:13px}
+.banda .ficha{color:#fff;opacity:.8;font-size:14px;margin:0;border:0;padding:0;max-width:900px}
+.banda + .seccion{padding-top:56px}
+.banda + .documento{padding-top:40px}

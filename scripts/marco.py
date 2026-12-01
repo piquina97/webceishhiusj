@@ -21,6 +21,10 @@ def main():
         h = re.sub(r'(<div class="logos">.*?)?<footer id="contacto">.*?</footer>', lambda m: pie, h, count=1, flags=re.S)
         h = re.sub(r'<footer id="contacto">.*?</body>', lambda m: pie + '\n</body>', h, count=1, flags=re.S) if '</footer>' not in h else h
         h = re.sub(r'href="\.\./index\.html#procedimientos"', 'href="./"', h)
+        if 'class="banda"' not in h:
+            m = re.search(r'<main class="contenedor documento">\s*(<p class="migas">.*?</p>)\s*(<h1>.*?</h1>)\s*(<p class="ficha">.*?</p>)', h, re.S)
+            if m:
+                h = h[:m.start()] + '<div class="banda"><div class="contenedor">%s%s%s</div></div>\n<main class="contenedor documento">' % m.groups() + h[m.end():]
         if 'assets/app.js' not in h:
             h = h.replace('</body>', '<script src="../assets/app.js"></script>\n</body>')
         open(f, 'w', encoding='utf8').write(h)
