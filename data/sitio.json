@@ -186,18 +186,6 @@
     ],
     "desglose": [
      [
-      "SUSAR confirmados revisados (fichas)",
-      147
-     ],
-     [
-      "Reportes semanales de SUSAR internacionales",
-      27
-     ],
-     [
-      "Reportes de eventos adversos serios nacionales, con seguimientos",
-      16
-     ],
-     [
       "Otros documentos",
       12
      ],
@@ -244,7 +232,29 @@
       13,
       8
      ]
-    }
+    },
+    "seguridad": [
+     [
+      "Reportes semanales de SUSAR internacionales",
+      27
+     ],
+     [
+      "Casos internacionales revisados en esos reportes",
+      480
+     ],
+     [
+      "Casos confirmados como SUSAR",
+      255
+     ],
+     [
+      "Reportes de eventos adversos serios nacionales, con seguimientos",
+      16
+     ],
+     [
+      "Casos de eventos adversos serios nacionales",
+      3
+     ]
+    ]
    }
   ]
  },
