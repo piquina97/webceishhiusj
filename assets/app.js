@@ -17,7 +17,7 @@
     eas: 'Adverse events and SUSARs', easD: 'Safety reports reviewed', seg: 'Oversight', segI: 'Amendments, deviations, reports, staff and insurance',
     protNuevos: 'New protocols', expedita: 'Expedited review', expeditaD: 'No-risk studies reviewed by a delegate', segA: 'Amendments, renewals and other items',
     sesiones: 'Meetings held', cartasEm: 'Letters issued',
-    locale: 'en-US'
+    novC: 'The Committee', novA: 'Continuing education', novN: 'Regulations', locale: 'en-US'
   } : {
     meses: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
     mesesC: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
@@ -35,7 +35,7 @@
     eas: 'Eventos adversos y SUSAR', easD: 'Reportes de seguridad revisados', seg: 'Seguimiento', segI: 'Enmiendas, desviaciones, informes, equipo y pólizas',
     protNuevos: 'Protocolos nuevos', expedita: 'Por vía expedita', expeditaD: 'Estudios sin riesgo revisados por delegado', segA: 'Enmiendas, renovaciones y otros trámites',
     sesiones: 'Sesiones realizadas', cartasEm: 'Cartas emitidas',
-    locale: 'es-CO'
+    novC: 'El Comité', novA: 'Educación continua', novN: 'Normativa', locale: 'es-CO'
   };
   var MESES = L.meses, MESES_C = L.mesesC, T = {};
   function tr(x) { return (typeof x === 'string' && T[x]) || x; }
@@ -135,5 +135,9 @@
     $('nov-normativa').innerHTML = items(s.novedades.normativa.slice(0, 5), true);
     $('nov-comite').innerHTML = items(s.novedades.comite.slice(0, 6), false);
     $('nov-academia').innerHTML = items(s.novedades.academia.slice(0, 6), true);
+    $('nov-portada').innerHTML = [[s.novedades.comite[0], L.novC], [s.novedades.academia[0], L.novA], [s.novedades.normativa[0], L.novN]].filter(function (p) { return p[0]; }).map(function (p) {
+      var n = p[0];
+      return '<a class="nov-tarjeta" href="' + P + 'novedades/"><span class="etiqueta">' + p[1] + ' · ' + esc(tr(n.fecha)) + '</span><h3>' + esc(tr(n.titulo)) + '</h3><p>' + esc(tr(n.texto)) + '</p></a>';
+    }).join('');
   }
 })();

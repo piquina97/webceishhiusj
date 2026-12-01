@@ -184,3 +184,8 @@ nav.menu{margin-left:auto}
 .sello-top{flex:none;display:flex;padding-left:16px;border-left:1px solid var(--linea)}
 .sello-top img{height:56px;width:auto}
 @media(max-width:900px){#abrir-menu{margin-left:auto}.sello-top{padding-left:12px}.sello-top img{height:44px}}
+.nov-portada{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.nov-tarjeta{display:flex;flex-direction:column;gap:8px;padding:22px;background:#fff;border:1px solid var(--linea);text-decoration:none;color:inherit}
+.nov-tarjeta:hover{border-color:var(--azul)}
+.nov-tarjeta h3{font-size:19px;color:var(--azul)}
+.nov-tarjeta p{margin:0;font-size:14px;color:var(--gris)}
