@@ -116,33 +116,6 @@
     $('avisos').innerHTML = cal.avisos.map(function (a) { return '<div><strong>' + esc(tr(a.titulo)) + '</strong><br>' + esc(tr(a.texto)) + '</div>'; }).join('');
     if (!cal.avisos.length) $('avisos').hidden = true;
 
-    // gestión: un año a la vez
-    var g = s.gestion, selG = g.anios[g.anios.length - 1].anio;
-    $('anio-sel').innerHTML = '<span class="nota">' + L.verAnio + '</span>' + g.anios.map(function (y) { return '<button type="button" data-anio="' + y.anio + '">' + y.anio + (y.parcial ? '*' : '') + '</button>'; }).join('');
-    $('anio-sel').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { selG = b.dataset.anio; pintarG(); } });
-    function pintarG() {
-      var y = g.anios.filter(function (x) { return x.anio === selG; })[0];
-      document.querySelectorAll('#anio-sel button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.anio === selG); });
-      var tit = y.anio + (y.parcial ? ' (' + tr(y.parcial) + ')' : '');
-      var cifras = [[y.sesiones, L.sesiones]].concat(y.cartas != null ? [[y.cartas, L.cartasEm]] : []).concat(y.items.map(function (it) { return [it[1], tr(it[0])]; }));
-      var html = '<div><h3>' + esc(tit) + '</h3><div class="datos">' + cifras.map(function (c) { return '<div class="dato"><b>' + c[0] + '</b><span>' + esc(c[1]) + '</span></div>'; }).join('') + '</div>' + (y.nota_tiempo ? '<p class="nota" style="font-size:12px;margin-top:12px">' + esc(tr(y.nota_tiempo)) + '</p>' : '') + '</div>';
-      if (y.tiempos) {
-        var fila = function (n, v) { var e2 = 260 / 40; return '<div class="tiempo"><span style="font-weight:600">' + n + '</span><div class="eje"><i class="a" style="width:' + Math.max(28, v[0] * e2) + 'px">' + v[0] + '</i><i class="b" style="width:' + Math.max(28, v[1] * e2) + 'px">' + v[1] + '</i></div><b>' + (v[0] + v[1]) + ' d</b></div>'; };
-        html += '<div><h3>' + L.tiempos(tit) + '</h3><div class="leyenda"><span><i style="background:var(--azul)"></i>' + L.radSesion + '</span><span><i style="background:var(--oro)"></i>' + L.sesCarta + '</span></div>' + fila(L.industria, y.tiempos.industria) + fila(L.academicos, y.tiempos.academico) + '</div>';
-      }
-      if (y.seguridad) {
-        html += '<div><h3>' + L.seguridad + '</h3><p class="nota" style="font-size:13px">' + L.seguridadN + '</p><div class="datos">' + y.seguridad.map(function (c) { return '<div class="dato"><b>' + c[1] + '</b><span>' + esc(tr(c[0])) + '</span></div>'; }).join('') + '</div></div>';
-      }
-      if (y.desglose) {
-        var mx = Math.max.apply(null, y.desglose.map(function (d) { return d[1]; }));
-        html += '<div><h3>' + L.desglose + '</h3><div class="desglose">' + y.desglose.map(function (d) {
-          return '<div class="fila-d"><span>' + esc(tr(d[0])) + '</span><i style="width:' + Math.max(2, Math.round(d[1] / mx * 100)) + '%"></i><b>' + d[1] + '</b></div>';
-        }).join('') + '</div></div>';
-      }
-      $('gestion').innerHTML = html;
-    }
-    pintarG();
-    $('gestion-nota').textContent = tr(g.nota);
 
     // novedades
     function items(lista, conFuente) {

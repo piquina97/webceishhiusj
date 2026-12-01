@@ -33,6 +33,27 @@ def tipo_de(h):
     return 'Otros'
 
 
+# Vocabulario común con el CEISH HSJ-FUCS (scripts/indicadores.py es el mismo en ambos sitios)
+COMUN = {'SUSAR': 'Evento adverso / SUSAR', 'Evento adverso': 'Evento adverso / SUSAR', 'Sometimiento inicial': 'Sometimiento / alcance inicial',
+         'Ajustes a sometimiento': 'Sometimiento / alcance inicial', 'Hoja de vida': 'Hoja de vida / equipo', 'Renovación anual': 'Informe anual',
+         'Informe': 'Informe anual', 'Consentimiento': 'Consentimiento informado'}
+# Fecha de las cartas de cada sesión: la fecha de la carta cuando se conoce; si no, la del paquete "CARTAS PARA FIRMA".
+CARTAS = {1: '2026-02-04', 2: '2026-02-25', 3: '2026-03-16', 4: '2026-03-27', 5: '2026-04-28', 6: '2026-05-08', 7: '2026-05-26',
+          8: '2026-06-10', 9: '2026-06-19', 10: '2026-07-06', 11: '2026-07-23', 12: '2026-08-12', 13: '2026-08-26', 14: '2026-09-08',
+          15: '2026-09-21', 16: '2026-10-07', 17: '2026-10-19', 18: '2026-11-11', 19: '2026-11-23'}
+
+
+def decision(c):
+    c = c.lower()
+    if 'no aprob' in c or 'no se aprueba' in c:
+        return 'No aprueba'
+    if 'aprob' in c or 'aprueba' in c:
+        return 'Aprueba'
+    if 'enterad' in c:
+        return 'Se entera'
+    return ''
+
+
 def extraer(ruta):
     t = pathlib.Path(ruta).read_text(encoding='utf-8', errors='ignore')
     acta = re.search(r'(\d+)\.txt$', str(ruta))
@@ -59,6 +80,8 @@ def extraer(ruta):
             if not a_ and fecha:
                 a_ = fecha[:4] if MESES.get(m_.lower(), 0) <= int(fecha[5:7]) else str(int(fecha[:4]) - 1)
             rad = iso(d_, m_, a_ or '2026')
+            if re.search(r'no serio', c.group(4)[:400], re.I):
+                continue  # los eventos no serios no cuentan en los indicadores
             con = re.search(r'Concepto del Comit[ée]:\s*([^\n]*)', c.group(4))
             filas.append({'acta': acta.group(1) if acta else '', 'fecha_acta': fecha, 'fecha_radicacion': rad,
                           'tipo': tipo_de(sub), 'origen': 'Industria' if industria else 'Académico',
@@ -76,9 +99,15 @@ def main(rutas):
     filas = []
     for r in sorted(rutas):
         filas += extraer(r)
+    salida = []
+    for i, f in enumerate(filas, 1):
+        n = int(f['acta'])
+        salida.append({'carta': 'A%02d-%03d' % (n, i), 'fecha_carta': CARTAS.get(n, ''), 'via': f['via'],
+                       'tipo': COMUN.get(f['tipo'], f['tipo']), 'decision': decision(f['concepto']), 'fecha_acta': f['fecha_acta'],
+                       'fecha_radicacion': f['fecha_radicacion'], 'origen': f['origen']})
     with open(CSV, 'w', newline='', encoding='utf-8') as fh:
-        w = csv.DictWriter(fh, fieldnames=['acta', 'fecha_acta', 'fecha_radicacion', 'tipo', 'origen', 'via', 'concepto'])
-        w.writeheader(); w.writerows(filas)
+        w = csv.DictWriter(fh, fieldnames=['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen'])
+        w.writeheader(); w.writerows(salida)
     print(len(filas), 'trámites')
 
 

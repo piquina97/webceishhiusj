@@ -1,0 +1,114 @@
+/* Indicadores del Comité: el mismo archivo en los sitios del CEISH HSJ-FUCS y del CEISH-HIUSJ. */
+(function () {
+  var raiz = document.getElementById('ind');
+  if (!raiz) return;
+  var EN = document.documentElement.lang === 'en', B = document.documentElement.getAttribute('data-base') || '';
+  var L = EN ? {
+    anio: 'Year:', meses: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], a: ' to ',
+    vol: 'Items handled per year', ind: 'Industry', aca: 'Academic',
+    volN: 'Each item is a decision communicated by letter: initial submissions, amendments, renewals, safety reports and other follow-up.',
+    opo: 'Response time', opoT: function (x) { return 'Response time ' + x + ' (median days)'; }, rad: 'Submission to meeting', car: 'Meeting to letter',
+    sinCar: 'Meeting to letter not measurable this year: letters were dated with the meeting date.',
+    opoN: function (m) { return 'Submission to meeting: from receipt by the Committee to the meeting that decides it. Meeting to letter: from the meeting to the response letter. Target: ' + m + ' days or less in total.'; },
+    p1: 'For investigators and sponsors', p2: 'Participant protection', p3: 'Committee operation',
+    meta: function (m) { return 'Items answered within ' + m + ' days'; }, metaD: 'From submission to letter',
+    nuevos: 'New studies reviewed', nuevosD: 'Initial submissions and resubmissions',
+    aprueba: 'Decisions on new studies that were approval', aprobD: 'The rest asked for changes before approval',
+    seg: 'Safety reports reviewed', segD: 'SUSARs and serious adverse events', segT: 'Median days to safety review', segTD: 'From submission to the meeting',
+    segui: 'Follow-up of approved studies', seguiD: 'Annual reports, amendments, deviations and closures',
+    ses: 'Meetings held', tram: 'Items handled', exp: 'By expedited review', expD: 'No-risk studies reviewed by a delegate',
+    porSes: 'Items per meeting', dias: ' d', sinDato: 'Not available',
+    detalle: 'Safety report detail', detalleN: 'Reports and cases are counted separately: one case can have several reports.'
+  } : {
+    anio: 'Año:', meses: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'], a: ' a ',
+    vol: 'Trámites atendidos por año', ind: 'Industria', aca: 'Académicos',
+    volN: 'Cada trámite es una decisión comunicada por carta: sometimientos, enmiendas, renovaciones, reportes de seguridad y demás seguimiento.',
+    opo: 'Tiempo de respuesta', opoT: function (x) { return 'Tiempo de respuesta ' + x + ' (mediana en días)'; }, rad: 'Radicación a sesión', car: 'Sesión a carta',
+    sinCar: 'Sesión a carta no medible este año: las cartas se fechaban con la fecha de la sesión.',
+    opoN: function (m) { return 'Radicación a sesión: desde que el trámite llega al Comité hasta la sesión que lo decide. Sesión a carta: desde la sesión hasta la carta de respuesta. Meta: ' + m + ' días o menos en total.'; },
+    p1: 'Para investigadores y patrocinadores', p2: 'Protección de los participantes', p3: 'Funcionamiento del Comité',
+    meta: function (m) { return 'Trámites respondidos en ' + m + ' días o menos'; }, metaD: 'De la radicación a la carta',
+    nuevos: 'Estudios nuevos evaluados', nuevosD: 'Sometimientos iniciales y sus reenvíos con ajustes',
+    aprueba: 'Decisiones sobre estudios nuevos que fueron aprobación', aprobD: 'Las demás pidieron ajustes antes de aprobar',
+    seg: 'Reportes de seguridad revisados', segD: 'SUSAR y eventos adversos serios', segT: 'Mediana de días hasta la revisión de seguridad', segTD: 'De la radicación a la sesión',
+    segui: 'Seguimiento de estudios aprobados', seguiD: 'Informes anuales, enmiendas, desviaciones y cierres',
+    ses: 'Sesiones realizadas', tram: 'Trámites atendidos', exp: 'Por vía expedita', expD: 'Estudios sin riesgo revisados por un delegado',
+    porSes: 'Trámites por sesión', dias: ' d', sinDato: 'No disponible',
+    detalle: 'Detalle de los reportes de seguridad', detalleN: 'Reportes y casos se cuentan por separado: un mismo caso puede tener varios reportes.'
+  };
+  var T = {};
+  function tr(x) { return T[x] || x; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function j(u) { return fetch(B + u).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }
+  Promise.all([j('data/indicadores.json'), j('data/sitio.json'), EN ? j('data/sitio.en.json') : Promise.resolve({})]).then(function (d) {
+    T = (d[2] && d[2].textos) || {};
+    pintar(d[0], d[1]);
+  });
+
+  function pintar(ind, sitio) {
+    var serie = ind.serie || [], sel = serie.length ? serie[serie.length - 1].anio : null;
+    var detalles = {};
+    ((sitio.gestion || {}).anios || []).forEach(function (a) { if (a.seguridad) detalles[a.anio] = a.seguridad; });
+    var max = Math.max.apply(null, serie.map(function (x) { return x.tramites; })) * 1.1;
+    function parcial(x) { return x.anio === ind.anio_parcial; }
+    function tramo(x) { return L.meses[0] + L.a + L.meses[+x.mes_corte - 1]; }
+    function etiqueta(x) { return x.anio + (parcial(x) ? ' (' + tramo(x) + ')' : ''); }
+    function v(n, suf) { return n == null ? '–' : n + (suf || ''); }
+    function dato(val, t, d, prev) { return '<div class="dato"><b>' + val + '</b><span>' + t + '</span><small>' + d + (prev != null ? ' · ' + prev : '') + '</small></div>'; }
+
+    raiz.innerHTML =
+      '<div class="anio-sel" id="ind-anios"><span class="nota">' + L.anio + '</span>' + serie.map(function (x) { return '<button type="button" data-anio="' + x.anio + '">' + x.anio + (parcial(x) ? '*' : '') + '</button>'; }).join('') + '</div>' +
+      '<div class="fila" style="gap:48px"><div style="flex:1 1 340px;display:flex;flex-direction:column;gap:14px"><h3 style="font-size:18px">' + L.vol + '</h3>' +
+      '<div class="leyenda"><span><i class="c-ind"></i>' + L.ind + '</span><span><i class="c-aca"></i>' + L.aca + '</span></div><div class="barras" id="ind-barras"></div><p class="nota-chica" id="ind-barras-nota"></p></div>' +
+      '<div style="flex:2 1 520px;display:flex;flex-direction:column;gap:14px"><h3 style="font-size:18px" id="ind-tiempos-t"></h3>' +
+      '<div class="leyenda"><span><i class="c-ind"></i>' + L.rad + '</span><span><i style="background:var(--oro)"></i>' + L.car + '</span></div><div id="ind-tiempos"></div><p class="nota-chica">' + L.opoN(ind.meta_dias) + '</p></div></div>' +
+      '<div class="paneles" id="ind-paneles"></div><div id="ind-detalle"></div>';
+
+    document.getElementById('ind-anios').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { sel = +b.dataset.anio; anio(); } });
+    document.getElementById('ind-barras').addEventListener('click', function (e) { var b = e.target.closest('.barra'); if (b) { sel = +b.dataset.anio; anio(); } });
+
+    function fila(nombre, d) {
+      var a = d.med_rad_acta, b = d.med_acta_carta, k = 260 / 40;
+      if (a == null && b == null) return '';
+      return '<div class="tiempo"><span style="font-weight:600">' + nombre + '</span><div class="eje">' +
+        (a != null ? '<i class="a" style="width:' + Math.max(28, a * k) + 'px">' + a + '</i>' : '') +
+        (b != null ? '<i class="b" style="width:' + Math.max(28, b * k) + 'px">' + b + '</i>' : '') + '</div><b>' + ((a || 0) + (b || 0)) + L.dias + '</b>' +
+        (b == null ? '<div class="meta">' + L.sinCar + '</div>' : '') + '</div>';
+    }
+
+    function anio() {
+      var x = serie.filter(function (y) { return y.anio === sel; })[0], p = serie.filter(function (y) { return y.anio === sel - 1; })[0];
+      document.querySelectorAll('#ind-anios button').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.anio === sel); });
+      document.getElementById('ind-barras').innerHTML = serie.map(function (y) {
+        var h = function (n) { return Math.round(n / max * 150); }, otros = y.tramites - y.industria - y.academico;
+        return '<div class="barra' + (parcial(y) ? ' parcial' : '') + (y.anio === sel ? ' activa' : '') + '" data-anio="' + y.anio + '" role="button" tabindex="0"><b>' + y.tramites + '</b><div class="pila">' +
+          '<i class="c-aca" style="height:' + h(y.academico + Math.max(0, otros) / 2) + 'px"></i><i class="c-ind" style="height:' + h(y.industria + Math.max(0, otros) / 2) + 'px"></i></div><small>' + y.anio + (parcial(y) ? '*' : '') + '</small></div>';
+      }).join('');
+      var pp = serie.filter(parcial)[0];
+      document.getElementById('ind-barras-nota').textContent = (pp ? '* ' + pp.anio + ': ' + tramo(pp) + '. ' : '') + L.volN;
+      document.getElementById('ind-tiempos-t').textContent = L.opoT(etiqueta(x));
+      document.getElementById('ind-tiempos').innerHTML = fila(L.ind, x.industria_det) + fila(L.aca, x.academico_det);
+      var pa = function (k, suf) { return p && p[k] != null ? p.anio + ': ' + p[k] + (suf || '') : null; };
+      document.getElementById('ind-paneles').innerHTML =
+        '<div><h3>' + L.p1 + '</h3><div class="datos">' +
+        dato(v(x.pct_meta, ' %'), L.meta(ind.meta_dias), L.metaD, pa('pct_meta', ' %')) +
+        dato(v(x.nuevos), L.nuevos, L.nuevosD, pa('nuevos')) +
+        dato(v(x.pct_aprueba, ' %'), L.aprueba, L.aprobD, pa('pct_aprueba', ' %')) +
+        '</div></div>' +
+        '<div><h3>' + L.p2 + '</h3><div class="datos">' +
+        dato(v(x.seguridad), L.seg, L.segD, pa('seguridad')) +
+        dato(v(x.med_seguridad, L.dias), L.segT, L.segTD, pa('med_seguridad', L.dias)) +
+        dato(v(x.seguimiento), L.segui, L.seguiD, pa('seguimiento')) +
+        '</div></div>' +
+        '<div><h3>' + L.p3 + '</h3><div class="datos">' +
+        dato(v(x.sesiones), L.ses, etiqueta(x), pa('sesiones')) +
+        dato(x.sesiones ? Math.round(x.tramites / x.sesiones) : '–', L.porSes, L.tram + ': ' + x.tramites, p && p.sesiones ? p.anio + ': ' + Math.round(p.tramites / p.sesiones) : null) +
+        dato(v(x.expedita_pct, ' %'), L.exp, L.expD, pa('expedita_pct', ' %')) +
+        '</div></div>';
+      var det = detalles[String(sel)];
+      document.getElementById('ind-detalle').innerHTML = det ? '<h3>' + L.detalle + '</h3><p class="nota-chica">' + L.detalleN + '</p><div class="datos">' +
+        det.map(function (c) { return '<div class="dato"><b>' + c[1] + '</b><span>' + esc(tr(c[0])) + '</span></div>'; }).join('') + '</div>' : '';
+    }
+    if (sel) anio();
+  }
+})();
