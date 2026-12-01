@@ -23,7 +23,7 @@ def iso(d, m, a):
 
 def tipo_de(ref):
     r = ref.upper()
-    reglas = [('SUSAR', 'Evento adverso / SUSAR'), ('EVENTO ADVERSO', 'Evento adverso / SUSAR'), ('EVENTOS ADVERSOS', 'Evento adverso / SUSAR'),
+    reglas = [('REAPROBACI', 'Informe anual'), ('SUSAR', 'Evento adverso / SUSAR'), ('EVENTO ADVERSO', 'Evento adverso / SUSAR'), ('EVENTOS ADVERSOS', 'Evento adverso / SUSAR'),
               ('CERTIFICACIÓN', 'Certificación / no requiere aval'),
               ('ENMIENDA', 'Enmienda'), ('DESVIACI', 'Desviación'), ('HOJA DE VIDA', 'Hoja de vida / equipo'),
               ('HOJAS DE VIDA', 'Hoja de vida / equipo'), ('CIERRE', 'Cierre'), ('RENOVACI', 'Informe anual'),
@@ -31,7 +31,15 @@ def tipo_de(ref):
               ('PÓLIZA', 'Póliza'), ('MANUAL DEL INVESTIGADOR', 'Manual del investigador'),
               ('MATERIAL', 'Material para paciente'), ('APROBACIÓN DE INICIO', 'Sometimiento / alcance inicial'),
               ('NO APROBACIÓN', 'Sometimiento / alcance inicial'), ('REVISIÓN EXPEDITA', 'Sometimiento / alcance inicial'),
-              ('SOLICITUD DE AJUSTES', 'Sometimiento / alcance inicial')]
+              ('SOLICITUD DE AJUSTES', 'Sometimiento / alcance inicial'),
+              # redacción de las cartas del HIUSJ
+              ('INFORME SEMESTRAL', 'Evento adverso / SUSAR'), ('ACTUALIZACIÓN DE SEGURIDAD', 'Evento adverso / SUSAR'),
+              ('BUENAS PRÁCTICAS CLÍNICAS (BPC)', 'Hoja de vida / equipo'), ('AUSENCIA', 'Hoja de vida / equipo'),
+              ('RESULTADOS FINALES', 'Cierre'), ('INFORME DEL ESTUDIO', 'Cierre'),
+              ('INICIO DEL ESTUDIO', 'Sometimiento / alcance inicial'), ('APROBÓ LA PARTICIPACIÓN', 'Sometimiento / alcance inicial'),
+              ('APRUEBA EL ESTUDIO', 'Sometimiento / alcance inicial'), ('APRUEBA EL PROYECTO', 'Sometimiento / alcance inicial'),
+              ('AJUSTES SOLICITADOS', 'Sometimiento / alcance inicial'), ('AJUSTES PRESENTADOS', 'Sometimiento / alcance inicial'),
+              ('REPORTE DE CASO', 'Sometimiento / alcance inicial')]
     for clave, tipo in reglas:
         if clave in r:
             return tipo
@@ -52,12 +60,12 @@ def extraer(texto):
         dm = re.search(r'(Consignando.*?|la persona delegada realiz.*?)(?=Obligaciones del investigador|Dando cumplimiento|Atentamente|$)', cuerpo, re.S | re.I)
         dec_txt = dm.group(1) if dm else cuerpo[:2500]
         up = (ref + ' ' + dec_txt).upper()
-        via = 'Expedita' if 'EXPEDITA' in dec_txt.upper() else 'Plenaria'
+        via = 'Expedita' if re.search(r'REVISI[OÓ]N EXPEDITA|PERSONA DELEGADA', dec_txt.upper()) else 'Plenaria'
         tipo = 'Sometimiento / alcance inicial' if via == 'Expedita' else tipo_de(dec_txt[:450])
         if tipo == 'Otros':
             tipo = tipo_de(ref)
         D = dec_txt.upper()
-        if 'NO APROB' in D or 'NO SE APRUEBA' in D:
+        if 'NO APROB' in D or 'NO APRUEBA' in D or 'NO SE APRUEBA' in D:
             dec = 'No aprueba'
         elif 'APRUEBA' in D or 'APROBÓ' in D:
             dec = 'Aprueba'
@@ -73,6 +81,8 @@ def extraer(texto):
         actas = actas or [g for g in re.findall(r'acta\s+(?:N[o°.]*\s*)?\d+\s+(?:de la sesión \d+\s+)?del?\s+' + FECHA, cuerpo, re.I) if int(g[2]) >= 2026]
         a = actas[0] if actas else None
         r = re.search(r'comunicaci[oó]n\s+(?:de fecha\s+)?del?\s+' + FECHA, cuerpo, re.I)
+        if re.search(r'RENUNCIA|PASANT[IÍ]A|SE PERMITE RECORDAR|PR[OÓ]XIMAS SESIONES', dec_txt[:600], re.I):
+            continue  # comunicaciones administrativas, no son trámites
         if tipo == 'Evento adverso / SUSAR' and re.search(r'no serio', dec_txt, re.I):
             continue
         salida.append({'carta': num, 'fecha_carta': fecha_carta, 'via': via, 'tipo': tipo,

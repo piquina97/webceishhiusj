@@ -210,3 +210,4 @@ nav.menu{margin-left:auto}
 .barra{cursor:pointer}.barra.activa small{color:var(--azul);font-weight:700}.barra:not(.activa) .pila{opacity:.45}.barra.activa .pila{opacity:1}
 .barra .pila i.c-ind{background:var(--azul)}.barra .pila i.c-aca{background:#9DBFAE}
 .barra.parcial .pila i{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.35) 0 6px,transparent 6px 12px)}
+#ind-detalle h4.grupo{font-family:Inter,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--lila);margin:18px 0 0}

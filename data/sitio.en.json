@@ -263,11 +263,11 @@
   "Trámites revisados en sesión": "Items reviewed at meetings",
   "Aprobaciones por vía expedita (estudios sin riesgo)": "Expedited approvals (no-risk studies)",
   "La mediana de la solicitud a la aprobación incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026. Los tiempos de respuesta salen de las fechas de radicación registradas en las actas; el tramo de sesión a carta, de las sesiones con fecha de carta registrada.": "The median from request to approval includes the time the investigator takes to address requested changes; it covers the 6 new studies approved in 2026. Response times come from the submission dates recorded in the minutes; the meeting-to-letter stage, from meetings with a recorded letter date.",
-  "Casos confirmados como SUSAR": "Cases confirmed as SUSARs",
-  "Cartas semanales de SUSAR internacionales": "Weekly international SUSAR letters",
-  "Reportes individuales incluidos en esas cartas": "Individual reports included in those letters",
-  "Casos distintos revisados": "Distinct cases reviewed",
-  "Eventos adversos serios nacionales": "Local serious adverse events",
-  "Reportes de eventos adversos serios nacionales (iniciales, seguimientos y cierres)": "Local serious adverse event reports (initial, follow-up and closure)"
+  "SUSAR internacionales: cartas semanales recibidas": "International SUSARs: weekly letters received",
+  "SUSAR internacionales: reportes dentro de esas cartas (iniciales y de seguimiento)": "International SUSARs: reports in those letters (initial and follow-up)",
+  "SUSAR internacionales: sujetos distintos reportados": "International SUSARs: distinct subjects reported",
+  "SUSAR internacionales: sujetos con SUSAR confirmado": "International SUSARs: subjects with a confirmed SUSAR",
+  "Eventos adversos serios nacionales: reportes (inicial, seguimientos y cierre)": "Local serious adverse events: reports (initial, follow-up and closure)",
+  "Eventos adversos serios nacionales: sujetos afectados": "Local serious adverse events: subjects affected"
  }
 }

@@ -14,11 +14,11 @@
     meta: function (m) { return 'Items answered within ' + m + ' days'; }, metaD: 'From submission to letter',
     nuevos: 'New studies reviewed', nuevosD: 'Initial submissions and resubmissions',
     aprueba: 'Decisions on new studies that were approval', aprobD: 'The rest asked for changes before approval',
-    seg: 'Safety reports reviewed', segD: 'SUSARs and serious adverse events', segT: 'Median days to safety review', segTD: 'From submission to the meeting',
+    seg: 'Safety letters reviewed', segD: 'SUSARs and serious adverse events. One letter can include several reports and several subjects', segT: 'Median days to safety review', segTD: 'From submission to the meeting',
     segui: 'Follow-up of approved studies', seguiD: 'Annual reports, amendments, deviations and closures',
     ses: 'Meetings held', tram: 'Items handled', exp: 'By expedited review', expD: 'No-risk studies reviewed by a delegate',
     porSes: 'Items per meeting', dias: ' d', sinDato: 'Not available',
-    detalle: 'Safety report detail', detalleN: 'Reports and cases are counted separately: one case can have several reports.'
+    detalle: 'Safety report detail', detalleN: 'Counted three ways: letters received, reports inside them, and subjects. One subject can have several reports (initial and follow-up), and one letter several subjects. Non-serious events are not counted.'
   } : {
     anio: 'Año:', meses: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'], a: ' a ',
     vol: 'Trámites atendidos por año', ind: 'Industria', aca: 'Académicos',
@@ -30,11 +30,11 @@
     meta: function (m) { return 'Trámites respondidos en ' + m + ' días o menos'; }, metaD: 'De la radicación a la carta',
     nuevos: 'Estudios nuevos evaluados', nuevosD: 'Sometimientos iniciales y sus reenvíos con ajustes',
     aprueba: 'Decisiones sobre estudios nuevos que fueron aprobación', aprobD: 'Las demás pidieron ajustes antes de aprobar',
-    seg: 'Reportes de seguridad revisados', segD: 'SUSAR y eventos adversos serios', segT: 'Mediana de días hasta la revisión de seguridad', segTD: 'De la radicación a la sesión',
+    seg: 'Cartas de seguridad revisadas', segD: 'SUSAR y eventos adversos serios. Una carta puede traer varios reportes y varios sujetos', segT: 'Mediana de días hasta la revisión de seguridad', segTD: 'De la radicación a la sesión',
     segui: 'Seguimiento de estudios aprobados', seguiD: 'Informes anuales, enmiendas, desviaciones y cierres',
     ses: 'Sesiones realizadas', tram: 'Trámites atendidos', exp: 'Por vía expedita', expD: 'Estudios sin riesgo revisados por un delegado',
     porSes: 'Trámites por sesión', dias: ' d', sinDato: 'No disponible',
-    detalle: 'Detalle de los reportes de seguridad', detalleN: 'Reportes y casos se cuentan por separado: un mismo caso puede tener varios reportes.'
+    detalle: 'Detalle de los reportes de seguridad', detalleN: 'Se cuenta de tres formas: cartas recibidas, reportes dentro de ellas y sujetos. Un mismo sujeto puede tener varios reportes (inicial y de seguimiento) y una carta puede traer varios sujetos. Los eventos no serios no se cuentan.'
   };
   var T = {};
   function tr(x) { return T[x] || x; }
@@ -106,8 +106,15 @@
         dato(v(x.expedita_pct, ' %'), L.exp, L.expD, pa('expedita_pct', ' %')) +
         '</div></div>';
       var det = detalles[String(sel)];
-      document.getElementById('ind-detalle').innerHTML = det ? '<h3>' + L.detalle + '</h3><p class="nota-chica">' + L.detalleN + '</p><div class="datos">' +
-        det.map(function (c) { return '<div class="dato"><b>' + c[1] + '</b><span>' + esc(tr(c[0])) + '</span></div>'; }).join('') + '</div>' : '';
+      var grupos = [];
+      (det || []).forEach(function (c) {
+        var t = tr(c[0]), k = t.indexOf(': '), g = k > 0 ? t.slice(0, k) : '', n = k > 0 ? t.slice(k + 2) : t;
+        if (!grupos.length || grupos[grupos.length - 1].g !== g) grupos.push({ g: g, items: [] });
+        grupos[grupos.length - 1].items.push([c[1], n.charAt(0).toUpperCase() + n.slice(1)]);
+      });
+      document.getElementById('ind-detalle').innerHTML = det ? '<h3>' + L.detalle + '</h3><p class="nota-chica">' + L.detalleN + '</p>' + grupos.map(function (gr) {
+        return (gr.g ? '<h4 class="grupo">' + esc(gr.g) + '</h4>' : '') + '<div class="datos">' + gr.items.map(function (c) { return '<div class="dato"><b>' + c[0] + '</b><span>' + esc(c[1]) + '</span></div>'; }).join('') + '</div>';
+      }).join('') : '';
     }
     if (sel) anio();
   }
