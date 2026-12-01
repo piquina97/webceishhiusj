@@ -211,3 +211,7 @@ nav.menu{margin-left:auto}
 .barra .pila i.c-ind{background:var(--azul)}.barra .pila i.c-aca{background:#9DBFAE}
 .barra.parcial .pila i{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.35) 0 6px,transparent 6px 12px)}
 #ind-detalle h4.grupo{font-family:Inter,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--lila);margin:18px 0 0}
+.paneles .dato.dos .par{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.paneles .dato.dos .par b{font-size:28px}
+.paneles .dato.dos small.orig{color:var(--texto);font-weight:600;font-size:11px;letter-spacing:.05em;text-transform:uppercase;display:block}
+.paneles .dato.dos .par>div{border-left:3px solid var(--azul);padding-left:10px}.paneles .dato.dos .par>div+div{border-left-color:var(--linea2)}

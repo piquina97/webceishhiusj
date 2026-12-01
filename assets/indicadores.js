@@ -17,8 +17,8 @@
     seg: 'Safety letters reviewed', segD: 'SUSARs and serious adverse events. One letter can include several reports and several subjects', segT: 'Median days to safety review', segTD: 'From submission to the meeting',
     segui: 'Follow-up of approved studies', seguiD: 'Annual reports, amendments, deviations and closures',
     ses: 'Meetings held', tram: 'Items handled', exp: 'By expedited review', expD: 'No-risk studies reviewed by a delegate',
-    porSes: 'Items per meeting', dias: ' d', sinDato: 'Not available',
-    detalle: 'Safety report detail', detalleN: 'Counted three ways: letters received, reports inside them, and subjects. One subject can have several reports (initial and follow-up), and one letter several subjects. Non-serious events are not counted.'
+    porSes: 'Items per meeting', tramD: 'Decisions communicated by letter', dias: ' d', sinDato: 'Not available',
+    detalle: 'Safety report detail (industry studies)', detalleN: 'Counted three ways: letters received, reports inside them, and subjects. One subject can have several reports (initial and follow-up), and one letter several subjects. Non-serious events are not counted.'
   } : {
     anio: 'Año:', meses: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'], a: ' a ',
     vol: 'Trámites atendidos por año', ind: 'Industria', aca: 'Académicos',
@@ -33,8 +33,8 @@
     seg: 'Cartas de seguridad revisadas', segD: 'SUSAR y eventos adversos serios. Una carta puede traer varios reportes y varios sujetos', segT: 'Mediana de días hasta la revisión de seguridad', segTD: 'De la radicación a la sesión',
     segui: 'Seguimiento de estudios aprobados', seguiD: 'Informes anuales, enmiendas, desviaciones y cierres',
     ses: 'Sesiones realizadas', tram: 'Trámites atendidos', exp: 'Por vía expedita', expD: 'Estudios sin riesgo revisados por un delegado',
-    porSes: 'Trámites por sesión', dias: ' d', sinDato: 'No disponible',
-    detalle: 'Detalle de los reportes de seguridad', detalleN: 'Se cuenta de tres formas: cartas recibidas, reportes dentro de ellas y sujetos. Un mismo sujeto puede tener varios reportes (inicial y de seguimiento) y una carta puede traer varios sujetos. Los eventos no serios no se cuentan.'
+    porSes: 'Trámites por sesión', tramD: 'Decisiones comunicadas por carta', dias: ' d', sinDato: 'No disponible',
+    detalle: 'Detalle de los reportes de seguridad (estudios de industria)', detalleN: 'Se cuenta de tres formas: cartas recibidas, reportes dentro de ellas y sujetos. Un mismo sujeto puede tener varios reportes (inicial y de seguimiento) y una carta puede traer varios sujetos. Los eventos no serios no se cuentan.'
   };
   var T = {};
   function tr(x) { return T[x] || x; }
@@ -88,22 +88,27 @@
       document.getElementById('ind-barras-nota').textContent = (pp ? '* ' + pp.anio + ': ' + tramo(pp) + '. ' : '') + L.volN;
       document.getElementById('ind-tiempos-t').textContent = L.opoT(etiqueta(x));
       document.getElementById('ind-tiempos').innerHTML = fila(L.ind, x.industria_det) + fila(L.aca, x.academico_det);
-      var pa = function (k, suf) { return p && p[k] != null ? p.anio + ': ' + p[k] + (suf || '') : null; };
+      var I = x.industria_det, A = x.academico_det, IP = p && p.industria_det, AP = p && p.academico_det;
+      function d2(k, t, d, suf) {
+        var celda = function (nombre, o, op) { return '<div><small class="orig">' + nombre + '</small><b>' + v(o[k], suf) + '</b>' + (op && op[k] != null ? '<small>' + p.anio + ': ' + op[k] + (suf || '') + '</small>' : '') + '</div>'; };
+        return '<div class="dato dos"><span>' + t + '</span><small>' + d + '</small><div class="par">' + celda(L.ind, I, IP) + celda(L.aca, A, AP) + '</div></div>';
+      }
+      function porSes(o) { return x.sesiones ? Math.round(o.tramites / x.sesiones) : null; }
       document.getElementById('ind-paneles').innerHTML =
         '<div><h3>' + L.p1 + '</h3><div class="datos">' +
-        dato(v(x.pct_meta, ' %'), L.meta(ind.meta_dias), L.metaD, pa('pct_meta', ' %')) +
-        dato(v(x.nuevos), L.nuevos, L.nuevosD, pa('nuevos')) +
-        dato(v(x.pct_aprueba, ' %'), L.aprueba, L.aprobD, pa('pct_aprueba', ' %')) +
+        d2('pct_meta', L.meta(ind.meta_dias), L.metaD, ' %') +
+        d2('nuevos', L.nuevos, L.nuevosD) +
+        d2('pct_aprueba', L.aprueba, L.aprobD, ' %') +
         '</div></div>' +
         '<div><h3>' + L.p2 + '</h3><div class="datos">' +
-        dato(v(x.seguridad), L.seg, L.segD, pa('seguridad')) +
-        dato(v(x.med_seguridad, L.dias), L.segT, L.segTD, pa('med_seguridad', L.dias)) +
-        dato(v(x.seguimiento), L.segui, L.seguiD, pa('seguimiento')) +
+        d2('seguridad', L.seg, L.segD) +
+        d2('med_seguridad', L.segT, L.segTD, L.dias) +
+        d2('seguimiento', L.segui, L.seguiD) +
         '</div></div>' +
         '<div><h3>' + L.p3 + '</h3><div class="datos">' +
-        dato(v(x.sesiones), L.ses, etiqueta(x), pa('sesiones')) +
-        dato(x.sesiones ? Math.round(x.tramites / x.sesiones) : '–', L.porSes, L.tram + ': ' + x.tramites, p && p.sesiones ? p.anio + ': ' + Math.round(p.tramites / p.sesiones) : null) +
-        dato(v(x.expedita_pct, ' %'), L.exp, L.expD, pa('expedita_pct', ' %')) +
+        dato(v(x.sesiones), L.ses, etiqueta(x), p && p.sesiones != null ? p.anio + ': ' + p.sesiones : null) +
+        d2('tramites', L.tram, L.tramD) +
+        d2('expedita_pct', L.exp, L.expD, ' %') +
         '</div></div>';
       var det = detalles[String(sel)];
       var grupos = [];
