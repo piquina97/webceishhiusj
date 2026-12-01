@@ -262,11 +262,13 @@
   "Cifras de 2025 tomadas del informe de gestión. Las de 2026 salen de las actas de sesión, de las fichas de evaluación del Comité en REDCap y de las cartas emitidas.": "2025 figures come from the annual management report. 2026 figures come from the meeting minutes, the Committee review forms in REDCap and the letters issued.",
   "Trámites revisados en sesión": "Items reviewed at meetings",
   "Aprobaciones por vía expedita (estudios sin riesgo)": "Expedited approvals (no-risk studies)",
-  "Reportes semanales de SUSAR internacionales": "Weekly international SUSAR reports",
-  "Reportes de eventos adversos serios nacionales, con seguimientos": "Local serious adverse event reports, including follow-ups",
   "La mediana de la solicitud a la aprobación incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026. Los tiempos de respuesta salen de las fechas de radicación registradas en las actas; el tramo de sesión a carta, de las sesiones con fecha de carta registrada.": "The median from request to approval includes the time the investigator takes to address requested changes; it covers the 6 new studies approved in 2026. Response times come from the submission dates recorded in the minutes; the meeting-to-letter stage, from meetings with a recorded letter date.",
-  "Casos internacionales revisados en esos reportes": "International cases reviewed in those reports",
   "Casos confirmados como SUSAR": "Cases confirmed as SUSARs",
-  "Casos de eventos adversos serios nacionales": "Local serious adverse event cases"
+  "Cartas semanales de SUSAR internacionales": "Weekly international SUSAR letters",
+  "Reportes individuales incluidos en esas cartas": "Individual reports included in those letters",
+  "Casos distintos revisados": "Distinct cases reviewed",
+  "Reportes de eventos adversos nacionales (iniciales, seguimientos y cierres)": "Local adverse event reports (initial, follow-up and closure)",
+  "Eventos adversos serios nacionales": "Local serious adverse events",
+  "Eventos adversos no serios notificados": "Non-serious adverse events notified"
  }
 }

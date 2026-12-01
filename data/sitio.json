@@ -235,11 +235,15 @@
     },
     "seguridad": [
      [
-      "Reportes semanales de SUSAR internacionales",
+      "Cartas semanales de SUSAR internacionales",
       27
      ],
      [
-      "Casos internacionales revisados en esos reportes",
+      "Reportes individuales incluidos en esas cartas",
+      589
+     ],
+     [
+      "Casos distintos revisados",
       480
      ],
      [
@@ -247,11 +251,15 @@
       255
      ],
      [
-      "Reportes de eventos adversos serios nacionales, con seguimientos",
+      "Reportes de eventos adversos nacionales (iniciales, seguimientos y cierres)",
       16
      ],
      [
-      "Casos de eventos adversos serios nacionales",
+      "Eventos adversos serios nacionales",
+      3
+     ],
+     [
+      "Eventos adversos no serios notificados",
       3
      ]
     ]
