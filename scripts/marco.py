@@ -25,6 +25,7 @@ def main():
             m = re.search(r'<main class="contenedor documento">\s*(<p class="migas">.*?</p>)\s*(<h1>.*?</h1>)\s*(<p class="ficha">.*?</p>)', h, re.S)
             if m:
                 h = h[:m.start()] + '<div class="banda"><div class="contenedor">%s%s%s</div></div>\n<main class="contenedor documento">' % m.groups() + h[m.end():]
+        h = re.sub(r'assets/(styles\.css|app\.js)(\?v=\d+)?"', lambda m: 'assets/%s%s"' % (m.group(1), re.search(r'assets/styles\.css(\?v=\d+)?"', ref).group(1) or ''), h)
         if 'assets/app.js' not in h:
             h = h.replace('</body>', '<script src="../assets/app.js"></script>\n</body>')
         open(f, 'w', encoding='utf8').write(h)

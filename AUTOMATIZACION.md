@@ -28,3 +28,5 @@ Sitio estático (GitHub Pages), bilingüe. Estructura: portada corta (`index.htm
 - El procedimiento de confidencialidad y conflictos de interés es interno.
 - Ante duda, no publicar y anotarlo en el resumen.
 - Español, sin rayas largas (—) en los textos. Nombres con los dos apellidos.
+
+**Versión de estilos.** Si se cambia `assets/styles.css` o `assets/app.js`, se sube el número `?v=` en todas las páginas (por ejemplo con la fecha y hora, AAAAMMDDHHMM) para que los navegadores no muestren la versión vieja guardada.
