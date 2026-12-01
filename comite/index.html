@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es" data-base="../" data-pbase="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Comité · CEISH-HIUSJ</title>
+<meta name="description" content="Quiénes somos, miembros, certificación INVIMA y registro OHRP. Comité de Ética en Investigación con Seres Humanos del Hospital Infantil Universitario de San José.">
+<link rel="icon" href="../assets/sello-ceish-hiusj.png">
+<link rel="alternate" hreflang="es" href="https://piquina97.github.io/webceishhiusj/comite/">
+<link rel="alternate" hreflang="en" href="https://piquina97.github.io/webceishhiusj/en/comite/">
+<link rel="canonical" href="https://piquina97.github.io/webceishhiusj/comite/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<header class="top">
+ <div class="contenedor">
+  <a class="marca" href="../">
+   <img src="../assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José">
+   <span class="sep"></span>
+   <span><b>CEISH</b><small>HIUSJ</small></span>
+  </a>
+  <button id="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+   <a href="../comite/" aria-current="page">El Comité</a>
+   <a href="../someter/">Someter un estudio</a>
+   <a href="../tramites/">Qué hacer en cada caso</a>
+   <a href="../documentos/">Documentos</a>
+   <a href="../calendario/">Calendario</a>
+   <a href="../tarifas/">Tarifas</a>
+   <a href="../gestion/">Gestión</a>
+   <a href="../participantes/">Participantes</a>
+   <a href="../contacto/">Contacto</a>
+   <a class="idioma" href="../en/comite/" lang="en" hreflang="en">English</a>
+   <a class="btn btn-azul" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros · REDCap</a>
+   <a class="btn btn-borde" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sesión · Zoom</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section id="comite" class="seccion">
+ <div class="contenedor">
+  <div class="fila">
+   <div style="flex:1 1 320px" class="encabezado-seccion">
+    <div class="num"><span>El Comité</span></div>
+    <h1 class="h2">Comité de Ética en Investigación con Seres Humanos del Hospital Infantil Universitario de San José</h1>
+   </div>
+   <div style="flex:2 1 520px;display:flex;flex-direction:column;gap:18px;color:#3A4250">
+    <p>El CEISH-HIUSJ fue creado por la Junta Directiva de la Fundación Hospital Infantil Universitario de San José en el Acta 46 del 24 de febrero de 2011. Es autónomo e independiente para deliberar y decidir. Lo conforman diez miembros con voz y voto, sesiona dos veces al mes y decide con un quórum de la mitad más uno de sus miembros activos, según sus estatutos (SDM-OT-1, versión 6).</p>
+    <p>Evalúa las investigaciones con participantes, datos o muestras vinculados al Hospital y las que le asigna la Universidad FUCS. Se rige por las Resoluciones 8430 de 1993 y 2378 de 2008, la Declaración de Helsinki (2024), las pautas CIOMS y la guía ICH E6(R3), con especial atención a la investigación con niños, niñas y adolescentes.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:600"><a href="../tramites/">Qué hacer en cada caso</a><a href="../calendario/">Calendario de sesiones</a></div>
+   </div>
+  </div>
+
+  <div style="margin-top:56px">
+   <div class="num"><span>Composición</span></div>
+   <h3 style="font-size:26px;margin:10px 0 20px">Miembros permanentes</h3>
+   <div class="lineas borde-sup" id="miembros"></div>
+  </div>
+
+  <div style="margin-top:56px">
+   <h3 style="margin-bottom:10px">Certificaciones en Buenas Prácticas Clínicas</h3>
+   <p class="nota" style="max-width:820px;margin-bottom:14px">El INVIMA certifica a cada institución que investiga con medicamentos por cinco años; el CEISH-HIUSJ hace parte de la certificación del Hospital. <span id="cert-fuente"></span></p>
+   <div class="tabla"><table><thead><tr><th>Centro de investigación</th><th>Resolución INVIMA vigente</th><th>Vigente hasta</th></tr></thead><tbody id="certificaciones"></tbody></table></div>
+  </div>
+  <div style="margin-top:40px" class="registro">
+   <h3 style="margin-bottom:10px">Registro internacional</h3>
+   <p class="nota" style="max-width:820px;margin-bottom:14px">El Comité está registrado ante la Office for Human Research Protections (OHRP) del Departamento de Salud y Servicios Humanos de los Estados Unidos, registro que piden los patrocinadores y agencias financiadoras de ese país. La renovación se hace cada tres años.</p>
+   <div class="tabla"><table><thead><tr><th>Registro de la organización</th><th>Registro del comité (IRB)</th><th>Vigente hasta</th><th></th></tr></thead><tbody id="ohrp"></tbody></table></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="logos"><div class="contenedor">
+ <a href="https://www.hospitalinfantildesanjose.org.co/"><img src="../assets/logo-hiusj.png" alt="Hospital Infantil Universitario de San José"></a>
+ <a href="https://www.fucsalud.edu.co/"><img src="../assets/logo-fucs.png" alt="Universidad FUCS"></a>
+</div></div>
+
+<footer id="contacto">
+ <div class="contenedor">
+  <div class="col"><b class="t">CEISH-HIUSJ</b><span id="c-dir"></span><span id="c-tel"></span><a class="oro" id="c-correo"></a></div>
+  <div class="col"><b style="color:#fff">Comité hermano</b><a class="oro" href="https://piquina97.github.io/webceishhsj/">CEISH HSJ-FUCS · Hospital de San José</a></div>
+  <div class="col"><a class="oro" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros (REDCap)</a><a class="oro" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sala de sesiones (Zoom)</a><span id="actualizado" style="opacity:.75;font-size:12px"></span></div>
+ <nav class="mapa" aria-label="En este sitio"><a href="../comite/">El Comité</a><a href="../someter/">Someter un estudio</a><a href="../tramites/">Qué hacer en cada caso</a><a href="../documentos/">Documentos</a><a href="../calendario/">Calendario</a><a href="../tarifas/">Tarifas</a><a href="../gestion/">Gestión</a><a href="../novedades/">Novedades</a><a href="../participantes/">Participantes</a><a href="../contacto/">Contacto</a></nav>
+ </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

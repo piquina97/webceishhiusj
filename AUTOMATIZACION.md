@@ -1,6 +1,6 @@
 # Actualización del sitio del CEISH-HIUSJ
 
-Sitio estático (GitHub Pages), bilingüe: `index.html` (español) y `en/index.html` (inglés). Ambos usan `assets/app.js` y los datos de `data/`.
+Sitio estático (GitHub Pages), bilingüe. Estructura: portada corta (`index.html`) y una página por sección, cada una en su carpeta: `comite/`, `someter/`, `tramites/`, `documentos/` (lista y páginas de cada documento), `calendario/`, `tarifas/`, `gestion/`, `novedades/`, `participantes/`, `contacto/`. La versión en inglés repite las mismas carpetas bajo `en/`. Todas usan `assets/app.js` y los datos de `data/`: el contenido que cambia se edita en los JSON, no en el HTML. Un texto fijo de una página se cambia en su `index.html` y en el mismo archivo bajo `en/`. Si se cambia el menú o el pie, se cambia en todas las páginas y luego se corre `python3 scripts/marco.py`, que copia cabecera y pie de `documentos/index.html` a las páginas de documentos y regenera `sitemap.xml`. Si se agrega una página nueva, también se corre `scripts/marco.py`.
 
 | Archivo | Qué contiene | De dónde sale |
 |---|---|---|
@@ -18,7 +18,7 @@ Sitio estático (GitHub Pages), bilingüe: `index.html` (español) y `en/index.h
 6. **Registro OHRP.** `registro_ohrp`: IORG0012809, IRB00015136, registrado el 8 de mayo de 2026, vence el 8 de mayo de 2029. Desde febrero de 2029, avisar en el resumen que hay que renovarlo en https://ohrp.cit.nih.gov/efile. También se actualiza dentro de los 90 días siguientes a un cambio de Presidente. La confirmación de OHRP llega a pvasquez@fucsalud.edu.co.
 7. **Certificación INVIMA.** Una vez al mes, revisar el listado de instituciones certificadas en BPC del INVIMA. Resolución vigente del Hospital: 2023030096, hasta el 31 de julio de 2028. Desde mayo de 2028, avisar en el resumen que se acerca la renovación.
 8. **Novedades.** Igual que el sitio del CEISH HSJ-FUCS: normativa (fuentes oficiales con enlace), novedades del Comité y eventos académicos. Máximo dos nuevas por columna por semana.
-9. **Inglés.** Todo texto nuevo o cambiado en `sitio.json` se agrega a `sitio.en.json`. Los cambios de texto fijo en `index.html` se replican en `en/index.html`.
+9. **Inglés.** Todo texto nuevo o cambiado en `sitio.json` se agrega a `sitio.en.json`. Los cambios de texto fijo en una página se replican en la misma página bajo `en/`.
 10. **Publicar y resumir.** `actualizado` con la fecha de hoy; commit y push; correo corto a pablovasquezmd@gmail.com con lo que cambió, lo que no se publicó y por qué.
 
 ## Reglas que no se rompen

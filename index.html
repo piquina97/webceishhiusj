@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-base="" data-pbase="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,20 +17,22 @@
 
 <header class="top">
  <div class="contenedor">
-  <a class="marca" href="#">
+  <a class="marca" href="./">
    <img src="assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José">
    <span class="sep"></span>
    <span><b>CEISH</b><small>HIUSJ</small></span>
   </a>
   <button id="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav class="menu" id="menu" aria-label="Principal">
-   <a href="#comite">El Comité</a>
-   <a href="#sometimiento">Sometimiento</a>
-   <a href="#procedimientos">Guía de trámites</a>
-   <a href="#indicadores">Gestión</a>
-   <a href="#novedades">Novedades</a>
-   <a href="#participantes">Participantes</a>
-   <a href="#escribanos">Contacto</a>
+   <a href="comite/">El Comité</a>
+   <a href="someter/">Someter un estudio</a>
+   <a href="tramites/">Qué hacer en cada caso</a>
+   <a href="documentos/">Documentos</a>
+   <a href="calendario/">Calendario</a>
+   <a href="tarifas/">Tarifas</a>
+   <a href="gestion/">Gestión</a>
+   <a href="participantes/">Participantes</a>
+   <a href="contacto/">Contacto</a>
    <a class="idioma" href="en/" lang="en" hreflang="en">English</a>
    <a class="btn btn-azul" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros · REDCap</a>
    <a class="btn btn-borde" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sesión · Zoom</a>
@@ -38,6 +40,7 @@
  </div>
 </header>
 
+<main>
 <section class="portada">
  <img class="marca-agua" src="assets/sello-dorado.png" alt="" aria-hidden="true">
  <div class="contenedor">
@@ -48,8 +51,8 @@
    <div class="raya"></div>
    <p>Protegemos los derechos, la seguridad y el bienestar de los niños, niñas, adolescentes y adultos que participan en investigación, con procesos documentados y trazables para investigadores, patrocinadores, instituciones y entes de control.</p>
    <div class="acciones">
-    <a class="btn btn-oro" href="#sometimiento">Cómo someter un estudio</a>
-    <a class="link" href="#indicadores">Ver la gestión del Comité</a>
+    <a class="btn btn-oro" href="someter/">Cómo someter un estudio</a>
+    <a class="link" href="gestion/">Ver la gestión del Comité</a>
    </div>
   </div>
   <div class="franja">
@@ -61,139 +64,8 @@
  </div>
 </section>
 
-<section id="comite" class="seccion">
- <div class="contenedor">
-  <div class="fila">
-   <div style="flex:1 1 320px" class="encabezado-seccion">
-    <div class="num">01 <span>· El Comité</span></div>
-    <h2>Comité de Ética en Investigación con Seres Humanos del Hospital Infantil Universitario de San José</h2>
-   </div>
-   <div style="flex:2 1 520px;display:flex;flex-direction:column;gap:18px;color:#3A4250">
-    <p>El CEISH-HIUSJ fue creado por la Junta Directiva de la Fundación Hospital Infantil Universitario de San José en el Acta 46 del 24 de febrero de 2011. Es autónomo e independiente para deliberar y decidir. Lo conforman diez miembros con voz y voto, sesiona dos veces al mes y decide con un quórum de la mitad más uno de sus miembros activos, según sus estatutos (SDM-OT-1, versión 6).</p>
-    <p>Evalúa las investigaciones con participantes, datos o muestras vinculados al Hospital y las que le asigna la Universidad FUCS. Se rige por las Resoluciones 8430 de 1993 y 2378 de 2008, la Declaración de Helsinki (2024), las pautas CIOMS y la guía ICH E6(R3), con especial atención a la investigación con niños, niñas y adolescentes.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:600"><a href="#procedimientos">Qué hacer en cada caso</a><a href="#calendario">Calendario de sesiones</a></div>
-   </div>
-  </div>
-
-  <div style="margin-top:56px">
-   <div class="num">02 <span>· Composición</span></div>
-   <h3 style="font-size:26px;margin:10px 0 20px">Miembros permanentes</h3>
-   <div class="lineas borde-sup" id="miembros"></div>
-  </div>
-
-  <div style="margin-top:56px">
-   <h3 style="margin-bottom:10px">Certificaciones en Buenas Prácticas Clínicas</h3>
-   <p class="nota" style="max-width:820px;margin-bottom:14px">El INVIMA certifica a cada institución que investiga con medicamentos por cinco años; el CEISH-HIUSJ hace parte de la certificación del Hospital. <span id="cert-fuente"></span></p>
-   <div class="tabla"><table><thead><tr><th>Centro de investigación</th><th>Resolución INVIMA vigente</th><th>Vigente hasta</th></tr></thead><tbody id="certificaciones"></tbody></table></div>
-  </div>
-  <div style="margin-top:40px" class="registro">
-   <h3 style="margin-bottom:10px">Registro internacional</h3>
-   <p class="nota" style="max-width:820px;margin-bottom:14px">El Comité está registrado ante la Office for Human Research Protections (OHRP) del Departamento de Salud y Servicios Humanos de los Estados Unidos, registro que piden los patrocinadores y agencias financiadoras de ese país. La renovación se hace cada tres años.</p>
-   <div class="tabla"><table><thead><tr><th>Registro de la organización</th><th>Registro del comité (IRB)</th><th>Vigente hasta</th><th></th></tr></thead><tbody id="ohrp"></tbody></table></div>
-  </div>
- </div>
-</section>
-
-<section id="sometimiento" class="seccion alterna">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">03 <span>· Para investigadores y patrocinadores</span></div><h2>Sometimiento de estudios</h2></div>
-  <div class="pasos">
-   <div><span class="n">1</span><div><h3 style="font-size:18px">Evaluación inicial</h3><p class="nota">En sesión plena, con ficha de evaluación por miembro.</p></div></div>
-   <div><span class="n">2</span><div><h3 style="font-size:18px">Vía expedita</h3><p class="nota">Estudios sin riesgo y ajustes menores.</p></div></div>
-   <div><span class="n">3</span><div><h3 style="font-size:18px">Seguimiento</h3><p class="nota">Enmiendas, renovación anual y reporte de eventos adversos serios.</p></div></div>
-   <div><span class="n">4</span><div><h3 style="font-size:18px">Cierre</h3><p class="nota">Informe final al terminar o suspender el estudio.</p></div></div>
-  </div>
-  <h3 style="font-size:24px;margin-top:40px">Dos rutas de ingreso</h3>
-  <div class="fila columnas rutas" style="margin-top:12px">
-   <div><h3>Proyectos de la Universidad FUCS</h3><p class="nota">Para docentes, residentes y estudiantes de la Universidad.</p>
-    <ol class="ruta"><li>Registre el proyecto en SIDI y complete los avales que pide la Universidad. Cuando queda en estado <b>Listo para aval</b>, la solicitud llega al Comité.</li>
-    <li>Estudios sin riesgo: se revisan por vía expedita con los documentos cargados en SIDI y se responden por carta. Los que no involucran seres humanos reciben carta de que no requieren aval.</li>
-    <li>Riesgo mínimo o mayor: la secretaría le asigna fecha de sesión. Envíe protocolo y documentos al correo del Comité en la fecha indicada y preséntelo en la sesión.</li>
-    <li>Los ajustes se envían con control de cambios y en versión limpia. Mantenga SIDI actualizado con la versión aprobada.</li></ol></div>
-   <div><h3>Hospital, otros centros y patrocinadores</h3><p class="nota">Estudios de la industria, de otras instituciones o del Hospital que no pasan por SIDI.</p>
-    <ol class="ruta"><li>Envíe al correo del Comité la carta al Presidente, los documentos y la lista de chequeo CI-FO-27.</li>
-    <li>La secretaría acusa recibo, asigna evaluadores y fija la sesión.</li>
-    <li>El investigador principal presenta el estudio en la sesión, cuando se requiere.</li>
-    <li>La decisión se comunica por carta. Desde ahí rigen los plazos de seguimiento de la guía de trámites.</li></ol></div>
-  </div>
-  <div class="fila columnas" style="margin-top:32px">
-   <div><h3>Documentos y formatos</h3><p class="nota">La lista de chequeo de recepción (CI-FO-27) acompaña todo sometimiento. Qué enviar en cada trámite y qué revisa el Comité está en la guía de trámites.</p><a href="mailto:ceish@hospitalinfantildesanjose.org.co?subject=Solicitud%20de%20formatos%20de%20sometimiento" style="font-weight:600">Solicitar formatos</a></div>
-   <div><h3>Compromisos del investigador</h3><p class="nota">La aprobación tiene vigencia de un año. Toda enmienda se somete antes de implementarse, la póliza se mantiene vigente sin vacíos y los SUSAR se reportan en los plazos establecidos.</p></div>
-   <div><h3>Tarifas</h3><p class="nota">Las tarifas vigentes para estudios patrocinados por la industria, aprobadas por el Comité para el año en curso.</p><a href="#tarifas" style="font-weight:600">Ver tarifas</a></div>
-  </div>
-
-  <div id="calendario" style="margin-top:48px">
-   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px">
-    <h3 style="font-size:24px" id="cal-titulo">Calendario de sesiones</h3>
-    <div class="nota" id="cal-nota"></div>
-   </div>
-   <div class="cal" id="cal"></div>
-   <div class="avisos" id="avisos"></div>
-  </div>
-
-  <div id="tarifas" style="margin-top:48px">
-   <h3 style="font-size:24px" id="tar-titulo">Tarifas</h3>
-   <p class="nota" id="tar-nota"></p>
-   <div class="tabla"><table><thead><tr><th>Concepto</th><th style="text-align:right">Valor (COP)</th><th>Cuándo aplica</th></tr></thead><tbody id="tar-tabla"></tbody></table></div>
-  </div>
-  <p style="border-top:1px solid var(--linea);padding-top:20px;margin-top:32px;font-size:15px;color:#3A4250">El investigador tiene derecho a recibir respuesta en los plazos establecidos, conocer de forma motivada las decisiones, solicitar reconsideración y ser oído por el Comité, y a una evaluación imparcial y confidencial.</p>
- </div>
-</section>
-
-<section id="procedimientos" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">04 <span>· Guía de trámites</span></div><h2>Qué hacer en cada caso</h2><p class="nota" style="max-width:760px">Qué enviar, en qué plazo y qué revisa el Comité en cada trámite. Lo que revisa corresponde a las fichas de evaluación que diligencia cada miembro.</p></div>
-  <div class="casos" id="casos"></div>
-  <h3 style="font-size:22px;margin-top:48px">Documentos del Comité</h3>
-  <p class="nota" id="docs-nota" style="max-width:760px"></p>
-  <div class="tabla"><table><thead><tr><th>Código</th><th>Documento</th><th>Versión</th><th></th></tr></thead><tbody id="documentos"></tbody></table></div>
- </div>
-</section>
-
-<section id="indicadores" class="seccion alterna">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">05 <span>· Rendición de cuentas</span></div><h2>Gestión del Comité</h2><p class="nota" style="max-width:760px" id="gestion-nota"></p></div>
-  <div class="fila comparar" id="gestion"></div>
- </div>
-</section>
-
-<section id="novedades" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">06 <span>· Actualización</span></div><h2>Normativa y novedades</h2></div>
-  <div class="fila" style="gap:48px">
-   <div style="flex:1 1 460px"><div class="etiqueta">Normativa</div><div class="borde-sup" id="nov-normativa"></div></div>
-   <div style="flex:1 1 380px"><div class="etiqueta">El Comité</div><div class="borde-sup" id="nov-comite"></div></div>
-   <div style="flex:1 1 100%"><div class="etiqueta">Academia y eventos</div><div class="borde-sup" id="nov-academia"></div></div>
-  </div>
- </div>
-</section>
-
-<section id="participantes" class="seccion alterna">
- <div class="contenedor fila" style="gap:48px">
-  <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:18px">
-   <div class="num">07 <span>· Para participantes</span></div>
-   <h2>Si usted o su hijo participan en un estudio, esto le interesa</h2>
-   <p class="cita">Participar es su decisión, y puede cambiarla en cualquier momento.</p>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>¿Qué es un comité de ética?</h3><p class="nota">Un grupo independiente que revisa cada estudio antes de iniciar y durante su desarrollo para proteger a quienes participan.</p></div>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>Sus derechos</h3><p class="nota">Recibir información clara, decidir libremente, retirarse en cualquier momento sin afectar la atención y que los datos sean confidenciales. Los niños y adolescentes también dan su asentimiento, según su edad y madurez.</p></div>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>El consentimiento informado</h3><p class="nota">Antes de firmar, pregunte para qué es el estudio, qué le van a hacer, qué riesgos tiene y a quién llamar si tiene dudas. Guarde siempre su copia.</p></div>
-  </div>
-  <div class="caja" style="flex:1 1 420px">
-   <h3 style="font-size:24px">Escriba al Comité</h3>
-   <p class="nota">Para dudas sobre sus derechos o para verificar si un estudio está aprobado por este Comité, escríbanos indicando su nombre, un dato de contacto y, si lo conoce, el nombre del estudio.</p>
-   <p style="font-size:13px;border-left:2px solid #9AA5B5;padding-left:12px">Este canal no atiende urgencias médicas ni reportes de eventos adversos. En esos casos comuníquese de inmediato con el investigador del estudio. No incluya datos de su historia clínica.</p>
-   <a class="btn btn-azul" style="align-self:flex-start;padding:12px 24px" href="mailto:ceish@hospitalinfantildesanjose.org.co?subject=Consulta%20de%20participante">Escribir al Comité</a>
-   <p style="font-size:12px;color:var(--gris)">Sus datos se tratan conforme a la Ley 1581 de 2012 y a la política de datos personales del Hospital Infantil Universitario de San José.</p>
-  </div>
- </div>
-</section>
-
-<section id="escribanos" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">08 <span>· Contacto</span></div><h2>Escriba al Comité</h2><p class="nota" style="max-width:760px">Elija quién es usted para que su mensaje llegue con el asunto correcto. Respondemos por correo en días hábiles. Este canal no reemplaza los trámites formales: los reportes de seguridad y los documentos para evaluación se envían según la guía de trámites.</p></div>
-  <div class="contactos" id="contactos"></div>
- </div>
-</section>
+<section class="seccion"><div class="contenedor"><div class="accesos"><a class="acceso" href="comite/"><h2>El Comité</h2><p>Quiénes somos, miembros, certificación INVIMA y registro OHRP.</p></a><a class="acceso" href="someter/"><h2>Someter un estudio</h2><p>Las rutas de ingreso, los pasos de la evaluación y los compromisos del investigador.</p></a><a class="acceso" href="tramites/"><h2>Qué hacer en cada caso</h2><p>Qué enviar, en qué plazo y qué revisa el Comité en cada trámite.</p></a><a class="acceso" href="documentos/"><h2>Documentos</h2><p>Procedimientos e instructivos vigentes del Comité, para leer en línea.</p></a><a class="acceso" href="calendario/"><h2>Calendario</h2><p>Fechas de las sesiones del año y la próxima sesión.</p></a><a class="acceso" href="tarifas/"><h2>Tarifas</h2><p>Valores vigentes para estudios patrocinados por la industria.</p></a><a class="acceso" href="gestion/"><h2>Gestión</h2><p>Sesiones realizadas, cartas emitidas y trámites atendidos.</p></a><a class="acceso" href="novedades/"><h2>Novedades</h2><p>Cambios normativos, noticias del Comité, academia y eventos.</p></a><a class="acceso" href="participantes/"><h2>Participantes</h2><p>Sus derechos si usted o su hijo participan en un estudio.</p></a><a class="acceso" href="contacto/"><h2>Contacto</h2><p>Escriba al Comité: investigadores, patrocinadores, participantes y otras personas.</p></a></div></div></section>
+</main>
 
 <div class="logos"><div class="contenedor">
  <a href="https://www.hospitalinfantildesanjose.org.co/"><img src="assets/logo-hiusj.png" alt="Hospital Infantil Universitario de San José"></a>
@@ -205,6 +77,7 @@
   <div class="col"><b class="t">CEISH-HIUSJ</b><span id="c-dir"></span><span id="c-tel"></span><a class="oro" id="c-correo"></a></div>
   <div class="col"><b style="color:#fff">Comité hermano</b><a class="oro" href="https://piquina97.github.io/webceishhsj/">CEISH HSJ-FUCS · Hospital de San José</a></div>
   <div class="col"><a class="oro" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros (REDCap)</a><a class="oro" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sala de sesiones (Zoom)</a><span id="actualizado" style="opacity:.75;font-size:12px"></span></div>
+ <nav class="mapa" aria-label="En este sitio"><a href="comite/">El Comité</a><a href="someter/">Someter un estudio</a><a href="tramites/">Qué hacer en cada caso</a><a href="documentos/">Documentos</a><a href="calendario/">Calendario</a><a href="tarifas/">Tarifas</a><a href="gestion/">Gestión</a><a href="novedades/">Novedades</a><a href="participantes/">Participantes</a><a href="contacto/">Contacto</a></nav>
  </div>
 </footer>
 

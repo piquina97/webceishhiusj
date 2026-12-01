@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-base="../" data-pbase="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,12 +13,32 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DigitalDocument", "name": "Sanción y suspensión de estudios", "identifier": "sancion-suspension", "version": "1", "inLanguage": "es", "url": "https://piquina97.github.io/webceishhiusj/documentos/sancion-suspension.html", "publisher": {"@type": "Organization", "name": "Comité de Ética en Investigación con Seres Humanos CEISH-HIUSJ"}}</script>
 </head>
 <body class="doc">
-<header class="top"><div class="contenedor">
- <a class="marca" href="../index.html"><img src="../assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José"><span class="sep"></span><span><b>CEISH</b><small>HIUSJ</small></span></a>
- <nav class="menu doc-menu"><a href="../index.html#procedimientos">Guía de trámites</a><a href="../index.html#sometimiento">Sometimiento</a><a href="../index.html#escribanos">Contacto</a></nav>
-</div></header>
+<header class="top">
+ <div class="contenedor">
+  <a class="marca" href="../">
+   <img src="../assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José">
+   <span class="sep"></span>
+   <span><b>CEISH</b><small>HIUSJ</small></span>
+  </a>
+  <button id="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal">
+   <a href="../comite/">El Comité</a>
+   <a href="../someter/">Someter un estudio</a>
+   <a href="../tramites/">Qué hacer en cada caso</a>
+   <a href="../documentos/" aria-current="page">Documentos</a>
+   <a href="../calendario/">Calendario</a>
+   <a href="../tarifas/">Tarifas</a>
+   <a href="../gestion/">Gestión</a>
+   <a href="../participantes/">Participantes</a>
+   <a href="../contacto/">Contacto</a>
+   <a class="idioma" href="../en/documentos/" lang="en" hreflang="en">English</a>
+   <a class="btn btn-azul" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros · REDCap</a>
+   <a class="btn btn-borde" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sesión · Zoom</a>
+  </nav>
+ </div>
+</header>
 <main class="contenedor documento">
- <p class="migas"><a href="../index.html#procedimientos">Documentos del Comité</a></p>
+ <p class="migas"><a href="./">Documentos del Comité</a></p>
  <h1>Sanción y suspensión de estudios</h1>
  <p class="ficha">Código en asignación por Calidad · Versión 1 · 2026 · Aprobó: Miembros del CEISH · Hospital Infantil Universitario de San José</p>
  <div class="cuerpo">
@@ -212,6 +232,19 @@ Prácticas Clínicas).</p>
  <p class="nota pie-doc">Versión vigente publicada por el Comité. Para consultas sobre este documento escriba a <a href="mailto:ceish@hospitalinfantildesanjose.org.co?subject=Consulta%20Sanción%20y%20suspensión%20de%20estudios">ceish@hospitaldesanjose.org.co</a>.</p>
  <nav class="otros"><h2>Otros documentos</h2><ul><li><a href="estatutos.html">SDM-OT-1 Estatutos del Comité</a></li><li><a href="recepcion-documentos.html">Recepción de documentos y agendamiento</a></li><li><a href="revision-metodologica-etica.html">Revisión metodológica y ética</a></li><li><a href="consentimiento-informado.html">Evaluación del consentimiento informado</a></li><li><a href="hojas-de-vida.html">Verificación de hojas de vida</a></li><li><a href="manual-investigador.html">Revisión del manual del investigador</a></li><li><a href="poliza.html">Evaluación de pólizas</a></li><li><a href="enmiendas.html">Gestión de enmiendas</a></li><li><a href="desviaciones.html">Gestión de desviaciones</a></li><li><a href="eventos-adversos.html">SDM-PR-8 Reporte de eventos adversos serios</a></li><li><a href="seguimiento-cierre.html">Seguimiento y cierre de estudios</a></li><li><a href="respuesta-tramites.html">Respuesta a trámites</a></li><li><a href="seguimiento-tramites.html">Seguimiento de trámites</a></li></ul></nav>
 </main>
-<footer id="contacto"><div class="contenedor"><div class="col"><b class="t">CEISH-HIUSJ</b><span>Carrera 52 No. 67A-71, Bogotá</span><a class="oro" href="mailto:ceish@hospitalinfantildesanjose.org.co">ceish@hospitalinfantildesanjose.org.co</a></div></div></footer>
+<div class="logos"><div class="contenedor">
+ <a href="https://www.hospitalinfantildesanjose.org.co/"><img src="../assets/logo-hiusj.png" alt="Hospital Infantil Universitario de San José"></a>
+ <a href="https://www.fucsalud.edu.co/"><img src="../assets/logo-fucs.png" alt="Universidad FUCS"></a>
+</div></div>
+
+<footer id="contacto">
+ <div class="contenedor">
+  <div class="col"><b class="t">CEISH-HIUSJ</b><span id="c-dir"></span><span id="c-tel"></span><a class="oro" id="c-correo"></a></div>
+  <div class="col"><b style="color:#fff">Comité hermano</b><a class="oro" href="https://piquina97.github.io/webceishhsj/">CEISH HSJ-FUCS · Hospital de San José</a></div>
+  <div class="col"><a class="oro" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Acceso miembros (REDCap)</a><a class="oro" data-enlace="zoom" target="_blank" rel="noopener" hidden>Sala de sesiones (Zoom)</a><span id="actualizado" style="opacity:.75;font-size:12px"></span></div>
+ <nav class="mapa" aria-label="En este sitio"><a href="../comite/">El Comité</a><a href="../someter/">Someter un estudio</a><a href="../tramites/">Qué hacer en cada caso</a><a href="../documentos/">Documentos</a><a href="../calendario/">Calendario</a><a href="../tarifas/">Tarifas</a><a href="../gestion/">Gestión</a><a href="../novedades/">Novedades</a><a href="../participantes/">Participantes</a><a href="../contacto/">Contacto</a></nav>
+ </div>
+</footer>
+<script src="../assets/app.js"></script>
 </body>
 </html>

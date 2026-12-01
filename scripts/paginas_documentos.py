@@ -6,7 +6,7 @@ Uso: python3 scripts/paginas_documentos.py <carpeta_con_docx>
 La carpeta debe tener los Word corregidos con el nombre <CÓDIGO>_v<versión>.docx
 (o <CÓDIGO>.docx si no tiene versión), como en Dropbox
 /tmp/hiusj_docs (copias con nombre <slug>.docx).
-Escribe documentos/<código>.html, documentos/img/ y sitemap.xml.
+Escribe las páginas en documentos/ y luego scripts/marco.py les pone cabecera y pie y regenera sitemap.xml.
 Los Word no se copian al sitio.
 """
 import html, json, os, re, shutil, subprocess, sys, tempfile
@@ -143,11 +143,8 @@ def main(carpeta):
         open(os.path.join(RAIZ, d['pagina']), 'w', encoding='utf8').write(pagina)
         print('ok', d['pagina'])
     json.dump(sitio, open(os.path.join(RAIZ, 'data/sitio.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-    urls = [SITIO, SITIO + 'en/'] + [SITIO + d['pagina'] for d, _ in hechos]
-    open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        ''.join('<url><loc>%s</loc></url>\n' % u for u in urls) + '</urlset>\n')
-    open(os.path.join(RAIZ, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n' % SITIO)
+    import marco
+    marco.main()  # cabecera, pie, sitemap y robots
 
 
 if __name__ == '__main__':

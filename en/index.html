@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-base="../" data-pbase="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CEISH-HIUSJ · Human Research Ethics Committee, Hospital Infantil Universitario de San José, Bogotá</title>
+<title>CEISH-HIUSJ · Research Ethics Committee of Hospital Infantil Universitario de San José</title>
 <meta name="description" content="Human Research Ethics Committee (IRB/IEC) of Hospital Infantil Universitario de San José, a pediatric university hospital in Bogotá, Colombia: study submission, procedures, timelines, fees and activity.">
 <link rel="icon" href="../assets/sello-ceish-hiusj.png">
 <link rel="alternate" hreflang="es" href="https://piquina97.github.io/webceishhiusj/">
@@ -17,20 +17,22 @@
 
 <header class="top">
  <div class="contenedor">
-  <a class="marca" href="#">
+  <a class="marca" href="./">
    <img src="../assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José">
    <span class="sep"></span>
    <span><b>CEISH</b><small>HIUSJ</small></span>
   </a>
   <button id="abrir-menu" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="menu" id="menu" aria-label="Main">
-   <a href="#comite">The Committee</a>
-   <a href="#sometimiento">Submission</a>
-   <a href="#procedimientos">Submission guide</a>
-   <a href="#indicadores">Activity</a>
-   <a href="#novedades">News</a>
-   <a href="#participantes">Participants</a>
-   <a href="#escribanos">Contact</a>
+   <a href="comite/">The Committee</a>
+   <a href="someter/">Submit a study</a>
+   <a href="tramites/">What to do in each case</a>
+   <a href="documentos/">Documents</a>
+   <a href="calendario/">Calendar</a>
+   <a href="tarifas/">Fees</a>
+   <a href="gestion/">Activity</a>
+   <a href="participantes/">Participants</a>
+   <a href="contacto/">Contact</a>
    <a class="idioma" href="../" lang="es" hreflang="es">Español</a>
    <a class="btn btn-azul" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Members · REDCap</a>
    <a class="btn btn-borde" data-enlace="zoom" target="_blank" rel="noopener" hidden>Meeting · Zoom</a>
@@ -38,6 +40,7 @@
  </div>
 </header>
 
+<main>
 <section class="portada">
  <img class="marca-agua" src="../assets/sello-dorado.png" alt="" aria-hidden="true">
  <div class="contenedor">
@@ -48,8 +51,8 @@
    <div class="raya"></div>
    <p>We protect the rights, safety and well-being of the children, adolescents and adults who take part in research, with documented and traceable processes for investigators, sponsors, institutions and regulators.</p>
    <div class="acciones">
-    <a class="btn btn-oro" href="#sometimiento">How to submit a study</a>
-    <a class="link" href="#indicadores">See the Committee's activity</a>
+    <a class="btn btn-oro" href="someter/">How to submit a study</a>
+    <a class="link" href="gestion/">See the Committee's activity</a>
    </div>
   </div>
   <div class="franja">
@@ -61,139 +64,8 @@
  </div>
 </section>
 
-<section id="comite" class="seccion">
- <div class="contenedor">
-  <div class="fila">
-   <div style="flex:1 1 320px" class="encabezado-seccion">
-    <div class="num">01 <span>· The Committee</span></div>
-    <h2>Human Research Ethics Committee of Hospital Infantil Universitario de San José</h2>
-   </div>
-   <div style="flex:2 1 520px;display:flex;flex-direction:column;gap:18px;color:#3A4250">
-    <p>The CEISH-HIUSJ (Comité de Ética en Investigación con Seres Humanos) was created by the Board of Directors of Fundación Hospital Infantil Universitario de San José in Minutes 46 of February 24, 2011. It is autonomous and independent in its deliberations and decisions. It has ten voting members, meets twice a month and decides with a quorum of half plus one of its active members, under its statutes (SDM-OT-1, version 6).</p>
-    <p>It reviews research involving participants, data or samples linked to the Hospital and studies assigned by Universidad FUCS. It follows Resolutions 8430 of 1993 and 2378 of 2008, the Declaration of Helsinki (2024), the CIOMS guidelines and ICH E6(R3), with particular attention to research with children and adolescents.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:600"><a href="#procedimientos">What to do in each case</a><a href="#calendario">Meeting calendar</a></div>
-   </div>
-  </div>
-
-  <div style="margin-top:56px">
-   <div class="num">02 <span>· Membership</span></div>
-   <h3 style="font-size:26px;margin:10px 0 20px">Permanent members</h3>
-   <div class="lineas borde-sup" id="miembros"></div>
-  </div>
-
-  <div style="margin-top:56px">
-   <h3 style="margin-bottom:10px">Good Clinical Practice certifications</h3>
-   <p class="nota" style="max-width:820px;margin-bottom:14px">INVIMA, the Colombian regulatory agency, certifies each institution conducting drug research for five years; the CEISH-HIUSJ is part of the Hospital's certification. <span id="cert-fuente"></span></p>
-   <div class="tabla"><table><thead><tr><th>Research site</th><th>Current INVIMA resolution</th><th>Valid until</th></tr></thead><tbody id="certificaciones"></tbody></table></div>
-  </div>
-  <div style="margin-top:40px" class="registro">
-   <h3 style="margin-bottom:10px">International registration</h3>
-   <p class="nota" style="max-width:820px;margin-bottom:14px">The Committee is registered with the Office for Human Research Protections (OHRP), U.S. Department of Health and Human Services, as required by U.S. sponsors and funding agencies. Registration is renewed every three years.</p>
-   <div class="tabla"><table><thead><tr><th>Organization (IORG)</th><th>IRB registration</th><th>Valid until</th><th></th></tr></thead><tbody id="ohrp"></tbody></table></div>
-  </div>
- </div>
-</section>
-
-<section id="sometimiento" class="seccion alterna">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">03 <span>· For investigators and sponsors</span></div><h2>Study submission</h2></div>
-  <div class="pasos">
-   <div><span class="n">1</span><div><h3 style="font-size:18px">Initial review</h3><p class="nota">At a full-board meeting, with a review form completed by each assigned member.</p></div></div>
-   <div><span class="n">2</span><div><h3 style="font-size:18px">Expedited review</h3><p class="nota">No-risk studies and minor changes.</p></div></div>
-   <div><span class="n">3</span><div><h3 style="font-size:18px">Continuing review</h3><p class="nota">Amendments, annual renewal and serious adverse event reporting.</p></div></div>
-   <div><span class="n">4</span><div><h3 style="font-size:18px">Closure</h3><p class="nota">Final report when the study ends or is suspended.</p></div></div>
-  </div>
-  <h3 style="font-size:24px;margin-top:40px">Two submission routes</h3>
-  <div class="fila columnas rutas" style="margin-top:12px">
-   <div><h3>Universidad FUCS projects</h3><p class="nota">For University faculty, residents and students.</p>
-    <ol class="ruta"><li>Register the project in SIDI, the University research system, and obtain the University's internal approvals. When its status is <b>Listo para aval</b>, the request reaches the Committee.</li>
-    <li>No-risk studies are reviewed by expedited procedure using the documents in SIDI and answered by letter. Projects not involving human participants receive a letter stating that approval is not required.</li>
-    <li>Minimal or greater risk: the secretariat assigns a meeting date. Send the protocol and documents to the Committee email by the date given and present the study at the meeting.</li>
-    <li>Requested changes are sent with tracked changes and as a clean version. Keep SIDI updated with the approved version.</li></ol></div>
-   <div><h3>Hospital, other sites and sponsors</h3><p class="nota">Industry-sponsored studies and studies from other institutions or from the Hospital outside SIDI.</p>
-    <ol class="ruta"><li>Email the Committee a cover letter to the Chair, the study documents and the CI-FO-27 checklist. Protocol and consent must be submitted in Spanish; the original language version may be attached.</li>
-    <li>The secretariat acknowledges receipt, assigns reviewers and schedules the meeting.</li>
-    <li>The principal investigator presents the study at the meeting when required.</li>
-    <li>The decision is sent by letter. From then on, the follow-up timelines in the submission guide apply.</li></ol></div>
-  </div>
-  <div class="fila columnas" style="margin-top:32px">
-   <div><h3>Documents and forms</h3><p class="nota">The submission checklist (CI-FO-27) accompanies every new submission. What to send for each item and what the Committee reviews is in the submission guide.</p><a href="mailto:ceish@hospitalinfantildesanjose.org.co?subject=Solicitud%20de%20formatos%20de%20sometimiento%20(EN)" style="font-weight:600">Request forms</a></div>
-   <div><h3>Investigator commitments</h3><p class="nota">Approval is valid for one year. Every amendment is submitted before implementation, insurance stays valid without gaps, and SUSARs are reported within the set timelines.</p></div>
-   <div><h3>Fees</h3><p class="nota">Current fees for industry-sponsored studies, approved by the Committee for this year.</p><a href="#tarifas" style="font-weight:600">See fees</a></div>
-  </div>
-
-  <div id="calendario" style="margin-top:48px">
-   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px">
-    <h3 style="font-size:24px" id="cal-titulo">Meeting calendar</h3>
-    <div class="nota" id="cal-nota"></div>
-   </div>
-   <div class="cal" id="cal"></div>
-   <div class="avisos" id="avisos"></div>
-  </div>
-
-  <div id="tarifas" style="margin-top:48px">
-   <h3 style="font-size:24px" id="tar-titulo">Fees</h3>
-   <p class="nota" id="tar-nota"></p>
-   <div class="tabla"><table><thead><tr><th>Item</th><th style="text-align:right">Amount (COP)</th><th>When it applies</th></tr></thead><tbody id="tar-tabla"></tbody></table></div>
-  </div>
-  <p style="border-top:1px solid var(--linea);padding-top:20px;margin-top:32px;font-size:15px;color:#3A4250">Investigators have the right to a response within the set timelines, to reasoned decisions, to request reconsideration and be heard by the Committee, and to an impartial and confidential review.</p>
- </div>
-</section>
-
-<section id="procedimientos" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">04 <span>· Submission guide</span></div><h2>What to do in each case</h2><p class="nota" style="max-width:760px">What to send, by when, and what the Committee reviews for each type of submission. The review points come from the evaluation forms each member completes.</p></div>
-  <div class="casos" id="casos"></div>
-  <h3 style="font-size:22px;margin-top:48px">Committee documents</h3>
-  <p class="nota" id="docs-nota" style="max-width:760px"></p>
-  <div class="tabla"><table><thead><tr><th>Code</th><th>Document</th><th>Version</th><th></th></tr></thead><tbody id="documentos"></tbody></table></div>
- </div>
-</section>
-
-<section id="indicadores" class="seccion alterna">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">05 <span>· Accountability</span></div><h2>Committee activity</h2><p class="nota" style="max-width:760px" id="gestion-nota"></p></div>
-  <div class="fila comparar" id="gestion"></div>
- </div>
-</section>
-
-<section id="novedades" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">06 <span>· Updates</span></div><h2>Regulations and news</h2></div>
-  <div class="fila" style="gap:48px">
-   <div style="flex:1 1 460px"><div class="etiqueta">Regulations</div><div class="borde-sup" id="nov-normativa"></div></div>
-   <div style="flex:1 1 380px"><div class="etiqueta">The Committee</div><div class="borde-sup" id="nov-comite"></div></div>
-   <div style="flex:1 1 100%"><div class="etiqueta">Academia and events</div><div class="borde-sup" id="nov-academia"></div></div>
-  </div>
- </div>
-</section>
-
-<section id="participantes" class="seccion alterna">
- <div class="contenedor fila" style="gap:48px">
-  <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:18px">
-   <div class="num">07 <span>· For participants</span></div>
-   <h2>If you or your child take part in a study, this is for you</h2>
-   <p class="cita">Taking part is your decision, and you can change it at any time.</p>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>What is an ethics committee?</h3><p class="nota">An independent group that reviews each study before it starts and while it runs, to protect the people who take part.</p></div>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>Your rights</h3><p class="nota">To receive clear information, to decide freely, to withdraw at any time without affecting care, and to have data kept confidential. Children and adolescents also give their assent, according to age and maturity.</p></div>
-   <div style="border-top:1px solid var(--linea2);padding-top:16px"><h3>Informed consent</h3><p class="nota">Before signing, ask what the study is for, what will be done to you, what the risks are and whom to call with questions. Always keep your copy.</p></div>
-  </div>
-  <div class="caja" style="flex:1 1 420px">
-   <h3 style="font-size:24px">Write to the Committee</h3>
-   <p class="nota">For questions about your rights or to check whether a study is approved by this Committee, write to us with your name, a contact detail and, if you know it, the name of the study. We answer in Spanish or English.</p>
-   <p style="font-size:13px;border-left:2px solid #9AA5B5;padding-left:12px">This channel does not handle medical emergencies or adverse event reports. In those cases contact the study investigator immediately. Do not include medical record information.</p>
-   <a class="btn btn-azul" style="align-self:flex-start;padding:12px 24px" href="mailto:ceish@hospitalinfantildesanjose.org.co?subject=Consulta%20de%20participante%20(EN)">Write to the Committee</a>
-   <p style="font-size:12px;color:var(--gris)">Your data are handled under Colombian Law 1581 of 2012 and the Hospital Infantil Universitario de San José personal data policy.</p>
-  </div>
- </div>
-</section>
-
-<section id="escribanos" class="seccion">
- <div class="contenedor">
-  <div class="encabezado-seccion"><div class="num">08 <span>· Contact</span></div><h2>Write to the Committee</h2><p class="nota" style="max-width:760px">Choose who you are so your message arrives with the right subject. We reply by email on business days, in Spanish or English. This channel does not replace formal submissions: safety reports and documents for review follow the submission guide.</p></div>
-  <div class="contactos" id="contactos"></div>
- </div>
-</section>
+<section class="seccion"><div class="contenedor"><div class="accesos"><a class="acceso" href="comite/"><h2>The Committee</h2><p>Who we are, members, INVIMA certification and OHRP registration.</p></a><a class="acceso" href="someter/"><h2>Submit a study</h2><p>Entry routes, review steps and investigator commitments.</p></a><a class="acceso" href="tramites/"><h2>What to do in each case</h2><p>What to send, by when, and what the Committee reviews for each submission.</p></a><a class="acceso" href="documentos/"><h2>Documents</h2><p>The Committee's current procedures and instructions, to read online (in Spanish).</p></a><a class="acceso" href="calendario/"><h2>Calendar</h2><p>This year's meeting dates and the next meeting.</p></a><a class="acceso" href="tarifas/"><h2>Fees</h2><p>Current fees for industry-sponsored studies.</p></a><a class="acceso" href="gestion/"><h2>Activity</h2><p>Meetings held, letters issued and submissions handled.</p></a><a class="acceso" href="novedades/"><h2>News</h2><p>Regulatory changes, Committee news, training and events.</p></a><a class="acceso" href="participantes/"><h2>Participants</h2><p>Your rights if you or your child take part in a study.</p></a><a class="acceso" href="contacto/"><h2>Contact</h2><p>Write to the Committee: investigators, sponsors, participants and others.</p></a></div></div></section>
+</main>
 
 <div class="logos"><div class="contenedor">
  <a href="https://www.hospitalinfantildesanjose.org.co/"><img src="../assets/logo-hiusj.png" alt="Hospital Infantil Universitario de San José"></a>
@@ -205,6 +77,7 @@
   <div class="col"><b class="t">CEISH-HIUSJ</b><span id="c-dir"></span><span id="c-tel"></span><a class="oro" id="c-correo"></a></div>
   <div class="col"><b style="color:#fff">Sister committee</b><a class="oro" href="https://piquina97.github.io/webceishhsj/en/">CEISH HSJ-FUCS · Hospital de San José</a></div>
   <div class="col"><a class="oro" data-enlace="redcap" target="_blank" rel="noopener" href="https://redcap.fucsalud.edu.co/redcap/">Members (REDCap)</a><a class="oro" data-enlace="zoom" target="_blank" rel="noopener" hidden>Meeting room (Zoom)</a><span id="actualizado" style="opacity:.75;font-size:12px"></span></div>
+ <nav class="mapa" aria-label="Site"><a href="comite/">The Committee</a><a href="someter/">Submit a study</a><a href="tramites/">What to do in each case</a><a href="documentos/">Documents</a><a href="calendario/">Calendar</a><a href="tarifas/">Fees</a><a href="gestion/">Activity</a><a href="novedades/">News</a><a href="participantes/">Participants</a><a href="contacto/">Contact</a></nav>
  </div>
 </footer>
 
