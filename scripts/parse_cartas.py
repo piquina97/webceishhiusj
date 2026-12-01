@@ -22,10 +22,14 @@ def iso(d, m, a):
 
 
 def clave_estudio(ref):
-    """Clave anónima del estudio (hash corto) para seguir su historia sin publicar título ni código."""
+    """Clave anónima del estudio (hash corto) para seguir su historia sin publicar título ni código.
+    Se toma de las primeras ocho palabras del título, sin el prefijo "PROTOCOLO <código>", porque las
+    cartas no siempre repiten el código o el número SIDI."""
     r = unicodedata.normalize('NFKD', ref.upper()).encode('ascii', 'ignore').decode()
-    m = re.search(r'(?:SIDI|\bID)\s*(?:NO\.?|N°)?\s*:?\s*(\d{4,6})', r) or re.search(r'CODIGO DEL (?:PROTOCOLO|ESTUDIO)\s*:?\s*([A-Z0-9][A-Z0-9 ._/-]{2,30}?)(?:[,.;]|\s+PATROCINADOR|$)', r)
-    base = m.group(1).replace(' ', '') if m else re.sub(r'[^A-Z0-9]', '', r)[:60]
+    r = re.sub(r'^PROTOCOLO\s+[A-Z0-9-]+\s*:?\s*', '', r)
+    r = re.sub(r'^(?:REGISTRO|ESTUDIO)\s*:\s*', '', r)
+    palabras = re.findall(r'[A-Z0-9]+', r)
+    base = ' '.join(palabras[:8])
     return hashlib.sha1(base.encode()).hexdigest()[:10] if base else ''
 
 

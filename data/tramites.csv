@@ -1,148 +1,148 @@
 carta,fecha_carta,via,tipo,decision,fecha_acta,fecha_radicacion,origen,estudio
-001-2026,2026-02-04,Plenaria,Otros,Aprueba,2026-01-29,2026-01-27,Académico,1b28754674
-001A-2026,2026-02-04,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-01-29,2026-01-27,Académico,1b28754674
-002-2025,2026-02-04,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-01-29,2026-01-20,Académico,8bd7ec6f67
-003-2025,2026-02-04,Plenaria,Otros,Se entera,2026-01-29,2026-01-23,Industria,517abe25e3
-004-2025,2026-02-04,Plenaria,Hoja de vida / equipo,No aprueba,2026-01-29,2026-01-23,Industria,582dd203f6
-006-2026,2026-02-16,Plenaria,Otros,Aprueba,,,Industria,582dd203f6
-007-2026,2026-02-25,Plenaria,Consentimiento informado,No aprueba,2026-02-19,2026-02-05,Académico,1b28754674
-008-2026,2026-02-25,Plenaria,Evento adverso / SUSAR,Se entera,2026-02-19,2026-02-02,Industria,4e2bc4e831
-009-2026,2026-02-25,Plenaria,Hoja de vida / equipo,Aprueba,2026-02-19,2026-02-09,Industria,582dd203f6
-010-2026,2026-02-25,Plenaria,Evento adverso / SUSAR,Se entera,2026-02-19,2026-02-10,Industria,a9c8c80539
-012-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-24,Académico,b824e7f918
-013-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-26,Académico,82e62696d4
-014-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-26,Académico,91d557c3e9
-015-2026,2026-03-16,Plenaria,Informe anual,Aprueba,2026-03-05,2026-02-27,Académico,17937ba995
-016-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,298c07c2a3
-017-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,326d5a0537
-018-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,4bf6d3ede5
-019-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,27e297a586
-020-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,6b093d8015
-021-2026,2026-03-27,Plenaria,Sometimiento / alcance inicial,,2026-03-19,2026-03-02,Académico,1b28754674
-022-2026,2026-03-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-19,,Académico,c1cd10f764
-023-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-16,2026-04-08,Académico,376bca7970
-024-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-16,2026-03-20,Académico,82e62696d4
-025-2026,2026-04-28,Plenaria,Consentimiento informado,No aprueba,2026-04-16,2026-03-25,Académico,b824e7f918
-026-2026,2026-04-28,Plenaria,Informe anual,Aprueba,2026-04-16,2026-04-06,Industria,4e2bc4e831
-027-2026,2026-04-28,Plenaria,Consentimiento informado,Aprueba,2026-04-16,2026-04-08,Académico,1b28754674
-028-2026,2026-04-28,Plenaria,Desviación,No aprueba,2026-04-16,2026-04-08,Industria,eefe664fd8
-029-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,9cca9167a2
-030-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,6209c26055
-031-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,2c8270ee7c
-032-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-04-16,2026-04-15,Académico,12189267d0
-033-2026,2026-05-08,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-30,2026-04-10,Académico,af6b34d157
-034-2026,2026-05-08,Plenaria,Informe anual,No aprueba,2026-04-30,2026-04-22,Industria,582dd203f6
-035-2026,2026-05-08,Plenaria,Informe anual,Aprueba,2026-04-30,2026-04-28,Industria,eefe664fd8
-036-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,b34105f206
-037-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,95ecb78218
-038-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,0938d375b0
-039-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,da2b969f03
-040-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,ebe6c13a93
-041-2026,2026-05-27,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-05-21,2026-05-11,Académico,5ad9cbaf4c
-042-2026,2026-05-27,Plenaria,Informe anual,Aprueba,2026-05-21,2026-05-08,Industria,582dd203f6
-043-2026,2026-05-27,Plenaria,Evento adverso / SUSAR,Se entera,2026-05-21,2026-05-08,Industria,582dd203f6
-044-2026,2026-05-27,Plenaria,Evento adverso / SUSAR,Se entera,2026-05-21,2026-05-12,Industria,582dd203f6
-046-2026,2026-05-27,Plenaria,Informe anual,,2026-05-21,2026-05-08,Industria,5914dae154
-047-2026,2026-05-27,Plenaria,Consentimiento informado,Aprueba,2026-05-21,2026-05-13,Académico,af6b34d157
-048-2026,2026-05-27,Plenaria,Cierre,Se entera,2026-05-21,2026-05-13,Industria,4e21473e37
-049-2026,2026-05-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-05-21,,Académico,51cd382bcb
-050-2026,2026-05-27,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-05-21,2026-05-11,Académico,bae96e730a
-051-2026,2026-05-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-05-21,,Académico,deee37179b
-045-2026,2026-06-02,Plenaria,Material para paciente,No aprueba,2026-05-21,2026-04-27,Industria,582dd203f6
-045A-2026,2026-06-02,Plenaria,Enmienda,Aprueba,2026-05-21,2026-04-27,Industria,582dd203f6
-052-2026,2026-06-03,Plenaria,Sometimiento / alcance inicial,,2025-05-29,2025-05-21,Académico,b85003d991
-053-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-05-13,Académico,82e62696d4
-054-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-05-27,Académico,376bca7970
-055-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-05-21,Industria,582dd203f6
-056-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-05-28,Industria,582dd203f6
-057-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-06-02,Industria,582dd203f6
-058-2026,2026-06-10,Plenaria,Manual del investigador,Se entera,2026-06-04,2026-05-28,Industria,582dd203f6
-060-2026,2026-06-10,Plenaria,Informe anual,Aprueba,2026-06-04,2026-06-13,Industria,5914dae154
-061-2026,2026-06-10,Expedita,Sometimiento / alcance inicial,Aprueba,2026-06-04,,Académico,1d1ae6d02e
-062-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-06-04,Académico,27541c4aff
-063-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-06-02,Industria,4e2bc4e831
-064-2026,2026-06-19,Plenaria,Consentimiento informado,No aprueba,2026-06-18,2026-06-02,Académico,b824e7f918
-065-2026,2026-06-19,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-18,2026-06-12,Industria,582dd203f6
-066-2026,2026-06-19,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-18,2026-06-17,Industria,582dd203f6
+001-2026,2026-02-04,Plenaria,Otros,Aprueba,2026-01-29,2026-01-27,Académico,3c79fc33c1
+001A-2026,2026-02-04,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-01-29,2026-01-27,Académico,3c79fc33c1
+002-2025,2026-02-04,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-01-29,2026-01-20,Académico,36e02adab4
+003-2025,2026-02-04,Plenaria,Otros,Se entera,2026-01-29,2026-01-23,Industria,d5b8c3ee94
+004-2025,2026-02-04,Plenaria,Hoja de vida / equipo,No aprueba,2026-01-29,2026-01-23,Industria,1345af14ca
+006-2026,2026-02-16,Plenaria,Otros,Aprueba,,,Industria,1345af14ca
+007-2026,2026-02-25,Plenaria,Consentimiento informado,No aprueba,2026-02-19,2026-02-05,Académico,3c79fc33c1
+008-2026,2026-02-25,Plenaria,Evento adverso / SUSAR,Se entera,2026-02-19,2026-02-02,Industria,c87caaeaef
+009-2026,2026-02-25,Plenaria,Hoja de vida / equipo,Aprueba,2026-02-19,2026-02-09,Industria,1345af14ca
+010-2026,2026-02-25,Plenaria,Evento adverso / SUSAR,Se entera,2026-02-19,2026-02-10,Industria,327a0f5123
+012-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-24,Académico,6fa03c6fd7
+013-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-26,Académico,c895cca381
+014-2026,2026-03-16,Plenaria,Otros,No aprueba,2026-03-05,2026-02-26,Académico,b20563dc66
+015-2026,2026-03-16,Plenaria,Informe anual,Aprueba,2026-03-05,2026-02-27,Académico,7cbe443654
+016-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,acc49315f6
+017-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,9adf5707fb
+018-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,e7294f6522
+019-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,722fde3903
+020-2026,2026-03-16,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-05,,Académico,63a66e3dce
+021-2026,2026-03-27,Plenaria,Sometimiento / alcance inicial,,2026-03-19,2026-03-02,Académico,3c79fc33c1
+022-2026,2026-03-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-03-19,,Académico,1033109cd2
+023-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-16,2026-04-08,Académico,9bd59a5054
+024-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-16,2026-03-20,Académico,c895cca381
+025-2026,2026-04-28,Plenaria,Consentimiento informado,No aprueba,2026-04-16,2026-03-25,Académico,6fa03c6fd7
+026-2026,2026-04-28,Plenaria,Informe anual,Aprueba,2026-04-16,2026-04-06,Industria,c87caaeaef
+027-2026,2026-04-28,Plenaria,Consentimiento informado,Aprueba,2026-04-16,2026-04-08,Académico,3c79fc33c1
+028-2026,2026-04-28,Plenaria,Desviación,No aprueba,2026-04-16,2026-04-08,Industria,d5b8c3ee94
+029-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,513ef8d11d
+030-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,2ab41a0e49
+031-2026,2026-04-28,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-16,,Académico,0cb0207b2f
+032-2026,2026-04-28,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-04-16,2026-04-15,Académico,18beb9ddcf
+033-2026,2026-05-08,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-04-30,2026-04-10,Académico,0bb7e663a3
+034-2026,2026-05-08,Plenaria,Informe anual,No aprueba,2026-04-30,2026-04-22,Industria,1345af14ca
+035-2026,2026-05-08,Plenaria,Informe anual,Aprueba,2026-04-30,2026-04-28,Industria,d5b8c3ee94
+036-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,0d8e11e65d
+037-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,be4a264916
+038-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,b86f466c91
+039-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,5e0248e4bf
+040-2026,2026-05-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-04-30,,Académico,eb98bf2a45
+041-2026,2026-05-27,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-05-21,2026-05-11,Académico,93305952f7
+042-2026,2026-05-27,Plenaria,Informe anual,Aprueba,2026-05-21,2026-05-08,Industria,1345af14ca
+043-2026,2026-05-27,Plenaria,Evento adverso / SUSAR,Se entera,2026-05-21,2026-05-08,Industria,1345af14ca
+044-2026,2026-05-27,Plenaria,Evento adverso / SUSAR,Se entera,2026-05-21,2026-05-12,Industria,1345af14ca
+046-2026,2026-05-27,Plenaria,Informe anual,,2026-05-21,2026-05-08,Industria,bb8377d383
+047-2026,2026-05-27,Plenaria,Consentimiento informado,Aprueba,2026-05-21,2026-05-13,Académico,0bb7e663a3
+048-2026,2026-05-27,Plenaria,Cierre,Se entera,2026-05-21,2026-05-13,Industria,6fbd9f8d99
+049-2026,2026-05-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-05-21,,Académico,3256876989
+050-2026,2026-05-27,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-05-21,2026-05-11,Académico,e0e1ab6123
+051-2026,2026-05-27,Expedita,Sometimiento / alcance inicial,Aprueba,2026-05-21,,Académico,f424f2e26d
+045-2026,2026-06-02,Plenaria,Material para paciente,No aprueba,2026-05-21,2026-04-27,Industria,1345af14ca
+045A-2026,2026-06-02,Plenaria,Enmienda,Aprueba,2026-05-21,2026-04-27,Industria,1345af14ca
+052-2026,2026-06-03,Plenaria,Sometimiento / alcance inicial,,2025-05-29,2025-05-21,Académico,e08541db93
+053-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-05-13,Académico,c895cca381
+054-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-05-27,Académico,9bd59a5054
+055-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-05-21,Industria,1345af14ca
+056-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-05-28,Industria,1345af14ca
+057-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-06-02,Industria,1345af14ca
+058-2026,2026-06-10,Plenaria,Manual del investigador,Se entera,2026-06-04,2026-05-28,Industria,1345af14ca
+060-2026,2026-06-10,Plenaria,Informe anual,Aprueba,2026-06-04,2026-06-13,Industria,bb8377d383
+061-2026,2026-06-10,Expedita,Sometimiento / alcance inicial,Aprueba,2026-06-04,,Académico,cea4205af1
+062-2026,2026-06-10,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-06-04,2026-06-04,Académico,bf0c49f730
+063-2026,2026-06-10,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-04,2026-06-02,Industria,c87caaeaef
+064-2026,2026-06-19,Plenaria,Consentimiento informado,No aprueba,2026-06-18,2026-06-02,Académico,6fa03c6fd7
+065-2026,2026-06-19,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-18,2026-06-12,Industria,1345af14ca
+066-2026,2026-06-19,Plenaria,Evento adverso / SUSAR,Se entera,2026-06-18,2026-06-17,Industria,1345af14ca
 067-2026,2026-06-19,Plenaria,Evento adverso / SUSAR,,2026-05-13,,Académico,
 069-2026,2026-06-26,Plenaria,Hoja de vida / equipo,,,,Académico,
-070-2026,2026-07-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-02,2026-06-25,Industria,582dd203f6
-071-2026,2026-07-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-02,2026-06-26,Industria,4e2bc4e831
-072-2026,2026-07-06,Plenaria,Hoja de vida / equipo,Se entera,2026-07-02,2026-06-26,Industria,4e2bc4e831
-074-2026,2026-07-06,Expedita,Sometimiento / alcance inicial,Aprueba,2026-07-02,,Académico,38736ed420
-075-2026,2026-07-06,Expedita,Sometimiento / alcance inicial,Aprueba,2026-07-02,,Académico,756b193747
-076-2026,2026-07-23,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-16,2026-07-03,Industria,582dd203f6
-077-2026,2026-07-23,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-16,2026-07-09,Industria,582dd203f6
-078-2026,2026-07-23,Plenaria,Material para paciente,Aprueba,2026-07-16,2026-07-03,Industria,582dd203f6
-079-2026,2026-07-23,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-07-16,2026-07-07,Académico,b824e7f918
-083-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-17,Industria,582dd203f6
-084-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-24,Industria,582dd203f6
-085-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-31,Industria,582dd203f6
-086-2026,2026-08-11,Plenaria,Cierre,Aprueba,2026-08-06,2026-07-24,Industria,5914dae154
-087-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-27,Industria,4e2bc4e831
-088-2026,2026-08-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,776738f3a7
-089-2026,2026-08-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,7d5db76ed1
-090-2026,2026-08-13,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,66e66d3124
-091-2026,2026-08-20,Plenaria,Otros,Aprueba,2026-08-20,2026-08-14,Académico,877fecd284
-091A-2026,2026-08-20,Plenaria,Otros,,2026-08-20,2026-08-14,Académico,877fecd284
-092-2026,2026-08-20,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-08-20,2026-08-14,Académico,64a3a05499
-092A-2026,2026-08-20,Plenaria,Otros,,2026-08-20,2026-08-14,Académico,64a3a05499
-093-2026,2026-08-20,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-08-20,2026-08-14,Académico,24903fb2fa
-093A-2026,2026-08-20,Plenaria,Consentimiento informado,Aprueba,2026-08-20,2026-08-14,Académico,24903fb2fa
-094-2026,2026-08-26,Plenaria,Otros,Se entera,2026-08-20,2026-08-06,Industria,582dd203f6
-095-2026,2026-08-26,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-20,2026-08-13,Industria,582dd203f6
-098-2026,2026-08-26,Plenaria,Enmienda,Aprueba,2026-08-20,2026-08-10,Académico,023d37c32a
-099-2026,2026-08-26,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-08-20,2026-08-13,Académico,5ad9cbaf4c
-100-2026,2026-09-08,Plenaria,Hoja de vida / equipo,Se entera,2026-09-03,2026-08-19,Industria,eefe664fd8
-101-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-20,Industria,582dd203f6
-102-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-28,Industria,582dd203f6
-103-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-31,Industria,582dd203f6
-104-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-31,Industria,582dd203f6
-105-2026,2026-09-08,Plenaria,Otros,Aprueba,2026-09-03,2026-08-21,Industria,5914dae154
-106-2026,2026-09-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-09-03,,Académico,9ed27e3de7
-107-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-25,Académico,e5f9a3f2b1
-108-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-26,Académico,83b0f2f7fe
-109-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-31,Académico,562723cde9
-110-2026,2026-09-22,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-17,2026-09-03,Industria,582dd203f6
-111-2026,2026-09-22,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-17,2026-09-11,Industria,582dd203f6
-112-2026,2026-09-22,Plenaria,Desviación,Se entera,2026-09-17,2026-09-08,Industria,700f553f76
-113-2026,2026-09-22,Plenaria,Hoja de vida / equipo,Se entera,2026-09-17,2026-09-11,Industria,4e2bc4e831
-114-2026,2026-10-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-01,2026-09-17,Industria,582dd203f6
-115-2026,2026-10-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-01,2026-09-23,Industria,582dd203f6
-116-2026,2026-10-06,Plenaria,Hoja de vida / equipo,Se entera,2026-10-01,2026-09-18,Industria,582dd203f6
-119-2026,2026-10-06,Plenaria,Hoja de vida / equipo,Se entera,2026-10-01,2026-09-18,Industria,37a17a0e8a
-120-2026,2026-10-06,Plenaria,Cierre,Se entera,2026-10-01,2026-09-25,Industria,217859c3af
-121-2026,2026-10-06,Plenaria,Cierre,Se entera,2026-10-01,2026-09-25,Industria,4e2bc4e831
-122-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-01,Industria,582dd203f6
-123-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-07,Industria,582dd203f6
-124-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-13,Industria,582dd203f6
-125-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-07,Industria,582dd203f6
-126-2026,2026-10-20,Plenaria,Informe anual,Aprueba,2026-10-15,2026-10-01,Industria,4e2bc4e831
-127-2026,2026-10-20,Plenaria,Manual del investigador,Aprueba,2026-10-15,2026-10-08,Industria,4e2bc4e831
-128-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,b767cbf12c
-129-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,78737ad6f7
-130-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,be27ea0df0
-132-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-19,Industria,582dd203f6
-133-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-23,Industria,582dd203f6
-134-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-29,Industria,582dd203f6
-135-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-28,Industria,582dd203f6
-136-2026,2026-11-11,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-11-05,2026-10-22,Académico,5ad9cbaf4c
-137-2026,2026-11-11,Plenaria,Enmienda,Aprueba,2026-11-05,2026-10-28,Académico,376bca7970
-138-2026,2026-11-11,Plenaria,Enmienda,No aprueba,2026-11-05,2026-10-27,Académico,4d04cc9f87
-139-2026,2026-11-11,Plenaria,Informe anual,Aprueba,2026-11-05,2026-10-30,Industria,b64a0952f7
-140-2026,2026-11-11,Plenaria,Desviación,Se entera,2026-11-05,2026-10-30,Industria,b64a0952f7
-141-2026,2026-11-11,Plenaria,Hoja de vida / equipo,Se entera,2026-11-05,2026-10-30,Industria,b64a0952f7
-142-2026,2026-11-11,Plenaria,Enmienda,Aprueba,2026-11-05,2026-10-30,Industria,37a17a0e8a
-143-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,a1459409ff
-144-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,ccc0a496e0
-145-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,1c5110ee9c
-146-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,8291fd1cb9
-147-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,cde1ca4fb7
-148-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,7b7bc572c2
-149-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,229a75ecac
-150-2026,2026-11-24,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-11-19,2026-10-27,Académico,6262c7a278
-151-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-05,Industria,582dd203f6
-152-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-11,Industria,582dd203f6
-153-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-05,Industria,582dd203f6
-154-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-13,Industria,582dd203f6
-155-2026,2026-11-24,Plenaria,Enmienda,No aprueba,2026-11-19,2026-11-12,Académico,abc8b51178
+070-2026,2026-07-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-02,2026-06-25,Industria,1345af14ca
+071-2026,2026-07-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-02,2026-06-26,Industria,c87caaeaef
+072-2026,2026-07-06,Plenaria,Hoja de vida / equipo,Se entera,2026-07-02,2026-06-26,Industria,c87caaeaef
+074-2026,2026-07-06,Expedita,Sometimiento / alcance inicial,Aprueba,2026-07-02,,Académico,1053177877
+075-2026,2026-07-06,Expedita,Sometimiento / alcance inicial,Aprueba,2026-07-02,,Académico,113592a766
+076-2026,2026-07-23,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-16,2026-07-03,Industria,1345af14ca
+077-2026,2026-07-23,Plenaria,Evento adverso / SUSAR,Se entera,2026-07-16,2026-07-09,Industria,1345af14ca
+078-2026,2026-07-23,Plenaria,Material para paciente,Aprueba,2026-07-16,2026-07-03,Industria,1345af14ca
+079-2026,2026-07-23,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-07-16,2026-07-07,Académico,6fa03c6fd7
+083-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-17,Industria,1345af14ca
+084-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-24,Industria,1345af14ca
+085-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-31,Industria,1345af14ca
+086-2026,2026-08-11,Plenaria,Cierre,Aprueba,2026-08-06,2026-07-24,Industria,bb8377d383
+087-2026,2026-08-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-06,2026-07-27,Industria,c87caaeaef
+088-2026,2026-08-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,9cd95edd8e
+089-2026,2026-08-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,99194527b3
+090-2026,2026-08-13,Expedita,Sometimiento / alcance inicial,Aprueba,2026-08-06,,Académico,91c2ba042d
+091-2026,2026-08-20,Plenaria,Otros,Aprueba,2026-08-20,2026-08-14,Académico,27beaa8021
+091A-2026,2026-08-20,Plenaria,Otros,,2026-08-20,2026-08-14,Académico,27beaa8021
+092-2026,2026-08-20,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-08-20,2026-08-14,Académico,6c08cf01f6
+092A-2026,2026-08-20,Plenaria,Otros,,2026-08-20,2026-08-14,Académico,6c08cf01f6
+093-2026,2026-08-20,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-08-20,2026-08-14,Académico,88015443b5
+093A-2026,2026-08-20,Plenaria,Consentimiento informado,Aprueba,2026-08-20,2026-08-14,Académico,88015443b5
+094-2026,2026-08-26,Plenaria,Otros,Se entera,2026-08-20,2026-08-06,Industria,1345af14ca
+095-2026,2026-08-26,Plenaria,Evento adverso / SUSAR,Se entera,2026-08-20,2026-08-13,Industria,1345af14ca
+098-2026,2026-08-26,Plenaria,Enmienda,Aprueba,2026-08-20,2026-08-10,Académico,d34528f404
+099-2026,2026-08-26,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-08-20,2026-08-13,Académico,93305952f7
+100-2026,2026-09-08,Plenaria,Hoja de vida / equipo,Se entera,2026-09-03,2026-08-19,Industria,d5b8c3ee94
+101-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-20,Industria,1345af14ca
+102-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-28,Industria,1345af14ca
+103-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-31,Industria,1345af14ca
+104-2026,2026-09-08,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-03,2026-08-31,Industria,1345af14ca
+105-2026,2026-09-08,Plenaria,Otros,Aprueba,2026-09-03,2026-08-21,Industria,bb8377d383
+106-2026,2026-09-08,Expedita,Sometimiento / alcance inicial,Aprueba,2026-09-03,,Académico,ef1610a7be
+107-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-25,Académico,2ca3f62fae
+108-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-26,Académico,ffeb76c384
+109-2026,2026-09-08,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-09-03,2026-08-31,Académico,f529578eb3
+110-2026,2026-09-22,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-17,2026-09-03,Industria,1345af14ca
+111-2026,2026-09-22,Plenaria,Evento adverso / SUSAR,Se entera,2026-09-17,2026-09-11,Industria,1345af14ca
+112-2026,2026-09-22,Plenaria,Desviación,Se entera,2026-09-17,2026-09-08,Industria,327a0f5123
+113-2026,2026-09-22,Plenaria,Hoja de vida / equipo,Se entera,2026-09-17,2026-09-11,Industria,4462e71f0c
+114-2026,2026-10-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-01,2026-09-17,Industria,1345af14ca
+115-2026,2026-10-06,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-01,2026-09-23,Industria,1345af14ca
+116-2026,2026-10-06,Plenaria,Hoja de vida / equipo,Se entera,2026-10-01,2026-09-18,Industria,1345af14ca
+119-2026,2026-10-06,Plenaria,Hoja de vida / equipo,Se entera,2026-10-01,2026-09-18,Industria,7cbe443654
+120-2026,2026-10-06,Plenaria,Cierre,Se entera,2026-10-01,2026-09-25,Industria,225acdc90e
+121-2026,2026-10-06,Plenaria,Cierre,Se entera,2026-10-01,2026-09-25,Industria,4462e71f0c
+122-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-01,Industria,1345af14ca
+123-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-07,Industria,1345af14ca
+124-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-13,Industria,1345af14ca
+125-2026,2026-10-20,Plenaria,Evento adverso / SUSAR,Se entera,2026-10-15,2026-10-07,Industria,1345af14ca
+126-2026,2026-10-20,Plenaria,Informe anual,Aprueba,2026-10-15,2026-10-01,Industria,c87caaeaef
+127-2026,2026-10-20,Plenaria,Manual del investigador,Aprueba,2026-10-15,2026-10-08,Industria,4462e71f0c
+128-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,7bd0cb848c
+129-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,462f7d0256
+130-2026,2026-10-20,Expedita,Sometimiento / alcance inicial,Aprueba,2026-10-15,,Académico,0095eb60e3
+132-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-19,Industria,1345af14ca
+133-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-23,Industria,1345af14ca
+134-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-29,Industria,1345af14ca
+135-2026,2026-11-11,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-05,2026-10-28,Industria,1345af14ca
+136-2026,2026-11-11,Plenaria,Sometimiento / alcance inicial,Aprueba,2026-11-05,2026-10-22,Académico,93305952f7
+137-2026,2026-11-11,Plenaria,Enmienda,Aprueba,2026-11-05,2026-10-28,Académico,9bd59a5054
+138-2026,2026-11-11,Plenaria,Enmienda,No aprueba,2026-11-05,2026-10-27,Académico,cabf726523
+139-2026,2026-11-11,Plenaria,Informe anual,Aprueba,2026-11-05,2026-10-30,Industria,327a0f5123
+140-2026,2026-11-11,Plenaria,Desviación,Se entera,2026-11-05,2026-10-30,Industria,327a0f5123
+141-2026,2026-11-11,Plenaria,Hoja de vida / equipo,Se entera,2026-11-05,2026-10-30,Industria,327a0f5123
+142-2026,2026-11-11,Plenaria,Enmienda,Aprueba,2026-11-05,2026-10-30,Industria,7cbe443654
+143-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,82d2a120f0
+144-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,b5f9e40766
+145-2026,2026-11-11,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-05,,Académico,998b4fef8a
+146-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,bf8ac4cfb9
+147-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,7a644d6b84
+148-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,d2207a9e2c
+149-2026,2026-11-19,Expedita,Sometimiento / alcance inicial,Aprueba,2026-11-19,,Académico,a896b5d20c
+150-2026,2026-11-24,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-11-19,2026-10-27,Académico,629c0d5886
+151-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-05,Industria,1345af14ca
+152-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-11,Industria,1345af14ca
+153-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-05,Industria,1345af14ca
+154-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-13,Industria,1345af14ca
+155-2026,2026-11-24,Plenaria,Enmienda,No aprueba,2026-11-19,2026-11-12,Académico,0be568b286
