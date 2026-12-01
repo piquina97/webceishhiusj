@@ -70,7 +70,14 @@
    }
   ]
  },
- "registro_ohrp": null,
+ "registro_ohrp": {
+  "iorg": "IORG0012809",
+  "irb": "IRB00015136",
+  "nombre": "Hospital Infantil Universitario de San José IRB #1",
+  "vence": "2029-05-08",
+  "renovado": "2026-05-08",
+  "verificar": "https://ohrp.cit.nih.gov/search/search.aspx"
+ },
  "calendario": {
   "anio": "2026",
   "hora": "",
