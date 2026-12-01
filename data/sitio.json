@@ -116,7 +116,7 @@
   ]
  },
  "gestion": {
-  "nota": "Cifras de 2025 tomadas del informe de gestión. Las de 2026 salen de las fichas de evaluación del Comité en REDCap, de las actas y de las cartas emitidas; las aprobaciones expeditas de estudios sin riesgo se cuentan dentro de las cartas.",
+  "nota": "Cifras de 2025 tomadas del informe de gestión. Las de 2026 salen de las actas de sesión, de las fichas de evaluación del Comité en REDCap y de las cartas emitidas.",
   "anios": [
    {
     "anio": "2025",
@@ -164,6 +164,14 @@
     "cartas": 160,
     "items": [
      [
+      "Trámites revisados en sesión",
+      74
+     ],
+     [
+      "Aprobaciones por vía expedita (estudios sin riesgo)",
+      29
+     ],
+     [
       "Protocolos nuevos evaluados en sesión",
       11
      ],
@@ -178,12 +186,16 @@
     ],
     "desglose": [
      [
-      "Reportes de eventos adversos serios",
-      150
+      "SUSAR confirmados revisados (fichas)",
+      147
      ],
      [
-      "Lotes de SUSAR internacionales",
+      "Reportes semanales de SUSAR internacionales",
       27
+     ],
+     [
+      "Reportes de eventos adversos serios nacionales, con seguimientos",
+      16
      ],
      [
       "Otros documentos",
@@ -222,20 +234,17 @@
       1
      ]
     ],
-    "meses_eas": [
-     0,
-     1,
-     0,
-     0,
-     21,
-     18,
-     26,
-     29,
-     31,
-     24,
-     0
-    ],
-    "nota_tiempo": "La mediana incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026."
+    "nota_tiempo": "La mediana de la solicitud a la aprobación incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026. Los tiempos de respuesta salen de las fechas de radicación registradas en las actas; el tramo de sesión a carta, de las sesiones con fecha de carta registrada.",
+    "tiempos": {
+     "industria": [
+      8,
+      8
+     ],
+     "academico": [
+      13,
+      8
+     ]
+    }
    }
   ]
  },

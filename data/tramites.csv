@@ -1,0 +1,104 @@
+acta,fecha_acta,fecha_radicacion,tipo,origen,via,concepto
+01,2026-01-29,2026-01-23,Otros,Industria,Plenaria,ENTERADOS
+01,2026-01-29,2026-01-23,Hoja de vida,Industria,Plenaria,No aprobado
+02,2026-02-19,2026-02-05,Ajustes a sometimiento,Académico,Plenaria,No se aprueba
+02,2026-02-19,2026-02-02,Informe,Industria,Plenaria,"Enterados, El CEISH revisa el Semi-annua"
+02,2026-02-19,2026-02-09,Hoja de vida,Industria,Plenaria,Aprobado
+02,2026-02-19,2026-02-10,Evento adverso,Industria,Plenaria,Enterados
+03,2026-03-05,,Sometimiento inicial,Académico,Expedita,Aprobado
+03,2026-03-05,,Sometimiento inicial,Académico,Expedita,Aprobado
+03,2026-03-05,,Sometimiento inicial,Académico,Expedita,Aprobado
+03,2026-03-05,,Sometimiento inicial,Académico,Expedita,Aprobado
+03,2026-03-05,,Sometimiento inicial,Académico,Expedita,Aprobado
+05,2026-04-16,2026-03-25,Sometimiento inicial,Académico,Plenaria,No aprobar
+05,2026-04-16,2026-04-08,Consentimiento,Académico,Plenaria,Consentimiento Informado: APROBAR
+05,2026-04-16,2026-04-08,Renovación anual,Industria,Plenaria,No aprobado
+05,2026-04-16,,Sometimiento inicial,Académico,Expedita,Aprobado
+05,2026-04-16,,Sometimiento inicial,Académico,Expedita,Aprobado
+05,2026-04-16,,Sometimiento inicial,Académico,Expedita,Aprobado
+05,2026-04-16,,Sometimiento inicial,Académico,Expedita,Aprobado
+06,2026-04-30,2026-04-22,Renovación anual,Industria,Plenaria,No aprobado
+06,2026-04-30,2026-04-28,Renovación anual,Industria,Plenaria,Aprobado
+06,2026-04-30,,Sometimiento inicial,Académico,Expedita,Aprobado
+06,2026-04-30,,Sometimiento inicial,Académico,Expedita,Aprobado
+06,2026-04-30,,Sometimiento inicial,Académico,Expedita,Aprobado
+06,2026-04-30,,Sometimiento inicial,Académico,Expedita,Aprobado
+06,2026-04-30,,Sometimiento inicial,Académico,Expedita,Aprobado
+07,2026-05-21,2026-05-08,Renovación anual,Industria,Plenaria,APROBADO
+07,2026-05-21,2026-05-08,SUSAR,Industria,Plenaria,El Comité acusa recibo de la notificació
+07,2026-05-21,2026-05-08,Póliza,Industria,Plenaria,No aprobado
+07,2026-05-21,2026-05-13,Otros,Industria,Plenaria,Enterados
+07,2026-05-21,,Sometimiento inicial,Académico,Expedita,Aprobado
+07,2026-05-21,,Sometimiento inicial,Académico,Expedita,Aprobado
+08,2026-06-04,2026-05-27,Sometimiento inicial,Académico,Plenaria,Aprobado
+08,2026-06-04,2026-05-21,SUSAR,Industria,Plenaria,Enterados
+08,2026-06-04,2026-05-28,SUSAR,Industria,Plenaria,Enterados
+08,2026-06-04,2026-06-02,SUSAR,Industria,Plenaria,Enterados
+08,2026-06-04,2026-05-28,Manual del investigador,Industria,Plenaria,Enterados
+08,2026-06-04,2026-05-29,Evento adverso,Industria,Plenaria,"Enterados, no está relacionado con la mo"
+08,2026-06-04,2026-06-02,Evento adverso,Industria,Plenaria,Enterados
+08,2026-06-04,2026-06-03,Póliza,Industria,Plenaria,Aprobado
+08,2026-06-04,,Sometimiento inicial,Académico,Expedita,Aprobado
+08,2026-06-04,,Sometimiento inicial,Académico,Expedita,Aprobado
+09,2026-06-18,2026-06-02,Sometimiento inicial,Académico,Plenaria,Ajustar para aprobación
+09,2026-06-18,2026-06-12,SUSAR,Industria,Plenaria,Enterados
+10,2026-07-02,2026-06-25,SUSAR,Industria,Plenaria,Enterados. Se reportaron 10 eventos adve
+10,2026-07-02,2026-06-26,Evento adverso,Industria,Plenaria,"Enterados, El Comité revisa la notificac"
+10,2026-07-02,2026-06-26,Otros,Industria,Plenaria,"Enterados, El Comité revisa la comunicac"
+11,2026-07-16,2026-07-03,SUSAR,Industria,Plenaria,enterados
+11,2026-07-16,2026-07-09,SUSAR,Industria,Plenaria,enterados
+11,2026-07-16,2026-07-03,Otros,Industria,Plenaria,Aprobado. El Comité revisó la respuesta 
+12,2026-08-06,2026-07-10,Evento adverso,Industria,Plenaria,Enterado.
+12,2026-08-06,2026-07-22,Evento adverso,Industria,Plenaria,Enterado.
+12,2026-08-06,2026-07-22,Evento adverso,Industria,Plenaria,Enterado.
+12,2026-08-06,2026-07-17,SUSAR,Industria,Plenaria,Enterados
+12,2026-08-06,2026-07-24,SUSAR,Industria,Plenaria,Enterados
+12,2026-08-06,2026-07-31,SUSAR,Industria,Plenaria,Enterado
+12,2026-08-06,2026-07-24,Cierre,Industria,Plenaria,Una vez revisada la documentación presen
+13,2026-08-20,2026-08-06,SUSAR,Industria,Plenaria,Enterados
+13,2026-08-20,2026-08-13,SUSAR,Industria,Plenaria,"Enterados, Se identifican además inconsi"
+13,2026-08-20,2026-08-06,Evento adverso,Industria,Plenaria,No serio
+13,2026-08-20,2026-08-06,Evento adverso,Industria,Plenaria,No Serio
+13,2026-08-20,2026-08-10,Enmienda,Académico,Plenaria,Aprobado
+14,2026-09-03,2026-08-19,Hoja de vida,Industria,Plenaria,Enterados
+14,2026-09-03,2026-08-20,SUSAR,Industria,Plenaria,Enterados
+14,2026-09-03,2026-08-28,SUSAR,Industria,Plenaria,enterados
+14,2026-09-03,2026-08-31,SUSAR,Industria,Plenaria,Se revisó el alcance presentado en respu
+14,2026-09-03,2026-08-31,SUSAR,Industria,Plenaria,Enterados. En el alcance remitido los in
+14,2026-09-03,,Sometimiento inicial,Académico,Expedita,Aprobado
+14,2026-09-03,,Sometimiento inicial,Académico,Expedita,Aprobado
+14,2026-09-03,,Sometimiento inicial,Académico,Expedita,Aprobado
+14,2026-09-03,,Sometimiento inicial,Académico,Expedita,Aprobado
+15,2026-09-17,2026-09-03,SUSAR,Industria,Plenaria,Enterados.
+15,2026-09-17,2026-09-08,Desviación,Industria,Plenaria,Enterados
+15,2026-09-17,2026-09-11,Hoja de vida,Industria,Plenaria,Enterados. Se revisan los documentos rem
+16,2026-10-01,2026-09-17,SUSAR,Industria,Plenaria,Enterado
+16,2026-10-01,2026-09-17,SUSAR,Industria,Plenaria,Enterados
+16,2026-10-01,2026-09-18,Hoja de vida,Industria,Plenaria,Enterados
+16,2026-10-01,2026-09-25,Evento adverso,Industria,Plenaria,Enterados
+16,2026-10-01,2026-09-29,Evento adverso,Industria,Plenaria,Enterados
+16,2026-10-01,2026-09-18,Hoja de vida,Académico,Plenaria,Enterados.
+16,2026-10-01,2026-09-18,Hoja de vida,Académico,Plenaria,
+16,2026-10-01,2026-09-25,Cierre,Industria,Plenaria,
+17,2026-10-15,2026-10-01,SUSAR,Industria,Plenaria,Enterados
+17,2026-10-15,2026-10-07,SUSAR,Industria,Plenaria,Enterados
+17,2026-10-15,2026-10-07,Evento adverso,Industria,Plenaria,Enterados
+17,2026-10-15,2026-10-13,Evento adverso,Industria,Plenaria,Enterados
+17,2026-10-15,,Sometimiento inicial,Académico,Expedita,Aprobado
+17,2026-10-15,,Sometimiento inicial,Académico,Expedita,Aprobado
+17,2026-10-15,,Sometimiento inicial,Académico,Expedita,Aprobado
+18,2026-11-05,2026-10-19,SUSAR,Industria,Plenaria,Enterados
+18,2026-11-05,2026-10-23,SUSAR,Industria,Plenaria,Enterados
+18,2026-11-05,2026-10-29,SUSAR,Industria,Plenaria,Enterados
+18,2026-11-05,2026-10-28,Evento adverso,Industria,Plenaria,Enterados
+18,2026-11-05,2026-10-22,Sometimiento inicial,Académico,Plenaria,Aprobado
+18,2026-11-05,2026-10-28,Enmienda,Académico,Plenaria,Aprobado
+18,2026-11-05,2026-10-27,Enmienda,Académico,Plenaria,No aprobado
+19,2026-11-19,2026-11-05,Evento adverso,Industria,Plenaria,Enterados.
+19,2026-11-19,2026-11-11,Evento adverso,Industria,Plenaria,Enterado
+19,2026-11-19,2026-11-05,SUSAR,Industria,Plenaria,"revisado, enterados"
+19,2026-11-19,2026-11-13,SUSAR,Industria,Plenaria,Enterados
+19,2026-11-19,,Sometimiento inicial,Académico,Expedita,Aprobado
+19,2026-11-19,,Sometimiento inicial,Académico,Expedita,Aprobado
+19,2026-11-19,,Sometimiento inicial,Académico,Expedita,Aprobado
+19,2026-11-19,,Sometimiento inicial,Académico,Expedita,Aprobado

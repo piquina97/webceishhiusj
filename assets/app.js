@@ -17,7 +17,7 @@
     eas: 'Adverse events and SUSARs', easD: 'Safety reports reviewed', seg: 'Oversight', segI: 'Amendments, deviations, reports, staff and insurance',
     protNuevos: 'New protocols', expedita: 'Expedited review', expeditaD: 'No-risk studies reviewed by a delegate', segA: 'Amendments, renewals and other items',
     sesiones: 'Meetings held', cartasEm: 'Letters issued',
-    verAnio: 'Year:', desglose: 'Items reviewed by type', novC: 'The Committee', novA: 'Continuing education', novN: 'Regulations', locale: 'en-US'
+    verAnio: 'Year:', radSesion: 'Submission to meeting', sesCarta: 'Meeting to letter', desglose: 'Items reviewed by type', novC: 'The Committee', novA: 'Continuing education', novN: 'Regulations', locale: 'en-US'
   } : {
     meses: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
     mesesC: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
@@ -35,7 +35,7 @@
     eas: 'Eventos adversos y SUSAR', easD: 'Reportes de seguridad revisados', seg: 'Seguimiento', segI: 'Enmiendas, desviaciones, informes, equipo y pólizas',
     protNuevos: 'Protocolos nuevos', expedita: 'Por vía expedita', expeditaD: 'Estudios sin riesgo revisados por delegado', segA: 'Enmiendas, renovaciones y otros trámites',
     sesiones: 'Sesiones realizadas', cartasEm: 'Cartas emitidas',
-    verAnio: 'Año:', desglose: 'Trámites revisados por tipo', novC: 'El Comité', novA: 'Educación continua', novN: 'Normativa', locale: 'es-CO'
+    verAnio: 'Año:', radSesion: 'Radicación a sesión', sesCarta: 'Sesión a carta', desglose: 'Trámites revisados por tipo', novC: 'El Comité', novA: 'Educación continua', novN: 'Normativa', locale: 'es-CO'
   };
   var MESES = L.meses, MESES_C = L.mesesC, T = {};
   function tr(x) { return (typeof x === 'string' && T[x]) || x; }
@@ -126,6 +126,10 @@
       var tit = y.anio + (y.parcial ? ' (' + tr(y.parcial) + ')' : '');
       var cifras = [[y.sesiones, L.sesiones]].concat(y.cartas != null ? [[y.cartas, L.cartasEm]] : []).concat(y.items.map(function (it) { return [it[1], tr(it[0])]; }));
       var html = '<div><h3>' + esc(tit) + '</h3><div class="datos">' + cifras.map(function (c) { return '<div class="dato"><b>' + c[0] + '</b><span>' + esc(c[1]) + '</span></div>'; }).join('') + '</div>' + (y.nota_tiempo ? '<p class="nota" style="font-size:12px;margin-top:12px">' + esc(tr(y.nota_tiempo)) + '</p>' : '') + '</div>';
+      if (y.tiempos) {
+        var fila = function (n, v) { var e2 = 260 / 40; return '<div class="tiempo"><span style="font-weight:600">' + n + '</span><div class="eje"><i class="a" style="width:' + Math.max(28, v[0] * e2) + 'px">' + v[0] + '</i><i class="b" style="width:' + Math.max(28, v[1] * e2) + 'px">' + v[1] + '</i></div><b>' + (v[0] + v[1]) + ' d</b></div>'; };
+        html += '<div><h3>' + L.tiempos(tit) + '</h3><div class="leyenda"><span><i style="background:var(--azul)"></i>' + L.radSesion + '</span><span><i style="background:var(--oro)"></i>' + L.sesCarta + '</span></div>' + fila(L.industria, y.tiempos.industria) + fila(L.academicos, y.tiempos.academico) + '</div>';
+      }
       if (y.desglose) {
         var mx = Math.max.apply(null, y.desglose.map(function (d) { return d[1]; }));
         html += '<div><h3>' + L.desglose + '</h3><div class="desglose">' + y.desglose.map(function (d) {
