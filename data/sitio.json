@@ -1,0 +1,625 @@
+{
+ "actualizado": "2026-12-01",
+ "contacto": {
+  "direccion": "Carrera 52 No. 67A-71, Bogotá",
+  "telefono": "PBX 437 7540 ext. 5060",
+  "correo": "ceish@hospitalinfantildesanjose.org.co",
+  "redcap": "https://redcap.fucsalud.edu.co/redcap/",
+  "zoom": "",
+  "mostrar_zoom": false
+ },
+ "miembros": [
+  {
+   "nombre": "Pablo Vásquez Hoyos",
+   "rol": "Presidente",
+   "perfil": "Médico pediatra intensivista, MSc en Epidemiología Clínica"
+  },
+  {
+   "nombre": "Patricia Pérez Abondano",
+   "rol": "Secretaria",
+   "perfil": "Psicóloga, especialista en Psicología Clínica"
+  },
+  {
+   "nombre": "María Carolina Ayala Ramírez",
+   "rol": "",
+   "perfil": "Licenciada en Lenguas Modernas, magíster en Ciudadanía y Derechos Humanos, especialista en Bioética"
+  },
+  {
+   "nombre": "Luis Alberto Castro Pineda",
+   "rol": "Miembro de la comunidad",
+   "perfil": "Licenciado en Ciencias de la Educación, especialista en Química, magíster en Educación"
+  },
+  {
+   "nombre": "María Inés Sarmiento Medina",
+   "rol": "",
+   "perfil": "Médica, especialista en Epidemiología, especialista y magíster en Bioética"
+  },
+  {
+   "nombre": "María Bequis Lacera",
+   "rol": "",
+   "perfil": "Enfermera, máster en Enfermería Quirúrgica, magíster en Epidemiología"
+  },
+  {
+   "nombre": "Miguel Antonio Tolosa Rodríguez",
+   "rol": "",
+   "perfil": "Médico, especialista en Toxicología Clínica, magíster en Farmacología Clínica"
+  },
+  {
+   "nombre": "Claudia Lucía Segura Acevedo",
+   "rol": "",
+   "perfil": "Abogada, especialista y magíster en Derecho Penal y Criminología"
+  },
+  {
+   "nombre": "Luz Dary Gutiérrez Castañeda",
+   "rol": "",
+   "perfil": "Bacterióloga, magíster en Genética Humana, doctora en Biotecnología"
+  },
+  {
+   "nombre": "Olga Lucía Melo Trujillo",
+   "rol": "",
+   "perfil": "Médica, especialista en Toxicología Clínica y en Epidemiología Clínica"
+  }
+ ],
+ "certificaciones": {
+  "fuente": "Listado de instituciones certificadas del INVIMA, octubre de 2026",
+  "centros": [
+   {
+    "centro": "Fundación Hospital Infantil Universitario de San José",
+    "resolucion": "2023030096",
+    "vence": "2028-07-31"
+   }
+  ]
+ },
+ "registro_ohrp": null,
+ "calendario": {
+  "anio": "2026",
+  "hora": "",
+  "sesiones": [
+   "2026-01-29",
+   "2026-02-19",
+   "2026-03-05",
+   "2026-03-19",
+   "2026-04-16",
+   "2026-04-30",
+   "2026-05-21",
+   "2026-06-04",
+   "2026-06-18",
+   "2026-07-02",
+   "2026-07-16",
+   "2026-08-06",
+   "2026-08-20",
+   "2026-09-03",
+   "2026-09-17",
+   "2026-10-01",
+   "2026-10-15",
+   "2026-11-05",
+   "2026-11-19",
+   "2026-12-03",
+   "2026-12-17"
+  ],
+  "avisos": [
+   {
+    "titulo": "Dos sesiones al mes",
+    "texto": "Desde 2026 el Comité sesiona los jueves, dos veces al mes, según el cronograma aprobado en el Acta 01 del 29 de enero."
+   },
+   {
+    "titulo": "Cronograma 2027",
+    "texto": "Se publica cuando el Comité lo apruebe."
+   }
+  ]
+ },
+ "gestion": {
+  "nota": "Cifras tomadas de las actas y de las cartas emitidas por el Comité.",
+  "anios": [
+   {
+    "anio": "2025",
+    "sesiones": 10,
+    "cartas": null,
+    "items": [
+     [
+      "Protocolos académicos nuevos evaluados",
+      24
+     ],
+     [
+      "Protocolos académicos aprobados",
+      14
+     ],
+     [
+      "Protocolos patrocinados aprobados",
+      3
+     ],
+     [
+      "Renovaciones anuales de estudios patrocinados",
+      5
+     ],
+     [
+      "Enmiendas de estudios patrocinados",
+      4
+     ],
+     [
+      "Eventos adversos serios evaluados",
+      2
+     ],
+     [
+      "Desviaciones evaluadas",
+      3
+     ],
+     [
+      "Cierres de estudios patrocinados",
+      2
+     ]
+    ]
+   },
+   {
+    "anio": "2026",
+    "parcial": "enero a noviembre",
+    "sesiones": 19,
+    "cartas": 160,
+    "items": []
+   }
+  ]
+ },
+ "novedades": {
+  "normativa": [
+   {
+    "fecha": "2026",
+    "fuente": "MinSalud",
+    "titulo": "Proyecto de resolución que actualizaría la Resolución 8430 de 1993",
+    "texto": "El Ministerio sometió a consulta pública, en dos rondas durante 2026, una nueva norma sobre investigación en salud. El Comité sigue el proceso y ajustará sus procedimientos cuando se expida."
+   },
+   {
+    "fecha": "2025",
+    "fuente": "ICH",
+    "titulo": "Guía E6(R3) de Buenas Prácticas Clínicas",
+    "texto": "El Comité adoptó la revisión R3 como guía vigente en sus procedimientos de 2026."
+   },
+   {
+    "fecha": "2024",
+    "fuente": "AMM",
+    "titulo": "Declaración de Helsinki, revisión de Finlandia",
+    "texto": "Marco ético citado en todas las aprobaciones del Comité."
+   }
+  ],
+  "comite": [
+   {
+    "fecha": "Nov 2026",
+    "titulo": "Estatutos versión 6",
+    "texto": "El Comité aprobó la nueva versión de sus estatutos (SDM-OT-1), armonizada con la normativa vigente."
+   },
+   {
+    "fecha": "Sep 2026",
+    "titulo": "Paquete de procedimientos 2026",
+    "texto": "El Comité aprobó trece procedimientos que reemplazan la guía operativa única: recepción, revisión, consentimiento, enmiendas, desviaciones, seguimiento y sanciones, entre otros."
+   },
+   {
+    "fecha": "Jul 2026",
+    "titulo": "Nuevo procedimiento de eventos adversos serios",
+    "texto": "SDM-PR-8 define el tamizaje de SUSAR, los plazos de reporte y el seguimiento de cada caso hasta su desenlace."
+   },
+   {
+    "fecha": "Ene 2026",
+    "titulo": "Nueva composición del Comité",
+    "texto": "Diez miembros con perfiles clínico, metodológico, bioético, jurídico, farmacológico y de la comunidad, y dos sesiones ordinarias al mes."
+   }
+  ],
+  "academia": [
+   {
+    "fecha": "Oct 2026",
+    "fuente": "Simposio",
+    "titulo": "XIII Simposio Internacional de Humanismo y Bioética",
+    "texto": "Invitación recibida por el Comité y compartida con sus miembros como parte de la formación continua (CI-PC-44)."
+   },
+   {
+    "fecha": "Oct 2026",
+    "fuente": "Universidad FUCS",
+    "titulo": "Especialización en Bioética",
+    "texto": "La Facultad de Ciencias Sociales y de Educación presentó el programa al Comité en la sesión del 7 de octubre."
+   }
+  ]
+ },
+ "casos": [
+  {
+   "titulo": "Someter un estudio nuevo",
+   "plazo": "Se decide en la sesión siguiente a la radicación completa. La Presidencia asigna evaluadores en un plazo máximo de 8 días. Los estudios sin riesgo pueden ir por vía expedita.",
+   "enviar": [
+    "Carta al Presidente del Comité que relacione los documentos entregados",
+    "Protocolo con número y fecha de versión, en idioma original y traducido al español",
+    "Consentimiento informado y, si hay menores, asentimiento, también en español",
+    "Hojas de vida del equipo con soportes",
+    "En estudios con medicamentos: manual del investigador y póliza",
+    "Material para entregar a participantes, si lo hay",
+    "Descripción de cómo se hará el reclutamiento y la toma del consentimiento en el centro"
+   ],
+   "revisa": [
+    "Justificación, pregunta, objetivos e hipótesis",
+    "Diseño coherente con el objetivo; criterios de inclusión y exclusión",
+    "Tamaño de muestra y estrategia de muestreo",
+    "Control y, si hay placebo, su justificación",
+    "Desenlaces y variables objetivas y relevantes, medidas con métodos válidos",
+    "Plan de análisis, control de confusión y sesgos",
+    "Herramienta de recolección y lugares, fechas y forma de reclutamiento",
+    "Registro y notificación de eventos adversos, y acceso a la póliza",
+    "Clasificación del riesgo según la Resolución 8430 de 1993",
+    "Confidencialidad, balance riesgo-beneficio y protección de población vulnerable",
+    "Plan para dar a conocer los resultados a los participantes",
+    "En medicamentos: información preclínica, seguridad, farmacocinética y fases previas"
+   ],
+   "resultado": "Aprobar, solicitar ajustes o no aprobar. La carta de aprobación se emite en un plazo máximo de 10 días después de la sesión.",
+   "docs": [
+    "recepcion-documentos",
+    "revision-metodologica-etica"
+   ]
+  },
+  {
+   "titulo": "Consentimiento y asentimiento",
+   "plazo": "Se evalúa junto con el protocolo o con la enmienda que lo modifica.",
+   "enviar": [
+    "Documento con número y fecha de versión",
+    "Versión para cada población (adultos, representantes, asentimiento por grupo de edad)"
+   ],
+   "revisa": [
+    "Objetivos, procedimientos e identificación de lo experimental",
+    "Riesgos y molestias, alternativas y riesgos de no participar",
+    "Investigador responsable con datos de contacto y declaración de conflicto de interés",
+    "Privacidad: acceso a los datos limitado a patrocinador, equipo, Comité y autoridades; no se acepta compartirlos con terceros ajenos al estudio",
+    "Acceso a la información obtenida y al tratamiento probado al terminar",
+    "Gastos cubiertos por el estudio y póliza con número, aseguradora y forma de acceder a ella",
+    "Contacto para dudas y emergencias",
+    "Lenguaje claro, con los términos técnicos explicados",
+    "Voluntariedad y derecho a retirarse sin perjuicio en la atención",
+    "Hoja de firmas: investigador, quien toma el consentimiento, participante o representante y dos testigos",
+    "Con menores: asentimiento según edad y madurez, con el enfoque de autonomía progresiva"
+   ],
+   "docs": [
+    "consentimiento-informado"
+   ]
+  },
+  {
+   "titulo": "Hojas de vida del equipo",
+   "plazo": "Con el protocolo y cada vez que cambie el personal del estudio.",
+   "enviar": [
+    "Hoja de vida con el rol en el estudio",
+    "Diplomas, tarjeta profesional y validación del título (RETHUS o certificación)",
+    "Certificado de Buenas Prácticas Clínicas vigente (tres años)",
+    "Documento de identidad"
+   ],
+   "revisa": [
+    "Que la formación corresponda al rol",
+    "Vinculación con el centro",
+    "Horas por semana dedicadas al estudio y a otros estudios",
+    "Investigador principal: más de tres años de experiencia clínica en el área y más de dos en investigación; un coinvestigador puede completar la experiencia en investigación"
+   ],
+   "docs": [
+    "hojas-de-vida"
+   ]
+  },
+  {
+   "titulo": "Manual del investigador",
+   "plazo": "Con el protocolo de estudios con medicamentos y en cada actualización anual.",
+   "enviar": [
+    "Manual completo con versión y fecha"
+   ],
+   "revisa": [
+    "Farmacocinética, farmacodinamia, toxicología, seguridad y eficacia",
+    "Nombre químico, genérico y comercial; registro INVIMA para alguna indicación",
+    "Formulación, presentaciones, almacenamiento e interacciones",
+    "Si la nueva información obliga a una enmienda o a un nuevo consentimiento"
+   ],
+   "resultado": "Lo evalúa un miembro con perfil de químico farmacéutico.",
+   "docs": [
+    "manual-investigador"
+   ]
+  },
+  {
+   "titulo": "Pólizas",
+   "plazo": "Antes del inicio y antes de cada vencimiento, para que no haya días sin cobertura.",
+   "enviar": [
+    "Carátula, anexos, endosos y certificado de pago"
+   ],
+   "revisa": [
+    "Vigencia durante todo el estudio",
+    "Nombre del patrocinador y del estudio; centro e investigador en los anexos",
+    "Cobertura de los riesgos de la investigación, actos médicos e indemnización por discapacidad o muerte",
+    "Cobertura en el territorio colombiano",
+    "Exclusiones que contradigan la norma de investigación con seres humanos",
+    "Montos coherentes con el número de participantes y el riesgo"
+   ],
+   "resultado": "La revisa el miembro con perfil jurídico.",
+   "docs": [
+    "poliza"
+   ]
+  },
+  {
+   "titulo": "Enmiendas",
+   "plazo": "Se someten antes de implementarse y se deciden en la sesión siguiente a la radicación. Solo las medidas urgentes de seguridad pueden aplicarse antes, con reporte inmediato.",
+   "enviar": [
+    "Documento modificado con control de cambios y justificación",
+    "Consentimiento actualizado, si la enmienda lo afecta"
+   ],
+   "revisa": [
+    "Tipo: no relevante (administrativa), relevante o de seguridad",
+    "Si la justificación sostiene el cambio",
+    "Efecto sobre la seguridad del participante y sobre los criterios de inclusión y exclusión",
+    "Si un cambio de diseño es correcto y proporcionado",
+    "Si cambia el consentimiento y si la nueva versión es clara"
+   ],
+   "docs": [
+    "enmiendas"
+   ]
+  },
+  {
+   "titulo": "Desviaciones al protocolo",
+   "plazo": "Se presentan en la sesión siguiente a su radicación.",
+   "enviar": [
+    "Descripción de la desviación y su clasificación",
+    "Plan de mejora"
+   ],
+   "revisa": [
+    "Clasificación: crítica, mayor o leve, según el efecto sobre los derechos, la seguridad o el bienestar de los participantes y sobre la integridad de los datos",
+    "Que el informe esté completo y el plan de mejora sea suficiente"
+   ],
+   "resultado": "El Comité hace su propia clasificación, que puede diferir de la del investigador.",
+   "docs": [
+    "desviaciones"
+   ]
+  },
+  {
+   "titulo": "Eventos adversos serios y SUSAR",
+   "plazo": "Evento adverso serio en Colombia: 24 horas desde que se conoce. SUSAR internacional: 15 días hábiles desde que el investigador recibe el paquete del patrocinador.",
+   "enviar": [
+    "Carta del investigador con el periodo que cubre el paquete, la fecha de recepción, el total de eventos y los casos nuevos",
+    "Resultado del tamizaje de cada evento: es serio, no está descrito en el manual del investigador y tiene relación causal razonable con la molécula",
+    "Para cada evento confirmado: código del paciente (nunca el nombre), edad, sexo, diagnóstico, criterio de seriedad, tiempo desde el inicio del medicamento, suspensión o reinicio, concepto de causalidad y desenlace",
+    "Seguimientos del caso hasta su desenlace final"
+   ],
+   "revisa": [
+    "Análisis individual solo de eventos serios nacionales y SUSAR confirmados",
+    "Cada caso sigue abierto hasta que se documenta el desenlace",
+    "Informe semestral propio del Comité por estudio, para detectar señales de seguridad"
+   ],
+   "resultado": "Los eventos no serios y los serios esperados se revisan con la actualización anual del manual del investigador.",
+   "docs": [
+    "eventos-adversos"
+   ]
+  },
+  {
+   "titulo": "Informe anual, renovación y cierre",
+   "plazo": "Cada 12 meses desde la fecha de aprobación local, o cada 6 si el Comité lo define. El informe de seguridad del patrocinador (DSUR) no lo reemplaza.",
+   "enviar": [
+    "Fechas de inicio en el sitio, primer reclutado y cierre del reclutamiento",
+    "Participantes seleccionados, descontinuados, fallas de selección, en seguimiento y fallecidos",
+    "Desviaciones y eventos adversos serios del periodo",
+    "Versiones vigentes de los documentos aprobados",
+    "Al terminar o suspender el estudio: informe final"
+   ],
+   "revisa": [
+    "Que los documentos en uso coincidan con los aprobados",
+    "Balance riesgo-beneficio para continuar",
+    "Según el riesgo, el Comité puede hacer seguimiento reforzado, visita al centro o entrevistas a participantes sobre su comprensión del estudio"
+   ],
+   "docs": [
+    "seguimiento-cierre"
+   ]
+  },
+  {
+   "titulo": "Requerimientos e incumplimientos",
+   "plazo": "La información complementaria que pida el Comité se entrega en un plazo de 15 días.",
+   "enviar": [
+    "Respuesta escrita con los soportes solicitados"
+   ],
+   "revisa": [
+    "Causales: implementar cambios sin aprobación, incluir participantes antes de la aprobación, no reportar eventos o desviaciones, no presentar informes, incumplir las Buenas Prácticas Clínicas"
+   ],
+   "resultado": "Medidas graduales: comunicación verbal, comunicación escrita, suspensión temporal o definitiva. El investigador es citado para ejercer su derecho de defensa antes de cualquier decisión.",
+   "docs": [
+    "sancion-suspension"
+   ]
+  }
+ ],
+ "documentos": {
+  "nota": "Los procedimientos aprobados en 2026 están en proceso de codificación por el área de Calidad del Hospital. El procedimiento de confidencialidad y conflictos de interés se pone a disposición de los entes de control a solicitud.",
+  "lista": [
+   {
+    "slug": "estatutos",
+    "codigo": "SDM-OT-1",
+    "nombre": "Estatutos del Comité",
+    "version": "6",
+    "anio": "2026",
+    "pagina": "documentos/estatutos.html"
+   },
+   {
+    "slug": "recepcion-documentos",
+    "codigo": "",
+    "nombre": "Recepción de documentos y agendamiento",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/recepcion-documentos.html"
+   },
+   {
+    "slug": "revision-metodologica-etica",
+    "codigo": "",
+    "nombre": "Revisión metodológica y ética",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/revision-metodologica-etica.html"
+   },
+   {
+    "slug": "consentimiento-informado",
+    "codigo": "",
+    "nombre": "Evaluación del consentimiento informado",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/consentimiento-informado.html"
+   },
+   {
+    "slug": "hojas-de-vida",
+    "codigo": "",
+    "nombre": "Verificación de hojas de vida",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/hojas-de-vida.html"
+   },
+   {
+    "slug": "manual-investigador",
+    "codigo": "",
+    "nombre": "Revisión del manual del investigador",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/manual-investigador.html"
+   },
+   {
+    "slug": "poliza",
+    "codigo": "",
+    "nombre": "Evaluación de pólizas",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/poliza.html"
+   },
+   {
+    "slug": "enmiendas",
+    "codigo": "",
+    "nombre": "Gestión de enmiendas",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/enmiendas.html"
+   },
+   {
+    "slug": "desviaciones",
+    "codigo": "",
+    "nombre": "Gestión de desviaciones",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/desviaciones.html"
+   },
+   {
+    "slug": "eventos-adversos",
+    "codigo": "SDM-PR-8",
+    "nombre": "Reporte de eventos adversos serios",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/eventos-adversos.html"
+   },
+   {
+    "slug": "seguimiento-cierre",
+    "codigo": "",
+    "nombre": "Seguimiento y cierre de estudios",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/seguimiento-cierre.html"
+   },
+   {
+    "slug": "respuesta-tramites",
+    "codigo": "",
+    "nombre": "Respuesta a trámites",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/respuesta-tramites.html"
+   },
+   {
+    "slug": "seguimiento-tramites",
+    "codigo": "",
+    "nombre": "Seguimiento de trámites",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/seguimiento-tramites.html"
+   },
+   {
+    "slug": "sancion-suspension",
+    "codigo": "",
+    "nombre": "Sanción y suspensión de estudios",
+    "version": "1",
+    "anio": "2026",
+    "pagina": "documentos/sancion-suspension.html"
+   }
+  ]
+ },
+ "tarifas": {
+  "anio": "2026",
+  "aprobacion": "Valores aprobados por el Comité en el Acta 01 del 29 de enero de 2026.",
+  "aplica": "Estudios patrocinados por la industria farmacéutica o de dispositivos.",
+  "items": [
+   [
+    "Sometimiento inicial",
+    7500000,
+    "Cada vez que se presente"
+   ],
+   [
+    "Enmienda",
+    7500000,
+    "Cada nueva versión, aunque venga dentro de otro documento"
+   ],
+   [
+    "Consentimiento informado",
+    4000000,
+    "Cada nueva versión; si son varios, se cobra uno"
+   ],
+   [
+    "Manual del investigador",
+    7500000,
+    "Cada nueva versión"
+   ],
+   [
+    "Hoja de vida",
+    500000,
+    "Cada una"
+   ],
+   [
+    "Renovación de póliza",
+    2250000,
+    "Cada vez que se presente"
+   ],
+   [
+    "Información para participantes",
+    500000,
+    "Paquetes de hasta 20 hojas"
+   ],
+   [
+    "Evaluación anual",
+    7500000,
+    "Cada informe"
+   ],
+   [
+    "Evaluación semestral o trimestral",
+    4000000,
+    "Si aplica, cada informe"
+   ],
+   [
+    "Aprobación por vía expedita",
+    4000000,
+    "Fuera del sometimiento inicial"
+   ],
+   [
+    "Cierre",
+    7500000,
+    "Al presentar el informe final"
+   ],
+   [
+    "Sesión extraordinaria",
+    17500000,
+    "Cada vez que se solicite"
+   ]
+  ]
+ },
+ "contactos": [
+  {
+   "quien": "Investigadores y coordinadores",
+   "texto": "Dudas sobre cómo someter, plazos, estado de un trámite o requisitos de documentos.",
+   "asunto": "Consulta de investigador"
+  },
+  {
+   "quien": "Patrocinadores y CRO",
+   "texto": "Solicitudes de evaluación, cotizaciones, cronograma o información institucional del Comité.",
+   "asunto": "Consulta de patrocinador"
+  },
+  {
+   "quien": "Entes de control, auditoría y calidad",
+   "texto": "Solicitudes de información, procedimientos internos, certificaciones o programación de visitas.",
+   "asunto": "Solicitud de ente de control o auditoría"
+  },
+  {
+   "quien": "Instituciones, academia y comunidad",
+   "texto": "Invitaciones, convenios, formación en ética de la investigación o inquietudes sobre la conducta de un estudio, que se tratan de forma confidencial.",
+   "asunto": "Consulta institucional"
+  }
+ ]
+}
