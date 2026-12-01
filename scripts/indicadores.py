@@ -69,6 +69,49 @@ def bloque(R):
     }
 
 
+INACTIVO = 180  # días sin cartas tras una no aprobación para darla por definitiva
+
+
+def estudios(anio, origen):
+    """Indicadores por estudio (no por trámite), con la clave anónima `estudio` del CSV."""
+    if not filas or 'estudio' not in filas[0]:
+        return None
+    por = {}
+    for f in filas:
+        if f['origen'] == origen and f.get('estudio'):
+            por.setdefault(f['estudio'], []).append(f)
+    fin = date(anio, 12, 31) if str(anio) != corte[:4] else date.fromisoformat(corte)
+    nuevos = aprob = noaprob = evalua = cerr = activos = 0
+    ciclos = []
+    for L in por.values():
+        L.sort(key=lambda f: f['fecha_carta'])
+        som = [f for f in L if f['tipo'] == NUEVO]
+        anio_f = [f for f in L if f['fecha_carta'][:4] == str(anio)]
+        if som and som[0]['fecha_carta'][:4] == str(anio):
+            nuevos += 1
+            ap = [f for f in som if f['decision'] == 'Aprueba']
+            if ap:
+                pass
+            elif (fin - date.fromisoformat(L[-1]['fecha_carta'])).days > INACTIVO:
+                noaprob += 1
+            else:
+                evalua += 1
+        ap_anio = [f for f in som if f['decision'] == 'Aprueba' and f['fecha_carta'][:4] == str(anio)]
+        if ap_anio:
+            aprob += 1
+            ini = som[0]['fecha_radicacion'] or ''
+            if ini:
+                d = dias(ini, ap_anio[0]['fecha_carta'])
+                if 0 <= d < 400:
+                    ciclos.append(d)
+        if any(f['tipo'] == 'Cierre' and f['fecha_carta'][:4] == str(anio) for f in L):
+            cerr += 1
+        if any(f['tipo'] != NUEVO for f in anio_f):
+            activos += 1
+    return {'est_nuevos': nuevos, 'est_aprobados': aprob, 'est_no_aprobados': noaprob, 'est_en_evaluacion': evalua,
+            'est_cerrados': cerr, 'est_seguimiento': activos, 'est_ciclo': mediana(ciclos)}
+
+
 def resumen(anio):
     R = [f for f in filas if f['fecha_carta'].startswith(str(anio))]
     if not R:
@@ -80,8 +123,8 @@ def resumen(anio):
         'sesiones': SESIONES.get(str(anio)) or sum(1 for a, n in __import__('collections').Counter(f['fecha_acta'] for f in R if f['fecha_acta'].startswith(str(anio))).items() if n >= 3),
         'industria': sum(f['origen'] == 'Industria' for f in R),
         'academico': sum(f['origen'] == 'Académico' for f in R),
-        'industria_det': bloque([f for f in R if f['origen'] == 'Industria']),
-        'academico_det': bloque([f for f in R if f['origen'] == 'Académico']),
+        'industria_det': dict(bloque([f for f in R if f['origen'] == 'Industria']), **(estudios(anio, 'Industria') or {})),
+        'academico_det': dict(bloque([f for f in R if f['origen'] == 'Académico']), **(estudios(anio, 'Académico') or {})),
     })
     return s
 

@@ -6,11 +6,11 @@ Cada archivo es el texto plano de un documento de cartas (puede contener muchas 
 Solo se guardan campos no identificables: número de carta, fechas, vía, tipo, decisión y origen.
 Nunca se guardan títulos, investigadores, patrocinadores ni códigos de protocolo.
 """
-import csv, re, sys, pathlib
+import csv, hashlib, re, sys, pathlib, unicodedata
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CSV = RAIZ / 'data' / 'tramites.csv'
-CAMPOS = ['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen']
+CAMPOS = ['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen', 'estudio']
 MESES = {m: i for i, m in enumerate(['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
                                      'septiembre', 'octubre', 'noviembre', 'diciembre'], 1)}
 FECHA = r'(\d{1,2})\s+de\s+([a-záéíóú]+)\s+del?\s+(\d{4})'
@@ -19,6 +19,14 @@ FECHA = r'(\d{1,2})\s+de\s+([a-záéíóú]+)\s+del?\s+(\d{4})'
 def iso(d, m, a):
     m = MESES.get(m.lower())
     return f'{int(a):04d}-{m:02d}-{int(d):02d}' if m else ''
+
+
+def clave_estudio(ref):
+    """Clave anónima del estudio (hash corto) para seguir su historia sin publicar título ni código."""
+    r = unicodedata.normalize('NFKD', ref.upper()).encode('ascii', 'ignore').decode()
+    m = re.search(r'(?:SIDI|\bID)\s*(?:NO\.?|N°)?\s*:?\s*(\d{4,6})', r) or re.search(r'CODIGO DEL (?:PROTOCOLO|ESTUDIO)\s*:?\s*([A-Z0-9][A-Z0-9 ._/-]{2,30}?)(?:[,.;]|\s+PATROCINADOR|$)', r)
+    base = m.group(1).replace(' ', '') if m else re.sub(r'[^A-Z0-9]', '', r)[:60]
+    return hashlib.sha1(base.encode()).hexdigest()[:10] if base else ''
 
 
 def tipo_de(ref):
@@ -87,7 +95,7 @@ def extraer(texto):
             continue
         salida.append({'carta': num, 'fecha_carta': fecha_carta, 'via': via, 'tipo': tipo,
                        'decision': dec, 'fecha_acta': iso(*a) if a else '',
-                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen})
+                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen, 'estudio': clave_estudio(ref)})
     return salida
 
 

@@ -36,7 +36,14 @@
     "med_total": 14,
     "pct_meta": 97,
     "med_seguridad": 8,
-    "pct_aprueba": null
+    "pct_aprueba": null,
+    "est_nuevos": 0,
+    "est_aprobados": 0,
+    "est_no_aprobados": 0,
+    "est_en_evaluacion": 0,
+    "est_cerrados": 4,
+    "est_seguimiento": 11,
+    "est_ciclo": null
    },
    "academico_det": {
     "tramites": 75,
@@ -52,7 +59,14 @@
     "med_total": 16,
     "pct_meta": 92,
     "med_seguridad": null,
-    "pct_aprueba": 70
+    "pct_aprueba": 70,
+    "est_nuevos": 50,
+    "est_aprobados": 47,
+    "est_no_aprobados": 1,
+    "est_en_evaluacion": 2,
+    "est_cerrados": 0,
+    "est_seguimiento": 13,
+    "est_ciclo": 14
    }
   }
  ],

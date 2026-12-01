@@ -17,7 +17,10 @@
     seg: 'Safety letters reviewed', segD: 'SUSARs and serious adverse events. One letter can include several reports and several subjects', segT: 'Median days to safety review', segTD: 'From submission to the meeting',
     segui: 'Follow-up of approved studies', seguiD: 'Annual reports, amendments, deviations and closures',
     ses: 'Meetings held', tram: 'Items handled', exp: 'By expedited review', expD: 'No-risk studies reviewed by a delegate',
-    porSes: 'Items per meeting', tramD: 'Decisions communicated by letter', dias: ' d', sinDato: 'Not available',
+    porSes: 'Items per meeting', p4: 'Studies', eNue: 'New studies submitted', eNueD: 'First submission this year',
+    eApr: 'Studies approved', eAprD: 'Approval letter this year', eCic: 'Median days from first submission to approval', eCicD: 'Includes the time the investigator takes to make changes',
+    eNo: 'Not approved', eNoD: 'Changes requested and no reply for more than 6 months', eEva: 'Still under review', eEvaD: 'Changes requested, reply pending', eCer: 'Studies closed', eCerD: 'Final report received this year',
+    eAct: 'Active studies with follow-up', eActD: 'Amendments, renewals, safety or other items this year', tramD: 'Decisions communicated by letter', dias: ' d', sinDato: 'Not available',
     detalle: 'Safety report detail (industry studies)', detalleN: 'Counted three ways: letters received, reports inside them, and subjects. One subject can have several reports (initial and follow-up), and one letter several subjects. Non-serious events are not counted.'
   } : {
     anio: 'Año:', meses: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'], a: ' a ',
@@ -33,7 +36,10 @@
     seg: 'Cartas de seguridad revisadas', segD: 'SUSAR y eventos adversos serios. Una carta puede traer varios reportes y varios sujetos', segT: 'Mediana de días hasta la revisión de seguridad', segTD: 'De la radicación a la sesión',
     segui: 'Seguimiento de estudios aprobados', seguiD: 'Informes anuales, enmiendas, desviaciones y cierres',
     ses: 'Sesiones realizadas', tram: 'Trámites atendidos', exp: 'Por vía expedita', expD: 'Estudios sin riesgo revisados por un delegado',
-    porSes: 'Trámites por sesión', tramD: 'Decisiones comunicadas por carta', dias: ' d', sinDato: 'No disponible',
+    porSes: 'Trámites por sesión', p4: 'Estudios', eNue: 'Estudios nuevos sometidos', eNueD: 'Primer sometimiento en el año',
+    eApr: 'Estudios aprobados', eAprD: 'Carta de aprobación en el año', eCic: 'Mediana de días del primer sometimiento a la aprobación', eCicD: 'Incluye el tiempo que el investigador tarda en hacer los ajustes',
+    eNo: 'No aprobados', eNoD: 'Se pidieron ajustes y no hubo respuesta en más de 6 meses', eEva: 'Aún en evaluación', eEvaD: 'Ajustes pedidos, respuesta pendiente', eCer: 'Estudios cerrados', eCerD: 'Informe final recibido en el año',
+    eAct: 'Estudios activos con seguimiento', eActD: 'Enmiendas, renovaciones, seguridad u otros trámites en el año', tramD: 'Decisiones comunicadas por carta', dias: ' d', sinDato: 'No disponible',
     detalle: 'Detalle de los reportes de seguridad (estudios de industria)', detalleN: 'Se cuenta de tres formas: cartas recibidas, reportes dentro de ellas y sujetos. Un mismo sujeto puede tener varios reportes (inicial y de seguimiento) y una carta puede traer varios sujetos. Los eventos no serios no se cuentan.'
   };
   var T = {};
@@ -95,11 +101,16 @@
       }
       function porSes(o) { return x.sesiones ? Math.round(o.tramites / x.sesiones) : null; }
       document.getElementById('ind-paneles').innerHTML =
+        (I.est_nuevos != null || A.est_nuevos != null ? '<div class="ancho"><h3>' + L.p4 + '</h3><div class="datos">' +
+        d2('est_nuevos', L.eNue, L.eNueD) + d2('est_aprobados', L.eApr, L.eAprD) + d2('est_ciclo', L.eCic, L.eCicD, L.dias) +
+        d2('est_no_aprobados', L.eNo, L.eNoD) + d2('est_en_evaluacion', L.eEva, L.eEvaD) + d2('est_cerrados', L.eCer, L.eCerD) + d2('est_seguimiento', L.eAct, L.eActD) +
+        '</div></div>' : '') +
         '<div><h3>' + L.p1 + '</h3><div class="datos">' +
         d2('pct_meta', L.meta(ind.meta_dias), L.metaD, ' %') +
-        d2('nuevos', L.nuevos, L.nuevosD) +
+        (I.est_nuevos == null && A.est_nuevos == null ? d2('nuevos', L.nuevos, L.nuevosD) : '') +
         d2('pct_aprueba', L.aprueba, L.aprobD, ' %') +
         '</div></div>' +
+
         '<div><h3>' + L.p2 + '</h3><div class="datos">' +
         d2('seguridad', L.seg, L.segD) +
         d2('med_seguridad', L.segT, L.segTD, L.dias) +

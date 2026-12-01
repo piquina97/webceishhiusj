@@ -215,3 +215,5 @@ nav.menu{margin-left:auto}
 .paneles .dato.dos .par b{font-size:28px}
 .paneles .dato.dos small.orig{color:var(--texto);font-weight:600;font-size:11px;letter-spacing:.05em;text-transform:uppercase;display:block}
 .paneles .dato.dos .par>div{border-left:3px solid var(--azul);padding-left:10px}.paneles .dato.dos .par>div+div{border-left-color:var(--linea2)}
+.paneles{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.paneles>.ancho{grid-column:1/-1}.paneles>.ancho .datos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));column-gap:32px}
