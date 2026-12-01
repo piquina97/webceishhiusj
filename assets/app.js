@@ -17,7 +17,7 @@
     eas: 'Adverse events and SUSARs', easD: 'Safety reports reviewed', seg: 'Oversight', segI: 'Amendments, deviations, reports, staff and insurance',
     protNuevos: 'New protocols', expedita: 'Expedited review', expeditaD: 'No-risk studies reviewed by a delegate', segA: 'Amendments, renewals and other items',
     sesiones: 'Meetings held', cartasEm: 'Letters issued',
-    novC: 'The Committee', novA: 'Continuing education', novN: 'Regulations', locale: 'en-US'
+    verAnio: 'Year:', desglose: 'Items reviewed by type', novC: 'The Committee', novA: 'Continuing education', novN: 'Regulations', locale: 'en-US'
   } : {
     meses: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
     mesesC: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
@@ -35,7 +35,7 @@
     eas: 'Eventos adversos y SUSAR', easD: 'Reportes de seguridad revisados', seg: 'Seguimiento', segI: 'Enmiendas, desviaciones, informes, equipo y pólizas',
     protNuevos: 'Protocolos nuevos', expedita: 'Por vía expedita', expeditaD: 'Estudios sin riesgo revisados por delegado', segA: 'Enmiendas, renovaciones y otros trámites',
     sesiones: 'Sesiones realizadas', cartasEm: 'Cartas emitidas',
-    novC: 'El Comité', novA: 'Educación continua', novN: 'Normativa', locale: 'es-CO'
+    verAnio: 'Año:', desglose: 'Trámites revisados por tipo', novC: 'El Comité', novA: 'Educación continua', novN: 'Normativa', locale: 'es-CO'
   };
   var MESES = L.meses, MESES_C = L.mesesC, T = {};
   function tr(x) { return (typeof x === 'string' && T[x]) || x; }
@@ -116,13 +116,25 @@
     $('avisos').innerHTML = cal.avisos.map(function (a) { return '<div><strong>' + esc(tr(a.titulo)) + '</strong><br>' + esc(tr(a.texto)) + '</div>'; }).join('');
     if (!cal.avisos.length) $('avisos').hidden = true;
 
-    // gestión
-    var g = s.gestion;
-    $('gestion').innerHTML = g.anios.map(function (y) {
+    // gestión: un año a la vez
+    var g = s.gestion, selG = g.anios[g.anios.length - 1].anio;
+    $('anio-sel').innerHTML = '<span class="nota">' + L.verAnio + '</span>' + g.anios.map(function (y) { return '<button type="button" data-anio="' + y.anio + '">' + y.anio + (y.parcial ? '*' : '') + '</button>'; }).join('');
+    $('anio-sel').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { selG = b.dataset.anio; pintarG(); } });
+    function pintarG() {
+      var y = g.anios.filter(function (x) { return x.anio === selG; })[0];
+      document.querySelectorAll('#anio-sel button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.anio === selG); });
       var tit = y.anio + (y.parcial ? ' (' + tr(y.parcial) + ')' : '');
       var cifras = [[y.sesiones, L.sesiones]].concat(y.cartas != null ? [[y.cartas, L.cartasEm]] : []).concat(y.items.map(function (it) { return [it[1], tr(it[0])]; }));
-      return '<div><h3>' + esc(tit) + '</h3><div class="datos">' + cifras.map(function (c) { return '<div class="dato"><b>' + c[0] + '</b><span>' + esc(c[1]) + '</span></div>'; }).join('') + '</div></div>';
-    }).join('');
+      var html = '<div><h3>' + esc(tit) + '</h3><div class="datos">' + cifras.map(function (c) { return '<div class="dato"><b>' + c[0] + '</b><span>' + esc(c[1]) + '</span></div>'; }).join('') + '</div>' + (y.nota_tiempo ? '<p class="nota" style="font-size:12px;margin-top:12px">' + esc(tr(y.nota_tiempo)) + '</p>' : '') + '</div>';
+      if (y.desglose) {
+        var mx = Math.max.apply(null, y.desglose.map(function (d) { return d[1]; }));
+        html += '<div><h3>' + L.desglose + '</h3><div class="desglose">' + y.desglose.map(function (d) {
+          return '<div class="fila-d"><span>' + esc(tr(d[0])) + '</span><i style="width:' + Math.max(2, Math.round(d[1] / mx * 100)) + '%"></i><b>' + d[1] + '</b></div>';
+        }).join('') + '</div></div>';
+      }
+      $('gestion').innerHTML = html;
+    }
+    pintarG();
     $('gestion-nota').textContent = tr(g.nota);
 
     // novedades

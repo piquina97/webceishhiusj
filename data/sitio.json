@@ -116,7 +116,7 @@
   ]
  },
  "gestion": {
-  "nota": "Cifras tomadas de las actas y de las cartas emitidas por el Comité.",
+  "nota": "Cifras de 2025 tomadas del informe de gestión. Las de 2026 salen de las fichas de evaluación del Comité en REDCap, de las actas y de las cartas emitidas; las aprobaciones expeditas de estudios sin riesgo se cuentan dentro de las cartas.",
   "anios": [
    {
     "anio": "2025",
@@ -162,7 +162,80 @@
     "parcial": "enero a noviembre",
     "sesiones": 19,
     "cartas": 160,
-    "items": []
+    "items": [
+     [
+      "Protocolos nuevos evaluados en sesión",
+      11
+     ],
+     [
+      "Aprobados en la primera revisión",
+      3
+     ],
+     [
+      "Mediana de días de la solicitud a la aprobación",
+      49
+     ]
+    ],
+    "desglose": [
+     [
+      "Reportes de eventos adversos serios",
+      150
+     ],
+     [
+      "Lotes de SUSAR internacionales",
+      27
+     ],
+     [
+      "Otros documentos",
+      12
+     ],
+     [
+      "Consentimientos informados",
+      11
+     ],
+     [
+      "Hojas de vida",
+      6
+     ],
+     [
+      "Renovaciones anuales",
+      4
+     ],
+     [
+      "Enmiendas",
+      3
+     ],
+     [
+      "Manuales del investigador",
+      2
+     ],
+     [
+      "Pólizas",
+      2
+     ],
+     [
+      "Desviaciones",
+      1
+     ],
+     [
+      "Cierres",
+      1
+     ]
+    ],
+    "meses_eas": [
+     0,
+     1,
+     0,
+     0,
+     21,
+     18,
+     26,
+     29,
+     31,
+     24,
+     0
+    ],
+    "nota_tiempo": "La mediana incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026."
    }
   ]
  },

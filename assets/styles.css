@@ -189,3 +189,10 @@ nav.menu{margin-left:auto}
 .nov-tarjeta:hover{border-color:var(--azul)}
 .nov-tarjeta h3{font-size:19px;color:var(--azul)}
 .nov-tarjeta p{margin:0;font-size:14px;color:var(--gris)}
+.anio-sel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:32px}
+.anio-sel button{font:inherit;font-size:14px;font-weight:600;padding:7px 16px;border:1px solid var(--linea2);background:#fff;color:var(--azul);cursor:pointer}
+.anio-sel button[aria-pressed="true"]{background:var(--azul);border-color:var(--azul);color:#fff}
+.desglose{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.fila-d{display:grid;grid-template-columns:minmax(150px,1.2fr) 2fr 40px;align-items:center;gap:12px;font-size:14px}
+.fila-d i{display:block;height:14px;background:var(--azul)}
+.fila-d b{text-align:right}

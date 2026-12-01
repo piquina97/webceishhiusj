@@ -246,6 +246,20 @@
   "Seguimiento y cierre de estudios": "Study oversight and closure",
   "Respuesta a trámites": "Responses to submissions",
   "Seguimiento de trámites": "Submission tracking",
-  "Valores aprobados por el Comité en el Acta 01 del 29 de enero de 2026.": "Fees approved by the Committee in Minutes 01 of January 29, 2026. Amounts in Colombian pesos (COP)."
+  "Valores aprobados por el Comité en el Acta 01 del 29 de enero de 2026.": "Fees approved by the Committee in Minutes 01 of January 29, 2026. Amounts in Colombian pesos (COP).",
+  "Cifras de 2025 tomadas del informe de gestión. Las de 2026 salen de las fichas de evaluación del Comité en REDCap, de las actas y de las cartas emitidas; las aprobaciones expeditas de estudios sin riesgo se cuentan dentro de las cartas.": "2025 figures come from the annual management report. 2026 figures come from the Committee review forms in REDCap, the minutes and the letters issued; expedited approvals of no-risk studies are counted within the letters.",
+  "Protocolos nuevos evaluados en sesión": "New protocols reviewed at a meeting",
+  "Aprobados en la primera revisión": "Approved at first review",
+  "Mediana de días de la solicitud a la aprobación": "Median days from request to approval",
+  "Reportes de eventos adversos serios": "Serious adverse event reports",
+  "Lotes de SUSAR internacionales": "International SUSAR batches",
+  "Otros documentos": "Other documents",
+  "Consentimientos informados": "Informed consent forms",
+  "Hojas de vida": "CVs",
+  "Renovaciones anuales": "Annual renewals",
+  "Manuales del investigador": "Investigator's brochures",
+  "Desviaciones": "Deviations",
+  "Cierres": "Study closures",
+  "La mediana incluye el tiempo que el investigador tarda en atender los ajustes; corresponde a los 6 estudios nuevos aprobados en 2026.": "The median includes the time the investigator takes to address requested changes; it covers the 6 new studies approved in 2026."
  }
 }
