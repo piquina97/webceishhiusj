@@ -179,3 +179,8 @@ footer .mapa{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 22px;border-top
 .banda .ficha{color:#fff;opacity:.8;font-size:14px;margin:0;border:0;padding:0;max-width:900px}
 .banda + .seccion{padding-top:56px}
 .banda + .documento{padding-top:40px}
+.top .contenedor{justify-content:flex-start}
+nav.menu{margin-left:auto}
+.sello-top{flex:none;display:flex;padding-left:16px;border-left:1px solid var(--linea)}
+.sello-top img{height:56px;width:auto}
+@media(max-width:900px){#abrir-menu{margin-left:auto}.sello-top{padding-left:12px}.sello-top img{height:44px}}
