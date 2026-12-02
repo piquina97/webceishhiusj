@@ -20,7 +20,7 @@
     finP: 'Send us your submission and we will take it from here. You do not need to send this checklist: it is only for you.',
     finBtn: 'Write to the Committee',
     finFucsP: 'Upload it to SIDI. When it reaches the status Listo para aval it comes to us: no-risk studies are answered by letter, and for minimal or greater risk the secretariat will give you a meeting date. You do not need to send this checklist.',
-    finFucsBtn: 'See the FUCS route',
+    finFucsBtn: 'Go to SIDI',
     asunto: 'New study submission',
     cuerpo: 'Dear Chair of the Committee,\n\nPlease find attached the submission of the study: [title]\n\nAttached documents:\n',
     cuerpoFin: '\nPrincipal investigator: [name]\n',
@@ -37,7 +37,7 @@
     finP: 'Envíenos su sometimiento y nosotros seguimos desde aquí. No necesita enviarnos esta lista: es solo para usted.',
     finBtn: 'Escribir al Comité',
     finFucsP: 'Cárguelo en SIDI. Cuando quede en Listo para aval nos llega: los estudios sin riesgo se responden por carta y, si es de riesgo mínimo o mayor, la secretaría le dará fecha de sesión. No necesita enviarnos esta lista.',
-    finFucsBtn: 'Ver la ruta FUCS',
+    finFucsBtn: 'Entrar a SIDI',
     asunto: 'Sometimiento de estudio nuevo',
     cuerpo: 'Señor Presidente del Comité:\n\nEnvío el sometimiento del estudio: [título]\n\nDocumentos adjuntos:\n',
     cuerpoFin: '\nInvestigador principal: [nombre]\n',
@@ -248,8 +248,8 @@
     fin.hidden = !completa;
     if (completa) {
       var cuerpo = T.cuerpo + docs.map(function (d) { return '- ' + d; }).join('\n') + '\n' + T.cuerpoFin;
-      if (est.r.fucs === 'si') { finP.textContent = T.finFucsP; finA.textContent = T.finFucsBtn; finA.href = '../#ruta-fucs'; }
-      else { finP.textContent = T.finP; finA.textContent = T.finBtn; finA.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo); }
+      if (est.r.fucs === 'si') { finP.textContent = T.finFucsP; finA.textContent = T.finFucsBtn; finA.href = 'https://sidi.fucsalud.edu.co/axone/'; finA.target = '_blank'; finA.rel = 'noopener'; }
+      else { finA.removeAttribute('target'); finP.textContent = T.finP; finA.textContent = T.finBtn; finA.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo); }
       if (estabaCompleta === false) {
         fin.classList.remove('lc-anima'); void fin.offsetWidth; fin.classList.add('lc-anima');
         fin.scrollIntoView({ behavior: 'smooth', block: 'center' });
