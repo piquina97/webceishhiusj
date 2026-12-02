@@ -270,3 +270,10 @@ nav.menu{margin-left:auto}
 .ruta-bloque h2{font-size:24px;margin-bottom:6px}
 .ruta-bloque ol{margin-top:12px}
 @media(max-width:700px){.elige{grid-template-columns:1fr}}
+.elige-op{position:relative}
+.logo-sidi{display:block;height:auto}
+.logo-sidi.chico{position:absolute;top:18px;right:20px;width:102px}
+.ruta-cab{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.ruta-cab .logo-sidi{width:148px;flex-shrink:0}
+.elige-op.fucs{padding-right:136px}
+@media(max-width:700px){.elige-op.fucs{padding-right:24px}.logo-sidi.chico{position:static;margin-bottom:8px}.ruta-cab{flex-direction:column-reverse;align-items:flex-start}}
