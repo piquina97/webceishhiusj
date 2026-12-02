@@ -3,7 +3,7 @@
   var L = EN ? {
     meses: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     mesesC: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-    actualizado: 'Updated: ', fuente: 'Source: ', plazo: 'Timeline.', enviar: 'What to send', revisa: 'What the Committee reviews',
+    actualizado: 'Updated: ', fuente: 'Source: ', plazo: 'Timeline.', enviar: 'What to send', lista: 'Open the online checklist', revisa: 'What the Committee reviews',
     procedimiento: 'Procedure (Spanish): ', leer: 'Read (Spanish)', solicitar: 'Request', tarifas: 'Fees ', escribir: 'Write',
     cal: 'Meeting calendar ', calNota: function (n, h) { return n + ' regular meetings, on Thursdays, twice a month' + (h ? ' at ' + h : '') + '.'; },
     proxima: 'Next', acta: 'Mtg ', sinSesion: 'No meeting', a: ' to ', parcialDe: ' partial, ',
@@ -21,7 +21,7 @@
   } : {
     meses: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
     mesesC: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
-    actualizado: 'Actualizado: ', fuente: 'Fuente: ', plazo: 'Plazo.', enviar: 'Qué enviar', revisa: 'Qué revisa el Comité',
+    actualizado: 'Actualizado: ', fuente: 'Fuente: ', plazo: 'Plazo.', enviar: 'Qué enviar', lista: 'Abrir la lista de chequeo en línea', revisa: 'Qué revisa el Comité',
     procedimiento: 'Procedimiento: ', leer: 'Leer', solicitar: 'Solicitar', tarifas: 'Tarifas ', escribir: 'Escribir',
     cal: 'Calendario de sesiones ', calNota: function (n, h) { return n + ' sesiones ordinarias, los jueves, dos veces al mes' + (h ? ' a las ' + h : '') + '.'; },
     proxima: 'Próxima', acta: 'Acta ', sinSesion: 'Sin sesión', a: ' a ', parcialDe: ' parcial, ',
@@ -79,6 +79,7 @@
       return '<details' + (i === 0 ? ' open' : '') + '><summary><span>' + esc(tr(c.titulo)) + '</span></summary><div class="caso">' +
         '<p class="plazo"><b>' + L.plazo + '</b> ' + esc(tr(c.plazo)) + '</p>' +
         '<div class="caso-cols"><div><h4>' + L.enviar + '</h4>' + li(c.enviar) + '</div><div><h4>' + L.revisa + '</h4>' + li(c.revisa) + '</div></div>' +
+        (c.lista ? '<p style="margin:4px 0 12px"><a class="btn btn-azul" href="' + P + c.lista + '">' + L.lista + '</a></p>' : '') +
         (c.resultado ? '<p class="nota">' + esc(tr(c.resultado)) + '</p>' : '') +
         '<p class="nota">' + L.procedimiento + c.docs.map(function (k) { return '<a href="' + (nombres[k] && nombres[k].pagina ? B + nombres[k].pagina : P + 'documentos/') + '">' + (nombres[k] ? esc((nombres[k].codigo ? nombres[k].codigo + ' ' : '') + tr(nombres[k].nombre)) : esc(k)) + '</a>'; }).join(' · ') + '</p>' +
         '</div></details>';
