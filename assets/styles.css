@@ -255,3 +255,18 @@ nav.menu{margin-left:auto}
 .lc-pie{margin-top:16px}
 @media(max-width:640px){.lc-q{flex-direction:column;align-items:flex-start}.lc-fin{flex-direction:column;text-align:center}.lc-barra{top:0}}
 .lc-cta{display:block;margin-top:32px;max-width:620px;border-left:4px solid var(--oro)}
+
+/* elegir ruta */
+.quien{font-size:28px;margin-bottom:16px}
+.elige{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:40px}
+.elige-op{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:24px;transition:border-color .2s,transform .2s}
+.elige-op:hover{border-color:var(--azul);transform:translateY(-2px)}
+.elige-op h3{font-size:22px;color:var(--azul);margin:8px 0 6px}
+.elige-op p{font-size:15px;color:var(--gris)}
+.elige-op.fucs{border:2px solid var(--azul)}
+.sello-ruta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--oro);color:var(--texto);border-radius:999px;padding:3px 10px}
+.ruta-bloque{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:28px;margin-bottom:20px;scroll-margin-top:96px}
+.ruta-bloque.fucs{border-left:5px solid var(--oro)}
+.ruta-bloque h2{font-size:24px;margin-bottom:6px}
+.ruta-bloque ol{margin-top:12px}
+@media(max-width:700px){.elige{grid-template-columns:1fr}}

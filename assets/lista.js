@@ -19,6 +19,8 @@
     finT: 'I think you have everything.',
     finP: 'Send us your submission and we will take it from here. You do not need to send this checklist: it is only for you.',
     finBtn: 'Write to the Committee',
+    finFucsP: 'Upload it to SIDI. When it reaches the status Listo para aval it comes to us: no-risk studies are answered by letter, and for minimal or greater risk the secretariat will give you a meeting date. You do not need to send this checklist.',
+    finFucsBtn: 'See the FUCS route',
     asunto: 'New study submission',
     cuerpo: 'Dear Chair of the Committee,\n\nPlease find attached the submission of the study: [title]\n\nAttached documents:\n',
     cuerpoFin: '\nPrincipal investigator: [name]\n',
@@ -34,6 +36,8 @@
     finT: 'Creo que tiene todo.',
     finP: 'Envíenos su sometimiento y nosotros seguimos desde aquí. No necesita enviarnos esta lista: es solo para usted.',
     finBtn: 'Escribir al Comité',
+    finFucsP: 'Cárguelo en SIDI. Cuando quede en Listo para aval nos llega: los estudios sin riesgo se responden por carta y, si es de riesgo mínimo o mayor, la secretaría le dará fecha de sesión. No necesita enviarnos esta lista.',
+    finFucsBtn: 'Ver la ruta FUCS',
     asunto: 'Sometimiento de estudio nuevo',
     cuerpo: 'Señor Presidente del Comité:\n\nEnvío el sometimiento del estudio: [título]\n\nDocumentos adjuntos:\n',
     cuerpoFin: '\nInvestigador principal: [nombre]\n',
@@ -43,11 +47,13 @@
 
   /* Preguntas que deciden qué aplica. */
   var PREG = EN ? [
+    ['fucs', 'Is it a Universidad FUCS project registered in SIDI?'],
     ['med', 'Does it evaluate a drug or device under investigation?'],
     ['ci', 'Will participants (or their representatives) sign an informed consent?'],
     ['men', 'Does it include children or adolescents?'],
     ['mat', 'Will participants receive material (diaries, brochures, cards)?']
   ] : [
+    ['fucs', '¿Es un proyecto de la Universidad FUCS que se registra en SIDI?'],
     ['med', '¿Evalúa un medicamento o dispositivo en investigación?'],
     ['ci', '¿Los participantes (o sus representantes) firmarán consentimiento informado?'],
     ['men', '¿Incluye niños, niñas o adolescentes?'],
@@ -210,7 +216,7 @@
     '<p class="nota lc-pie">' + T.nota + '</p>';
   raiz.innerHTML = h;
 
-  var fin = raiz.querySelector('.lc-fin'), finA = fin.querySelector('a');
+  var fin = raiz.querySelector('.lc-fin'), finA = fin.querySelector('a'), finP = fin.querySelector('p');
   var estabaCompleta = null;
 
   function pintar() {
@@ -242,7 +248,8 @@
     fin.hidden = !completa;
     if (completa) {
       var cuerpo = T.cuerpo + docs.map(function (d) { return '- ' + d; }).join('\n') + '\n' + T.cuerpoFin;
-      finA.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo);
+      if (est.r.fucs === 'si') { finP.textContent = T.finFucsP; finA.textContent = T.finFucsBtn; finA.href = '../#ruta-fucs'; }
+      else { finP.textContent = T.finP; finA.textContent = T.finBtn; finA.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo); }
       if (estabaCompleta === false) {
         fin.classList.remove('lc-anima'); void fin.offsetWidth; fin.classList.add('lc-anima');
         fin.scrollIntoView({ behavior: 'smooth', block: 'center' });
