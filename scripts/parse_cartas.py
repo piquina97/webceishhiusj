@@ -10,7 +10,7 @@ import csv, hashlib, re, sys, pathlib, unicodedata
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CSV = RAIZ / 'data' / 'tramites.csv'
-CAMPOS = ['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen', 'estudio']
+CAMPOS = ['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen', 'estudio', 'clave_codigo', 'clave_titulo']
 MESES = {m: i for i, m in enumerate(['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
                                      'septiembre', 'octubre', 'noviembre', 'diciembre'], 1)}
 FECHA = r'(\d{1,2})\s+de\s+([a-záéíóú]+)\s+del?\s+(\d{4})'
@@ -21,16 +21,48 @@ def iso(d, m, a):
     return f'{int(a):04d}-{m:02d}-{int(d):02d}' if m else ''
 
 
-def clave_estudio(ref):
-    """Clave anónima del estudio (hash corto) para seguir su historia sin publicar título ni código.
-    Se toma de las primeras ocho palabras del título, sin el prefijo "PROTOCOLO <código>", porque las
-    cartas no siempre repiten el código o el número SIDI."""
-    r = unicodedata.normalize('NFKD', ref.upper()).encode('ascii', 'ignore').decode()
-    r = re.sub(r'^PROTOCOLO\s+[A-Z0-9-]+\s*:?\s*', '', r)
-    r = re.sub(r'^(?:REGISTRO|ESTUDIO)\s*:\s*', '', r)
-    palabras = re.findall(r'[A-Z0-9]+', r)
-    base = ' '.join(palabras[:8])
-    return hashlib.sha1(base.encode()).hexdigest()[:10] if base else ''
+def _norm(t):
+    return unicodedata.normalize('NFKD', t.upper()).encode('ascii', 'ignore').decode()
+
+
+def claves_estudio(ref):
+    """Dos claves anónimas (hash corto) del estudio: una por código (protocolo, SIDI o ID) y otra por título.
+    Las cartas del mismo estudio a veces traen el código y a veces no; `unir_estudios` las junta."""
+    r = _norm(ref)
+    codigos = re.findall(r'(?:SIDI|\bID)\s*(?:NO\.?)?\s*:?\s*(\d{4,6})', r)
+    codigos += re.findall(r'CODIGO(?: DEL (?:PROTOCOLO|ESTUDIO))?\s*:?\s*([A-Z0-9][A-Z0-9-]{3,20})', r)
+    codigos += re.findall(r'PROTOCOLO\s*:?\s*([A-Z]*\d[A-Z0-9-]{3,20})', r)
+    m = re.match(r'\(?([A-Z0-9]+(?:-[A-Z0-9]+)*)\)?\s', r)
+    if m and re.search(r'\d', m.group(1)) and re.search(r'[A-Z]|-', m.group(1)) and len(m.group(1)) >= 5:
+        codigos.append(m.group(1))
+    codigos = [c.replace('-', '') for c in codigos if not re.fullmatch(r'(19|20)\d\d', c)]
+    t = r.split('TITULO', 1)[1] if 'TITULO' in r else r
+    t = re.sub(r'^\W*', '', t)
+    t = re.sub(r'^PROTOCOLO\s+[A-Z0-9-]+\s*:?\s*', '', t)
+    t = re.sub(r'^\(?[A-Z]*\d[A-Z0-9-]*\)?[\s,:]+', '', t)
+    t = re.split(r'\b(?:CODIGO|PATROCINADOR)\b', t)[0]
+    palabras = re.findall(r'[A-Z0-9]+', t)
+    h = lambda s: hashlib.sha1(s.encode()).hexdigest()[:10]
+    return (h(codigos[0]) if codigos else ''), (h(' '.join(palabras[:8])) if len(palabras) >= 4 else '')
+
+
+def unir_estudios(filas):
+    """Asigna `estudio` uniendo las cartas que comparten código o título (union-find sobre las claves)."""
+    padre = {}
+
+    def raiz(x):
+        while padre.setdefault(x, x) != x:
+            padre[x] = padre[padre[x]]
+            x = padre[x]
+        return x
+    for f in filas:
+        ks = [('c' + f['clave_codigo']) if f.get('clave_codigo') else '', ('t' + f['clave_titulo']) if f.get('clave_titulo') else '']
+        ks = [k for k in ks if k]
+        for k in ks[1:]:
+            padre[raiz(ks[0])] = raiz(k)
+    for f in filas:
+        k = ('c' + f['clave_codigo']) if f.get('clave_codigo') else (('t' + f['clave_titulo']) if f.get('clave_titulo') else '')
+        f['estudio'] = raiz(k)[1:] if k else ''
 
 
 def tipo_de(ref):
@@ -99,7 +131,7 @@ def extraer(texto):
             continue
         salida.append({'carta': num, 'fecha_carta': fecha_carta, 'via': via, 'tipo': tipo,
                        'decision': dec, 'fecha_acta': iso(*a) if a else '',
-                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen, 'estudio': clave_estudio(ref)})
+                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen, 'clave_codigo': claves_estudio(ref)[0], 'clave_titulo': claves_estudio(ref)[1]})
     return salida
 
 
@@ -113,6 +145,7 @@ def main(rutas):
                 vistas.add(t['carta'])
                 nuevas.append(t)
     filas += nuevas
+    unir_estudios(filas)
     filas.sort(key=lambda f: (f['fecha_carta'], f['carta']))
     with open(CSV, 'w', newline='', encoding='utf-8') as fh:
         w = csv.DictWriter(fh, fieldnames=CAMPOS)
