@@ -268,41 +268,48 @@
     "fecha": "2026",
     "fuente": "MinSalud",
     "titulo": "Proyecto de resolución que actualizaría la Resolución 8430 de 1993",
-    "texto": "El Ministerio sometió a consulta pública, en dos rondas durante 2026, una nueva norma sobre investigación en salud. El Comité sigue el proceso y ajustará sus procedimientos cuando se expida."
+    "texto": "El Ministerio sometió a consulta pública, en dos rondas durante 2026, una nueva norma sobre investigación en salud. El Comité sigue el proceso y ajustará sus procedimientos cuando se expida.",
+    "enlace": "https://www.minsalud.gov.co/normativa/proyactadm/forms/proyectos.aspx"
    },
    {
     "fecha": "2025",
     "fuente": "ICH",
     "titulo": "Guía E6(R3) de Buenas Prácticas Clínicas",
-    "texto": "El Comité adoptó la revisión R3 como guía vigente en sus procedimientos de 2026."
+    "texto": "El Comité adoptó la revisión R3 como guía vigente en sus procedimientos de 2026.",
+    "enlace": "https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf"
    },
    {
     "fecha": "2024",
     "fuente": "AMM",
     "titulo": "Declaración de Helsinki, revisión de Finlandia",
-    "texto": "Marco ético citado en todas las aprobaciones del Comité."
+    "texto": "Marco ético citado en todas las aprobaciones del Comité.",
+    "enlace": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/"
    }
   ],
   "comite": [
    {
     "fecha": "Nov 2026",
     "titulo": "Estatutos versión 6",
-    "texto": "El Comité aprobó la nueva versión de sus estatutos (SDM-OT-1), armonizada con la normativa vigente."
+    "texto": "El Comité aprobó la nueva versión de sus estatutos (SDM-OT-1), armonizada con la normativa vigente.",
+    "enlace": "documentos/estatutos.html"
    },
    {
     "fecha": "Sep 2026",
     "titulo": "Paquete de procedimientos 2026",
-    "texto": "El Comité aprobó trece procedimientos que reemplazan la guía operativa única: recepción, revisión, consentimiento, enmiendas, desviaciones, seguimiento y sanciones, entre otros."
+    "texto": "El Comité aprobó trece procedimientos que reemplazan la guía operativa única: recepción, revisión, consentimiento, enmiendas, desviaciones, seguimiento y sanciones, entre otros.",
+    "enlace": "documentos/"
    },
    {
     "fecha": "Jul 2026",
     "titulo": "Nuevo procedimiento de eventos adversos serios",
-    "texto": "SDM-PR-8 define el tamizaje de SUSAR, los plazos de reporte y el seguimiento de cada caso hasta su desenlace."
+    "texto": "SDM-PR-8 define el tamizaje de SUSAR, los plazos de reporte y el seguimiento de cada caso hasta su desenlace.",
+    "enlace": "documentos/eventos-adversos.html"
    },
    {
     "fecha": "Ene 2026",
     "titulo": "Nueva composición del Comité",
-    "texto": "Diez miembros con perfiles clínico, metodológico, bioético, jurídico, farmacológico y de la comunidad, y dos sesiones ordinarias al mes."
+    "texto": "Diez miembros con perfiles clínico, metodológico, bioético, jurídico, farmacológico y de la comunidad, y dos sesiones ordinarias al mes.",
+    "enlace": "comite/"
    }
   ],
   "academia": [
