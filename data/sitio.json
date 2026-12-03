@@ -314,11 +314,25 @@
   ],
   "academia": [
    {
+    "fecha": "Sep 2026",
+    "fuente": "OPS",
+    "titulo": "Curso virtual gratuito: fiscalización regulatoria de los ensayos clínicos",
+    "texto": "Ocho módulos y unas 32 horas de autoaprendizaje sobre buenas prácticas clínicas, gestión de riesgos, seguridad y supervisión ética, con certificado de la OPS. Dirigido también a miembros de comités de ética.",
+    "enlace": "https://www.paho.org/es/noticias/16-9-2026-ops-lanza-curso-virtual-sobre-fiscalizacion-regulatoria-ensayos-clinicos"
+   },
+   {
     "fecha": "Oct 2026",
-    "fuente": "Fundación Santa Fe de Bogotá",
-    "titulo": "XIII Simposio Internacional de Humanismo y Bioética",
-    "texto": "Invitación recibida por el Comité y compartida con sus miembros como parte de la formación continua (CI-PC-44).",
-    "enlace": "https://fundacionsantafedebogota.com/eventos-y-recursos"
+    "fuente": "Universidad de Uppsala",
+    "titulo": "Recomendaciones sobre el asentimiento de niños gravemente enfermos",
+    "texto": "Documento del Centro de Ética de la Investigación y Bioética dirigido a comités, investigadores y clínicos que investigan con niños con cáncer.",
+    "enlace": "https://doi.org/10.5281/zenodo.23534941"
+   },
+   {
+    "fecha": "2025",
+    "fuente": "OPS",
+    "titulo": "Preguntas para guiar el análisis ético de la investigación con seres humanos",
+    "texto": "Guía de la OPS que ordena las preguntas que se hace un comité al evaluar un protocolo. Disponible junto con otras publicaciones del Programa Regional de Bioética.",
+    "enlace": "https://www.paho.org/es/bioetica/publicaciones"
    },
    {
     "fecha": "Oct 2026",
