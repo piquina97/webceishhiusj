@@ -277,3 +277,10 @@ nav.menu{margin-left:auto}
 .ruta-cab .logo-sidi{width:148px;flex-shrink:0}
 .elige-op.fucs{padding-right:136px}
 @media(max-width:700px){.elige-op.fucs{padding-right:24px}.logo-sidi.chico{position:static;margin-bottom:8px}.ruta-cab{flex-direction:column-reverse;align-items:flex-start}}
+
+/* tres rutas */
+.elige{grid-template-columns:repeat(3,1fr)}
+.elige-op.fucs{padding-right:24px}
+.logo-sidi.chico{position:static;margin-bottom:10px}
+@media(max-width:900px){.elige{grid-template-columns:1fr}}
+.lc-ruta{flex-direction:column;align-items:flex-start}.lc-ruta .lc-sn{flex-wrap:wrap}

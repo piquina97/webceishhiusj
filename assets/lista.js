@@ -7,7 +7,9 @@
   var EN = (document.documentElement.lang || 'es').slice(0, 2) === 'en';
   var correo = raiz.getAttribute('data-correo') || '';
   var sello = raiz.getAttribute('data-sello') || '';
-  var CLAVE = 'lista-fo27-v1';
+  var CLAVE = 'lista-fo27-v2';
+  var inv = raiz.getAttribute('data-inv') || '';
+  var hosp = raiz.getAttribute('data-hosp') || '';
 
   var T = EN ? {
     preguntas: 'First, tell us about your study',
@@ -21,6 +23,11 @@
     finBtn: 'Write to the Committee',
     finFucsP: 'Upload it to SIDI. When it reaches the status Listo para aval it comes to us: no-risk studies are answered by letter, and for minimal or greater risk the secretariat will give you a meeting date. You do not need to send this checklist.',
     finFucsBtn: 'Go to SIDI',
+    finFucsInf: ' At the Children\'s Hospital, after the Faculty approval, request the approval of the Hospital Research Committee; they will inform us.',
+    finAcaP: 'Send it first to the Research Committee of the hospital. Once they approve it, they forward it to us: you do not need to send it to us yourself, nor this checklist.',
+    finAcaBtn: 'Write to Research',
+    rutaQ: 'How does your study come in?',
+    rutas: [['fucs', 'Universidad FUCS (SIDI)'], ['aca', 'Academic, another university or the Hospital'], ['ind', 'Industry or external request']],
     asunto: 'New study submission',
     cuerpo: 'Dear Chair of the Committee,\n\nPlease find attached the submission of the study: [title]\n\nAttached documents:\n',
     cuerpoFin: '\nPrincipal investigator: [name]\n',
@@ -38,6 +45,11 @@
     finBtn: 'Escribir al Comité',
     finFucsP: 'Cárguelo en SIDI. Cuando quede en Listo para aval nos llega: los estudios sin riesgo se responden por carta y, si es de riesgo mínimo o mayor, la secretaría le dará fecha de sesión. No necesita enviarnos esta lista.',
     finFucsBtn: 'Entrar a SIDI',
+    finFucsInf: ' En el Hospital Infantil, después del aval de la Facultad pida el aval del Comité de Investigaciones del Hospital; ellos nos informan.',
+    finAcaP: 'Envíelo primero al Comité de Investigaciones del hospital. Cuando lo apruebe, ellos nos lo remiten: usted no tiene que enviárnoslo, ni esta lista.',
+    finAcaBtn: 'Escribir a Investigaciones',
+    rutaQ: '¿Por dónde entra su estudio?',
+    rutas: [['fucs', 'Universidad FUCS (SIDI)'], ['aca', 'Académico, de otra universidad o del Hospital'], ['ind', 'Industria o solicitud externa']],
     asunto: 'Sometimiento de estudio nuevo',
     cuerpo: 'Señor Presidente del Comité:\n\nEnvío el sometimiento del estudio: [título]\n\nDocumentos adjuntos:\n',
     cuerpoFin: '\nInvestigador principal: [nombre]\n',
@@ -47,13 +59,11 @@
 
   /* Preguntas que deciden qué aplica. */
   var PREG = EN ? [
-    ['fucs', 'Is it a Universidad FUCS project registered in SIDI?'],
     ['med', 'Does it evaluate a drug or device under investigation?'],
     ['ci', 'Will participants (or their representatives) sign an informed consent?'],
     ['men', 'Does it include children or adolescents?'],
     ['mat', 'Will participants receive material (diaries, brochures, cards)?']
   ] : [
-    ['fucs', '¿Es un proyecto de la Universidad FUCS que se registra en SIDI?'],
     ['med', '¿Evalúa un medicamento o dispositivo en investigación?'],
     ['ci', '¿Los participantes (o sus representantes) firmarán consentimiento informado?'],
     ['men', '¿Incluye niños, niñas o adolescentes?'],
@@ -197,6 +207,8 @@
   }
 
   var h = '<div class="lc-preg"><h2>' + T.preguntas + '</h2><p class="nota">' + T.pregSub + '</p>';
+  h += '<div class="lc-q lc-ruta" data-q="ruta"><span>' + esc(T.rutaQ) + '</span><span class="lc-sn">' +
+    T.rutas.map(function (o) { return '<button type="button" data-v="' + o[0] + '">' + esc(o[1]) + '</button>'; }).join('') + '</span></div>';
   PREG.forEach(function (p) {
     h += '<div class="lc-q" data-q="' + p[0] + '"><span>' + esc(p[1]) + '</span><span class="lc-sn">' +
       '<button type="button" data-v="si">' + T.si + '</button><button type="button" data-v="no">' + T.no + '</button></span></div>';
@@ -248,7 +260,8 @@
     fin.hidden = !completa;
     if (completa) {
       var cuerpo = T.cuerpo + docs.map(function (d) { return '- ' + d; }).join('\n') + '\n' + T.cuerpoFin;
-      if (est.r.fucs === 'si') { finP.textContent = T.finFucsP; finA.textContent = T.finFucsBtn; finA.href = 'https://sidi.fucsalud.edu.co/axone/'; finA.target = '_blank'; finA.rel = 'noopener'; }
+      if (est.r.ruta === 'fucs') { finP.textContent = hosp === 'hiusj' ? T.finFucsP.replace(/ (No necesita|You do not need)/, T.finFucsInf + ' $1') : T.finFucsP; finA.textContent = T.finFucsBtn; finA.href = 'https://sidi.fucsalud.edu.co/axone/'; finA.target = '_blank'; finA.rel = 'noopener'; }
+      else if (est.r.ruta === 'aca') { finA.removeAttribute('target'); finP.textContent = T.finAcaP; finA.textContent = T.finAcaBtn; finA.href = 'mailto:' + inv + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo); }
       else { finA.removeAttribute('target'); finP.textContent = T.finP; finA.textContent = T.finBtn; finA.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(T.asunto) + '&body=' + encodeURIComponent(cuerpo); }
       if (estabaCompleta === false) {
         fin.classList.remove('lc-anima'); void fin.offsetWidth; fin.classList.add('lc-anima');
