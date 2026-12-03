@@ -120,11 +120,11 @@
       ['pe', 'Names the study, the site and the investigators'],
       ['pa', 'Includes the cover page, annexes and endorsements'],
       ['px', 'Exclusions described, without excluding professional liability']]},
-    { t: 'CVs', d: 'For every member of the team. If a GCP certificate is missing, INVIMA offers a free online course at aulavirtual.invima.gov.co.', i: [
+    { t: 'CVs', d: 'For every member of the team. If a GCP certificate is missing, get it free with the INVIMA online course (aulavirtual.invima.gov.co); the Committee accepts it as supporting evidence in the CV.', i: [
       ['h1', 'Degrees (diplomas and graduation certificates)'],
       ['h2', 'Degree verification (e.g. RETHUS)'],
       ['h3', 'Professional license, according to the profession'],
-      ['h4', 'Good Clinical Practice certificate (valid three years)'],
+      ['h4', 'Good Clinical Practice certificate (valid three years); the free INVIMA course certificate is accepted'],
       ['h5', 'Type of employment with the research site'],
       ['h6', 'Role in the study'],
       ['h7', 'Legible ID document'],
@@ -179,11 +179,11 @@
       ['pe', 'Incluye el estudio, el centro y los investigadores'],
       ['pa', 'Trae carátula, anexos y endosos'],
       ['px', 'Exclusiones descritas, sin excluir la responsabilidad civil profesional']]},
-    { t: 'Hojas de vida', d: 'De cada miembro del equipo. Si falta el certificado de buenas prácticas clínicas, el INVIMA ofrece un curso virtual gratuito en aulavirtual.invima.gov.co.', i: [
+    { t: 'Hojas de vida', d: 'De cada miembro del equipo. Si falta el certificado de buenas prácticas clínicas, obténgalo gratis con el curso virtual del INVIMA (aulavirtual.invima.gov.co); el Comité lo acepta como soporte en la hoja de vida.', i: [
       ['h1', 'Títulos profesionales (diplomas y actas de grado)'],
       ['h2', 'Verificación de títulos (por ejemplo, RETHUS)'],
       ['h3', 'Tarjeta profesional según la profesión'],
-      ['h4', 'Certificado de buenas prácticas clínicas vigente (tres años)'],
+      ['h4', 'Certificado de buenas prácticas clínicas vigente (tres años); sirve el del curso gratuito del INVIMA'],
       ['h5', 'Tipo de vinculación con el centro de investigación'],
       ['h6', 'Funciones en el estudio'],
       ['h7', 'Documento de identidad legible'],
