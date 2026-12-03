@@ -315,15 +315,17 @@
   "academia": [
    {
     "fecha": "Oct 2026",
-    "fuente": "Simposio",
+    "fuente": "Fundación Santa Fe de Bogotá",
     "titulo": "XIII Simposio Internacional de Humanismo y Bioética",
-    "texto": "Invitación recibida por el Comité y compartida con sus miembros como parte de la formación continua (CI-PC-44)."
+    "texto": "Invitación recibida por el Comité y compartida con sus miembros como parte de la formación continua (CI-PC-44).",
+    "enlace": "https://fundacionsantafedebogota.com/eventos-y-recursos"
    },
    {
     "fecha": "Oct 2026",
     "fuente": "Universidad FUCS",
     "titulo": "Especialización en Bioética",
-    "texto": "La Facultad de Ciencias Sociales y de Educación presentó el programa al Comité en la sesión del 7 de octubre."
+    "texto": "La Facultad de Ciencias Sociales y de Educación presentó el programa al Comité en la sesión del 7 de octubre.",
+    "enlace": "https://www.fucsalud.edu.co/posgrado/bioetica"
    }
   ]
  },
