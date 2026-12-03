@@ -120,7 +120,7 @@
       ['pe', 'Names the study, the site and the investigators'],
       ['pa', 'Includes the cover page, annexes and endorsements'],
       ['px', 'Exclusions described, without excluding professional liability']]},
-    { t: 'CVs', d: 'For every member of the team.', i: [
+    { t: 'CVs', d: 'For every member of the team. If a GCP certificate is missing, INVIMA offers a free online course at aulavirtual.invima.gov.co.', i: [
       ['h1', 'Degrees (diplomas and graduation certificates)'],
       ['h2', 'Degree verification (e.g. RETHUS)'],
       ['h3', 'Professional license, according to the profession'],
@@ -179,7 +179,7 @@
       ['pe', 'Incluye el estudio, el centro y los investigadores'],
       ['pa', 'Trae carátula, anexos y endosos'],
       ['px', 'Exclusiones descritas, sin excluir la responsabilidad civil profesional']]},
-    { t: 'Hojas de vida', d: 'De cada miembro del equipo.', i: [
+    { t: 'Hojas de vida', d: 'De cada miembro del equipo. Si falta el certificado de buenas prácticas clínicas, el INVIMA ofrece un curso virtual gratuito en aulavirtual.invima.gov.co.', i: [
       ['h1', 'Títulos profesionales (diplomas y actas de grado)'],
       ['h2', 'Verificación de títulos (por ejemplo, RETHUS)'],
       ['h3', 'Tarjeta profesional según la profesión'],
