@@ -284,3 +284,54 @@ nav.menu{margin-left:auto}
 .logo-sidi.chico{position:static;margin-bottom:10px}
 @media(max-width:900px){.elige{grid-template-columns:1fr}}
 .lc-ruta{flex-direction:column;align-items:flex-start}.lc-ruta .lc-sn{flex-wrap:wrap}
+/* educación continua */
+.edu{max-width:820px}
+.edu .lead{font-size:19px;line-height:1.55;margin:4px 0 28px}
+.edu h2{font-size:26px;margin:36px 0 10px}
+.edu p{margin:0 0 12px}
+.edu ul{margin:0 0 12px;padding-left:20px}
+.edu li{margin-bottom:6px}
+.edu .fuentes{font-size:14px;color:var(--gris);border-top:1px solid var(--linea);margin-top:36px;padding-top:16px}
+.edu .fuentes li{margin-bottom:4px}
+.edu .aviso{font-size:14px;color:var(--gris);font-style:italic}
+.info{background:var(--azul);color:#fff;border-radius:14px;padding:28px;margin:8px 0 32px}
+.info h3{color:#fff;font-size:22px;margin-bottom:4px}
+.info .sub{color:var(--oro);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+.info .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.info .t{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:16px}
+.info .t b{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.1;color:var(--oro)}
+.info .t span{display:block;font-weight:700;margin:6px 0 4px}
+.info .t p{font-size:14px;opacity:.88;margin:0}
+.info .pie{font-size:12px;opacity:.7;margin-top:14px}
+.edades{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:4px 0 6px}
+.edades .e{padding:16px 14px;border-top:6px solid var(--oro);background:rgba(255,255,255,.06)}
+.edades .e:nth-child(2){border-top-color:#F7DE8E}.edades .e:nth-child(3){border-top-color:#fff}
+.edades .e b{font-family:'Source Serif 4',Georgia,serif;font-size:26px;color:#fff;display:block}
+.edades .e span{display:block;color:var(--oro);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:4px 0}
+.edades .e p{font-size:14px;opacity:.9;margin:0}
+.claves{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.claves div{border-left:3px solid var(--oro);padding:4px 0 4px 12px;font-size:14px}
+@media(max-width:640px){.edades{grid-template-columns:1fr}.info{padding:20px}}
+.guia{border:1px solid var(--linea);border-radius:14px;padding:24px;margin:28px 0;background:#fff}
+.guia h3{font-size:22px;margin-bottom:4px}
+.guia .sub{color:var(--gris);font-size:14px;margin-bottom:16px}
+.guia ol{list-style:none;counter-reset:g;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.guia ol li{counter-increment:g;position:relative;padding:14px 14px 14px 56px;background:var(--fondo2);border-radius:10px;font-size:15px;line-height:1.45;margin:0}
+.guia ol li::before{content:counter(g);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.guia ol li b{display:block;margin-bottom:2px}
+.guia .col3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.guia .col3>div{background:var(--fondo2);border-radius:10px;padding:16px;border-top:5px solid var(--azul)}
+.guia .col3 b{font-family:'Source Serif 4',Georgia,serif;font-size:22px;display:block;margin-bottom:6px;color:var(--azul)}
+.guia .col3 ul{margin:0;padding-left:18px;font-size:14.5px}
+.guia .siempre{margin-top:12px;padding:12px 16px;border-left:4px solid var(--oro);background:var(--fondo2);font-size:14.5px;border-radius:0 8px 8px 0}
+.autoria{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--gris);background:var(--fondo2);border-radius:8px;padding:10px 14px;margin:0 0 24px}
+.propon{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border:1px dashed var(--linea2);border-radius:12px;padding:18px 22px;margin-top:32px}
+.propon p{margin:0;max-width:520px}
+.edu-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:8px}
+.edu-lista a{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--linea);border-radius:12px;padding:20px;border-top:5px solid var(--oro)}
+.edu-lista a:hover{border-color:var(--azul)}
+.edu-lista span{font-size:13px;color:var(--gris)}
+.edu-lista h3{color:var(--azul);margin:6px 0}
+.edu-lista p{font-size:15px;color:var(--gris)}
+.edu-nov{margin-bottom:48px}
+.tabla-scroll{overflow-x:auto}#formacion .tabla td:first-child{white-space:nowrap;font-weight:600}@media(max-width:640px){#formacion .tabla thead{display:none}#formacion .tabla tr{display:grid;padding:10px 0}#formacion .tabla td{border:0;padding:2px 0}}
