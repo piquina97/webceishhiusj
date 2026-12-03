@@ -114,6 +114,19 @@
       }).join('') : '<span class="nota">' + L.sinSesion + '</span>') + '</div></div>';
     }
     $('cal').innerHTML = html;
+
+    // franja de inicio en vivo: indicadores del último año y próxima sesión
+    if (document.getElementById('franja')) {
+      if (proxima) { var pp = proxima.split('-'); $('f-prox').textContent = +pp[2] + ' ' + MESES_C[+pp[1] - 1]; }
+      else { $('f-prox').textContent = EN ? 'Calendar' : 'Calendario'; $('f-prox-t').textContent = EN ? 'Meeting dates' : 'Fechas de las sesiones'; }
+      j('data/indicadores.json').then(function (ind) {
+        var u = ind.serie.reduce(function (a, b) { return b.anio > a.anio ? b : a; });
+        if (u.med_total != null) { $('f-med').textContent = u.med_total + L.dias; $('f-med-t').textContent = (EN ? 'Median response time in ' : 'Tiempo mediano de respuesta en ') + u.anio + (EN ? ', from submission to letter' : ', de la radicación a la carta'); }
+        $('f-tram').textContent = u.tramites;
+        $('f-tram-t').textContent = (EN ? 'Items answered in ' : 'Trámites respondidos en ') + u.anio + (u.mes_corte ? (EN ? ', through ' : ', hasta ') + MESES_C[+u.mes_corte - 1] : '');
+        if (u.pct_meta != null) { $('f-meta').textContent = u.pct_meta + ' %'; $('f-meta-t').textContent = (EN ? 'Answered within ' : 'Respondidos en ') + ind.meta_dias + (EN ? ' days or less' : ' días o menos'); }
+      }).catch(function () {});
+    }
     $('avisos').innerHTML = cal.avisos.map(function (a) { return '<div><strong>' + esc(tr(a.titulo)) + '</strong><br>' + esc(tr(a.texto)) + '</div>'; }).join('');
     if (!cal.avisos.length) $('avisos').hidden = true;
 
