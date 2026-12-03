@@ -135,7 +135,7 @@
     function items(lista, conFuente) {
       return lista.map(function (n) {
         return '<div class="item"><div class="meta">' + esc(tr(n.fecha)) + (conFuente && n.fuente ? ' · ' + esc(tr(n.fuente)) : '') + '</div><div class="cuerpo"><h3>' +
-          (n.enlace ? (/^https?:/.test(n.enlace) ? '<a href="' + esc(n.enlace) + '" target="_blank" rel="noopener">' : '<a href="' + P + esc(n.enlace) + '">') + esc(tr(n.titulo)) + '</a>' : esc(tr(n.titulo))) + '</h3><p>' + esc(tr(n.texto)) + '</p></div></div>';
+          (n.enlace ? (/^https?:/.test(n.enlace) ? '<a href="' + esc(n.enlace) + '" target="_blank" rel="noopener">' : '<a href="' + ((EN && /^documentos\/.+\.html$/.test(n.enlace)) ? B : P) + esc(n.enlace) + '">') + esc(tr(n.titulo)) + '</a>' : esc(tr(n.titulo))) + '</h3><p>' + esc(tr(n.texto)) + '</p></div></div>';
       }).join('');
     }
     $('nov-normativa').innerHTML = items(s.novedades.normativa.slice(0, 5), true);
