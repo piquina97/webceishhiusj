@@ -90,7 +90,7 @@ PLANTILLA = '''<!DOCTYPE html>
 </head>
 <body class="doc">
 <header class="top"><div class="contenedor">
- <a class="marca" href="../index.html"><img src="../assets/escudo-hiusj.png" alt="Hospital Infantil Universitario de San José"><span class="sep"></span><span><b>CEISH</b><small>HIUSJ</small></span></a>
+ <a class="marca" href="../index.html"><span><b>CEISH</b><small>HIUSJ</small></span></a>
  <nav class="menu doc-menu"><a href="../index.html#procedimientos">Guía de trámites</a><a href="../index.html#sometimiento">Sometimiento</a><a href="../index.html#escribanos">Contacto</a></nav>
 </div></header>
 <main class="contenedor documento">
