@@ -1,0 +1,223 @@
+{
+ "fecha": "2026-12-14 10:38 UTC",
+ "resumen": {
+  "ok": 14,
+  "excepcion": 48
+ },
+ "enlaces": {
+  "https://aulavirtual.invima.gov.co/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://aulavirtual.invima.gov.co/imoodle/"
+  },
+  "https://consultorsalud.com/wp-content/uploads/2026/07/Proyecto-de-Resolucion-Investigacion-en-Salud-para-Publicar-segunda-consulta.pdf": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://consultorsalud.com/wp-content/uploads/2026/07/Proyecto-de-Resolucion-Investigacion-en-Salud-para-Publicar-segunda-consulta.pdf"
+  },
+  "https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf"
+  },
+  "https://doi.org/10.5281/zenodo.23534941": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://zenodo.org/records/23534941"
+  },
+  "https://fonts.googleapis.com": {
+   "estado": "excepcion"
+  },
+  "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap": {
+   "estado": "excepcion"
+  },
+  "https://fonts.gstatic.com": {
+   "estado": "excepcion"
+  },
+  "https://ohrp.cit.nih.gov/search/search.aspx": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://ohrp.cit.nih.gov/search/search.aspx?styp=bsc"
+  },
+  "https://piquina97.github.io/webceishhiusj/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/calendario/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/comite/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/contacto/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/consentimiento-informado.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/desviaciones.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/enmiendas.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/estatutos.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/eventos-adversos.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/hojas-de-vida.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/manual-investigador.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/poliza.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/recepcion-documentos.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/respuesta-tramites.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/revision-metodologica-etica.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/sancion-suspension.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/seguimiento-cierre.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/documentos/seguimiento-tramites.html": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/educacion/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/educacion/asentimiento/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/calendario/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/comite/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/contacto/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/documentos/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/educacion/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/gestion/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/novedades/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/participantes/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/someter/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/someter/lista/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/tarifas/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/en/tramites/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/gestion/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/novedades/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/participantes/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/someter/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/someter/lista/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/tarifas/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/tramites/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhsj/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhsj/en/": {
+   "estado": "excepcion"
+  },
+  "https://redcap.fucsalud.edu.co/redcap/": {
+   "estado": "excepcion"
+  },
+  "https://renata.zoom.us/j/85437451015": {
+   "estado": "excepcion"
+  },
+  "https://sidi.fucsalud.edu.co/axone/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://sidi.fucsalud.edu.co/axone/"
+  },
+  "https://www.fucsalud.edu.co/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.fucsalud.edu.co/"
+  },
+  "https://www.fucsalud.edu.co/posgrado/bioetica": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.fucsalud.edu.co/posgrado/bioetica"
+  },
+  "https://www.hospitalinfantildesanjose.org.co/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.hospitalinfantildesanjose.org.co/"
+  },
+  "https://www.minsalud.gov.co/Normativa/anexosproyectos/Memoria%20Justificativa%20Resol%20Investigacion%20en%20Salud%20060226%201_20260727185816.pdf": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.minsalud.gov.co/Normativa/anexosproyectos/Memoria%20Justificativa%20Resol%20Investigacion%20en%20Salud%20060226%201_20260727185816.pdf"
+  },
+  "https://www.paho.org/es/bioetica/publicaciones": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.paho.org/es/bioetica/publicaciones"
+  },
+  "https://www.paho.org/es/noticias/16-9-2026-ops-lanza-curso-virtual-sobre-fiscalizacion-regulatoria-ensayos-clinicos": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.paho.org/es/noticias/16-9-2026-ops-lanza-curso-virtual-sobre-fiscalizacion-regulatoria-ensayos-clinicos"
+  },
+  "https://www.uu.se/en/centre/crb/news/archive/2026-10-27-recommendations-for-research-involving-seriously-ill-children-on-childrens-assent-in-cancer-research": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.uu.se/en/centre/crb/news/archive/2026-10-27-recommendations-for-research-involving-seriously-ill-children-on-childrens-assent-in-cancer-research"
+  },
+  "https://www.wma.net/policies-post/wma-declaration-of-helsinki/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/"
+  }
+ }
+}
