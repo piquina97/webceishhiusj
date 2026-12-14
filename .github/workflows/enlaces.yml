@@ -1,0 +1,27 @@
+name: Verificar enlaces externos
+
+# Corre cada lunes antes de la tarea semanal (lunes 5:37 a. m. Bogotá) y cuando se lanza a mano.
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar enlaces
+        run: |
+          python3 scripts/enlaces.py . /tmp/externos.json
+          python3 scripts/verificar_externos.py /tmp/externos.json .github/informe-enlaces.json
+      - name: Guardar informe
+        run: |
+          git config user.name "Verificador de enlaces"
+          git config user.email "actions@users.noreply.github.com"
+          git add .github/informe-enlaces.json
+          git diff --cached --quiet || git commit -m "Informe de enlaces externos [skip ci]"
+          git pull --rebase -q && git push
