@@ -146,3 +146,6 @@ carta,fecha_carta,via,tipo,decision,fecha_acta,fecha_radicacion,origen,estudio
 153-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-05,Industria,1345af14ca
 154-2026,2026-11-24,Plenaria,Evento adverso / SUSAR,Se entera,2026-11-19,2026-11-13,Industria,1345af14ca
 155-2026,2026-11-24,Plenaria,Enmienda,No aprueba,2026-11-19,2026-11-12,Académico,0be568b286
+157-2026,2026-12-09,Plenaria,Sometimiento / alcance inicial,No aprueba,2026-12-03,2026-11-23,Académico,a689393536
+158-2026,2026-12-09,Plenaria,Evento adverso / SUSAR,Se entera,2026-12-03,2026-11-20,Industria,1345af14ca
+159-2026,2026-12-09,Plenaria,Evento adverso / SUSAR,Se entera,2026-12-03,2026-11-26,Industria,1345af14ca
