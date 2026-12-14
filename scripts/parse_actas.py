@@ -1,15 +1,20 @@
-"""Extrae trámites de las actas del CEISH-HIUSJ (texto plano) a data/tramites.csv.
+"""Extrae trámites de las actas del CEISH-HIUSJ (texto plano) a un CSV aparte, para cotejar fechas.
 
-Uso: python3 scripts/parse_actas.py actas/*.txt
+Uso: python3 scripts/parse_actas.py actas/*.txt            (escribe /tmp/tramites_actas.csv)
+     SALIDA=otra/ruta.csv python3 scripts/parse_actas.py actas/*.txt
+Desde diciembre de 2026 data/tramites.csv sale de las cartas (scripts/parse_cartas.py) y lleva la
+clave de estudio; este script nunca lo escribe, porque lo reemplazaría entero.
 Cada acta: los trámites son los "Comunicado de fecha ..." dentro de las secciones
 5 (protocolos nuevos) y 6 (seguimiento); la sección 7 lista las revisiones expeditas.
 Solo se guardan campos no identificables: acta, fecha de sesión, fecha de radicación,
 tipo, origen (Industria/Académico), vía y concepto.
 """
-import csv, re, sys, pathlib
+import csv, os, re, sys, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-CSV = RAIZ / 'data' / 'tramites.csv'
+CSV = pathlib.Path(os.environ.get('SALIDA', '/tmp/tramites_actas.csv'))
+if CSV.resolve() == (RAIZ / 'data' / 'tramites.csv').resolve():
+    sys.exit('parse_actas.py no escribe data/tramites.csv: ese archivo sale de las cartas (parse_cartas.py).')
 MESES = {m: i for i, m in enumerate(['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
                                      'septiembre', 'octubre', 'noviembre', 'diciembre'], 1)}
 FECHA = r'(\d{1,2})\s+(?:de\s+)?([a-záéíóú]+)\s+del?\s+(\d{4})'
@@ -108,7 +113,7 @@ def main(rutas):
     with open(CSV, 'w', newline='', encoding='utf-8') as fh:
         w = csv.DictWriter(fh, fieldnames=['carta', 'fecha_carta', 'via', 'tipo', 'decision', 'fecha_acta', 'fecha_radicacion', 'origen'])
         w.writeheader(); w.writerows(salida)
-    print(len(filas), 'trámites')
+    print(len(filas), 'trámites en', CSV)
 
 
 if __name__ == '__main__':

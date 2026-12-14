@@ -3,8 +3,14 @@
 Uso:  python3 scripts/parse_cartas.py texto1.txt [texto2.txt ...]
 
 Cada archivo es el texto plano de un documento de cartas (puede contener muchas cartas).
-Solo se guardan campos no identificables: número de carta, fechas, vía, tipo, decisión y origen.
-Nunca se guardan títulos, investigadores, patrocinadores ni códigos de protocolo.
+Solo se guardan campos no identificables: número de carta, fechas, vía, tipo, decisión, origen y
+claves anónimas del estudio (hash corto). Nunca se guardan títulos, investigadores, patrocinadores
+ni códigos de protocolo.
+
+Las filas que ya están en el CSV no se tocan: su `estudio` se conserva tal cual, aunque no tengan
+las columnas clave_codigo y clave_titulo (las filas anteriores al 1 de diciembre de 2026 no las
+tienen). Las cartas nuevas se unen a esas filas con la clave de título de la versión anterior del
+script (`clave_legado`), que es la que produjo su `estudio`.
 """
 import csv, hashlib, re, sys, pathlib, unicodedata
 
@@ -46,8 +52,21 @@ def claves_estudio(ref):
     return (h(codigos[0]) if codigos else ''), (h(' '.join(palabras[:8])) if len(palabras) >= 4 else '')
 
 
+def clave_legado(ref):
+    """Clave de estudio de la versión anterior del script (título, primeras ocho palabras).
+    Es la que tienen en `estudio` las filas escritas antes de las columnas clave_codigo y clave_titulo;
+    sirve solo para unir cartas nuevas con esas filas. No se guarda en el CSV."""
+    r = _norm(ref)
+    r = re.sub(r'^PROTOCOLO\s+[A-Z0-9-]+\s*:?\s*', '', r)
+    r = re.sub(r'^(?:REGISTRO|ESTUDIO)\s*:\s*', '', r)
+    base = ' '.join(re.findall(r'[A-Z0-9]+', r)[:8])
+    return hashlib.sha1(base.encode()).hexdigest()[:10] if base else ''
+
+
 def unir_estudios(filas):
-    """Asigna `estudio` uniendo las cartas que comparten código o título (union-find sobre las claves)."""
+    """Asigna `estudio` a las cartas nuevas uniendo las que comparten código o título (union-find).
+    Una fila que ya tiene `estudio` lo conserva siempre: lo publicado no cambia. Si una carta nueva
+    cae en el grupo de filas que ya tenían `estudio`, toma el de la más antigua de ellas."""
     padre = {}
 
     def raiz(x):
@@ -55,14 +74,30 @@ def unir_estudios(filas):
             padre[x] = padre[padre[x]]
             x = padre[x]
         return x
+
+    def claves(f):
+        ks = [('c' + f['clave_codigo']) if f.get('clave_codigo') else '', ('t' + f['clave_titulo']) if f.get('clave_titulo') else '',
+              ('e' + f['estudio']) if f.get('estudio') else '', ('e' + f['clave_legado']) if f.get('clave_legado') else '']
+        return [k for k in ks if k]
     for f in filas:
-        ks = [('c' + f['clave_codigo']) if f.get('clave_codigo') else '', ('t' + f['clave_titulo']) if f.get('clave_titulo') else '']
-        ks = [k for k in ks if k]
+        ks = claves(f)
         for k in ks[1:]:
             padre[raiz(ks[0])] = raiz(k)
+    previo = {}
+    for f in sorted((f for f in filas if f.get('estudio')), key=lambda f: (f['fecha_carta'], f['carta'])):
+        previo.setdefault(raiz(claves(f)[0]), f['estudio'])
     for f in filas:
-        k = ('c' + f['clave_codigo']) if f.get('clave_codigo') else (('t' + f['clave_titulo']) if f.get('clave_titulo') else '')
-        f['estudio'] = raiz(k)[1:] if k else ''
+        if f.get('estudio'):
+            continue
+        ks = claves(f)
+        if not ks:
+            continue
+        g = raiz(ks[0])
+        if g in previo:
+            f['estudio'] = previo[g]
+        else:
+            k = ('c' + f['clave_codigo']) if f.get('clave_codigo') else ('t' + f['clave_titulo']) if f.get('clave_titulo') else ks[0]
+            f['estudio'] = raiz(k)[1:]
 
 
 def tipo_de(ref):
@@ -131,7 +166,8 @@ def extraer(texto):
             continue
         salida.append({'carta': num, 'fecha_carta': fecha_carta, 'via': via, 'tipo': tipo,
                        'decision': dec, 'fecha_acta': iso(*a) if a else '',
-                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen, 'clave_codigo': claves_estudio(ref)[0], 'clave_titulo': claves_estudio(ref)[1]})
+                       'fecha_radicacion': iso(*r.groups()) if r else '', 'origen': origen, 'clave_codigo': claves_estudio(ref)[0], 'clave_titulo': claves_estudio(ref)[1],
+                       'clave_legado': clave_legado(ref)})
     return salida
 
 
