@@ -1,6 +1,4 @@
 {"articulos": [
- {"slug": "asentimiento", "fecha": "2026-12-03", "publicado": true,
-  "titulo": "Asentimiento: cuando el niño también decide",
-  "resumen": "Qué propone la norma en camino para cada edad, qué recomiendan los estudios recientes y una guía rápida para escribir un asentimiento.",
-  "fuente": "educacion/_fuentes/asentimiento.html"}
+ {"slug": "embarazo-y-lactancia", "fecha": "2026-12-16", "publicado": true, "titulo": "Embarazo, lactancia y el bebé: incluir con protección", "resumen": "El nuevo portal de la OMS y el borrador ICH E21: por qué excluir por defecto ya no basta y qué pedir para proteger al feto y al lactante.", "fuente": "educacion/_fuentes/embarazo-y-lactancia.html"},
+ {"slug": "asentimiento", "fecha": "2026-12-03", "publicado": true, "titulo": "Asentimiento: cuando el niño también decide", "resumen": "Qué propone la norma en camino para cada edad, qué recomiendan los estudios recientes y una guía rápida para escribir un asentimiento.", "fuente": "educacion/_fuentes/asentimiento.html"}
 ]}

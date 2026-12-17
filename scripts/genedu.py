@@ -16,7 +16,8 @@ def propon(es):
            ('<div class="propon"><p><b>Do you have a topic or a piece to publish?</b> Suggest research ethics topics or send us a short text; the Committee reviews it before publishing.</p><a class="btn btn-azul" href="'+mail(0)+'">Suggest a topic or a piece</a></div>')
 def tarjetas(pre, es):
     return ''.join('<a href="'+pre+a['slug']+'/"><span>'+(fes(a['fecha']) if es else fen(a['fecha'])+(' · in Spanish'))+'</span><h3>'+html.escape(a['titulo'])+'</h3><p>'+html.escape(a['resumen'])+'</p></a>' for a in pub)
-def ver(t): return re.sub(r'styles\.css\?v=\d+', 'styles.css?v=202612022215', t)
+_v = re.search(r'styles\.css\?v=(\d+)', (R/'comite/index.html').read_text()).group(1)
+def ver(t): return re.sub(r'styles\.css\?v=\d+', 'styles.css?v='+_v, t)
 
 # article pages (Spanish), from the depth-2 checklist page
 tpl = (R/'someter/lista/index.html').read_text()
