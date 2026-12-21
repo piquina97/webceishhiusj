@@ -1,8 +1,9 @@
 {
- "fecha": "2026-12-14 10:38 UTC",
+ "fecha": "2026-12-21 08:47 UTC",
  "resumen": {
-  "ok": 14,
-  "excepcion": 48
+  "ok": 20,
+  "excepcion": 49,
+  "dudoso": 1
  },
  "enlaces": {
   "https://aulavirtual.invima.gov.co/": {
@@ -33,6 +34,16 @@
   },
   "https://fonts.gstatic.com": {
    "estado": "excepcion"
+  },
+  "https://ich.org/guidelines-under-development/e21/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://ich.org/guidelines-under-development/e21/"
+  },
+  "https://ich.org/key-outcomes-of-ich-53-assembly-in-prague/": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://ich.org/key-outcomes-of-ich-53-assembly-in-prague/"
   },
   "https://ohrp.cit.nih.gov/search/search.aspx": {
    "estado": "ok",
@@ -100,6 +111,9 @@
    "estado": "excepcion"
   },
   "https://piquina97.github.io/webceishhiusj/educacion/asentimiento/": {
+   "estado": "excepcion"
+  },
+  "https://piquina97.github.io/webceishhiusj/educacion/embarazo-y-lactancia/": {
    "estado": "excepcion"
   },
   "https://piquina97.github.io/webceishhiusj/en/": {
@@ -179,6 +193,15 @@
    "codigo": 200,
    "final": "https://sidi.fucsalud.edu.co/axone/"
   },
+  "https://www.clinicaltrialsarena.com/newsletters/who-launches-knowledge-portal-for-inclusion-of-pregnant-women-in-trials/": {
+   "estado": "dudoso",
+   "codigo": 403
+  },
+  "https://www.ema.europa.eu/en/documents/other/ich-e21-guideline-inclusion-pregnant-breastfeeding-individuals-clinical-trials_en.pdf": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.ema.europa.eu/en/documents/other/ich-e21-guideline-inclusion-pregnant-breastfeeding-individuals-clinical-trials_en.pdf"
+  },
   "https://www.fucsalud.edu.co/": {
    "estado": "ok",
    "codigo": 200,
@@ -213,6 +236,21 @@
    "estado": "ok",
    "codigo": 200,
    "final": "https://www.uu.se/en/centre/crb/news/archive/2026-10-27-recommendations-for-research-involving-seriously-ill-children-on-childrens-assent-in-cancer-research"
+  },
+  "https://www.who.int/news/item/24-11-2026-advancing-the-timely-and-ethical-inclusion-of-pregnant-and-lactating-women-in-clinical-trials": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.who.int/news/item/24-11-2026-advancing-the-timely-and-ethical-inclusion-of-pregnant-and-lactating-women-in-clinical-trials"
+  },
+  "https://www.who.int/tools/knowledge-portal-for-inclusion-of-pregnant-and-lactating-women-in-clinical-trials/knowledge-portal/clinical/informed-consent": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.who.int/tools/knowledge-portal-for-inclusion-of-pregnant-and-lactating-women-in-clinical-trials/knowledge-portal/clinical/informed-consent"
+  },
+  "https://www.who.int/tools/knowledge-portal-for-inclusion-of-pregnant-and-lactating-women-in-clinical-trials/knowledge-portal/ethics/conceptual-shifts-that-support-inclusion": {
+   "estado": "ok",
+   "codigo": 200,
+   "final": "https://www.who.int/tools/knowledge-portal-for-inclusion-of-pregnant-and-lactating-women-in-clinical-trials/knowledge-portal/ethics/conceptual-shifts-that-support-inclusion"
   },
   "https://www.wma.net/policies-post/wma-declaration-of-helsinki/": {
    "estado": "ok",
