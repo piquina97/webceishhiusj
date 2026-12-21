@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-21",
  "contacto": {
   "direccion": "Carrera 52 No. 67A-71, Bogotá",
   "telefono": "PBX 437 7540 ext. 5060",
@@ -22,7 +22,7 @@
   {
    "nombre": "María Carolina Ayala Ramírez",
    "rol": "",
-   "perfil": "Licenciada en Lenguas Modernas, magíster en Ciudadanía y Derechos Humanos, especialista en Bioética"
+   "perfil": "Licenciada en Lenguas Modernas, magíster en Ciudadanía y Derechos Humanos, especialista en Bioética, doctoranda en Bioética"
   },
   {
    "nombre": "Luis Alberto Castro Pineda",
@@ -37,7 +37,7 @@
   {
    "nombre": "María Bequis Lacera",
    "rol": "",
-   "perfil": "Enfermera, máster en Enfermería Quirúrgica, magíster en Epidemiología"
+   "perfil": "Enfermera, máster en Enfermería Quirúrgica, magíster en Epidemiología y en Bioética, doctoranda en Bioética"
   },
   {
    "nombre": "Miguel Antonio Tolosa Rodríguez",
@@ -110,8 +110,16 @@
     "texto": "Desde 2026 el Comité sesiona los jueves, dos veces al mes, según el cronograma aprobado en el Acta 01 del 29 de enero."
    },
    {
+    "titulo": "Vacaciones colectivas",
+    "texto": "18 de diciembre de 2026 al 12 de enero de 2027. Los reportes de eventos adversos serios y demás comunicaciones se siguen recibiendo por correo."
+   },
+   {
+    "titulo": "Primera sesión de 2027",
+    "texto": "Jueves 28 de enero."
+   },
+   {
     "titulo": "Cronograma 2027",
-    "texto": "Se presenta para aprobación en la sesión del 17 de diciembre de 2026 y se publica cuando el Comité lo apruebe."
+    "texto": "Aprobado en la sesión del 17 de diciembre de 2026: 21 sesiones ordinarias, los jueves, desde el 28 de enero hasta el 9 de diciembre. Las fechas se cargan en este calendario en enero."
    }
   ]
  },
@@ -160,8 +168,8 @@
    {
     "anio": "2026",
     "parcial": "enero a diciembre",
-    "sesiones": 20,
-    "cartas": 164,
+    "sesiones": 21,
+    "cartas": 172,
     "items": [
      [
       "Trámites revisados en sesión",
@@ -294,6 +302,18 @@
    }
   ],
   "comite": [
+   {
+    "fecha": "Dic 2026",
+    "titulo": "Cronograma de sesiones 2027",
+    "texto": "El Comité aprobó sus 21 sesiones ordinarias de 2027, los jueves, desde el 28 de enero.",
+    "enlace": "calendario/"
+   },
+   {
+    "fecha": "Dic 2026",
+    "titulo": "Miembros del Comité para 2027",
+    "texto": "El Comité actualizó su composición para 2027: diez miembros permanentes con perfiles clínico, metodológico, bioético, jurídico, farmacológico y de la comunidad.",
+    "enlace": "comite/"
+   },
    {
     "fecha": "Nov 2026",
     "titulo": "Estatutos versión 6",
